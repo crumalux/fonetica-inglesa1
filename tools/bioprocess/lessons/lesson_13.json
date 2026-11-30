@@ -1,0 +1,484 @@
+{
+ "num": 13,
+ "date": "30 November 2026",
+ "area": "Downstream · Filtration",
+ "title": "Filtration: Depth, Tangential Flow (TFF) and Sterile Filtration",
+ "subtitle": "Learn to describe the three main filtration steps, discuss an integrity test result, and justify the choice of a filter using relative clauses.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use precise vocabulary for clarification, TFF and sterile filtration (permeate, retentate, flux, TMP, cut-off).",
+  "Use <strong>relative clauses</strong> (which, that, who, where, whose) to add technical detail in one clear sentence.",
+  "Understand a workplace conversation about a failed post-use integrity test.",
+  "Write a short email that explains why a filter was chosen, with data to support the decision."
+ ],
+ "vocab": [
+  {
+   "term": "depth filter",
+   "ipa": "depθ ˈfɪltə",
+   "meaning": "A thick filter (often cellulose fibres and filter aid) that traps particles inside the whole material, not only on the surface.",
+   "example": "The depth filters are flushed with water before the harvest is loaded."
+  },
+  {
+   "term": "clarification",
+   "ipa": "ˌklærɪfɪˈkeɪʃn",
+   "meaning": "The removal of cells, debris and particles from the harvest to obtain a clear liquid.",
+   "example": "Clarification is done with a centrifuge followed by depth filtration."
+  },
+  {
+   "term": "tangential flow filtration (TFF)",
+   "ipa": "tænˈdʒenʃl fləʊ fɪlˈtreɪʃn",
+   "meaning": "Filtration in which the liquid flows along the membrane surface, not straight into it; also called crossflow filtration.",
+   "example": "Tangential flow filtration is used to concentrate the enzyme."
+  },
+  {
+   "term": "permeate",
+   "ipa": "ˈpɜːmiət",
+   "meaning": "The liquid that passes through a membrane.",
+   "example": "The permeate contains water, salts and small molecules."
+  },
+  {
+   "term": "retentate",
+   "ipa": "rɪˈtenteɪt",
+   "meaning": "The liquid that is retained by a membrane and returns to the feed tank.",
+   "example": "The product stays in the retentate and becomes more concentrated."
+  },
+  {
+   "term": "transmembrane pressure (TMP)",
+   "ipa": "trænzˈmembreɪn ˈpreʃə",
+   "meaning": "The pressure difference across a membrane that pushes liquid through it.",
+   "example": "The transmembrane pressure was kept constant during the concentration step."
+  },
+  {
+   "term": "flux",
+   "ipa": "flʌks",
+   "meaning": "The flow of permeate per unit of membrane area, often given in litres per square metre per hour (LMH).",
+   "example": "The flux dropped by a third in the last hour."
+  },
+  {
+   "term": "molecular weight cut-off (MWCO)",
+   "ipa": "məˈlekjələ weɪt ˈkʌt ɒf",
+   "meaning": "The approximate size, in kilodaltons, of the molecules that a membrane retains.",
+   "example": "We use a membrane with a 10 kDa molecular weight cut-off."
+  },
+  {
+   "term": "diafiltration",
+   "ipa": "ˌdaɪəfɪlˈtreɪʃn",
+   "meaning": "Adding new buffer during TFF to wash out small molecules and exchange the buffer of the product.",
+   "example": "Six diavolumes of diafiltration buffer were used."
+  },
+  {
+   "term": "sterilising-grade filter",
+   "ipa": "ˈsterəlaɪzɪŋ ɡreɪd ˈfɪltə",
+   "meaning": "A filter, usually 0.2 µm, that has been validated to remove bacteria and produce a sterile filtrate.",
+   "example": "The final product passes through a sterilising-grade filter before filling."
+  },
+  {
+   "term": "integrity test",
+   "ipa": "ɪnˈteɡrəti test",
+   "meaning": "A non-destructive test (for example, bubble point or diffusion) that shows a filter is intact and performs as validated.",
+   "example": "The integrity test is performed before and after use."
+  },
+  {
+   "term": "fouling",
+   "ipa": "ˈfaʊlɪŋ",
+   "meaning": "The build-up of material on or inside a membrane that reduces the flow.",
+   "example": "Fouling is the main reason why the flux falls during a run."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "In TFF, the liquid that passes through the membrane is the…",
+   "o": [
+    "permeate",
+    "retentate",
+    "feed"
+   ],
+   "a": 0,
+   "e": "Permeate passes through; retentate is retained."
+  },
+  {
+   "q": "A thick filter that traps particles inside the whole material is a…",
+   "o": [
+    "depth filter",
+    "sterilising-grade filter",
+    "TFF cassette"
+   ],
+   "a": 0,
+   "e": "Depth filters work through their whole thickness."
+  },
+  {
+   "q": "If the flux falls while the TMP stays the same, the membrane is probably…",
+   "o": [
+    "fouling",
+    "diafiltering",
+    "clarifying"
+   ],
+   "a": 0,
+   "e": "Fouling reduces the flow through the membrane."
+  },
+  {
+   "q": "To exchange the buffer of the product during TFF, we use…",
+   "o": [
+    "diafiltration",
+    "clarification",
+    "a bubble point test"
+   ],
+   "a": 0,
+   "e": "Diafiltration washes out the old buffer with new buffer."
+  },
+  {
+   "q": "A bubble point test is a type of…",
+   "o": [
+    "integrity test",
+    "fouling",
+    "clarification"
+   ],
+   "a": 0,
+   "e": "Bubble point and diffusion tests are integrity tests."
+  },
+  {
+   "q": "A membrane with a 10 kDa ___ retains a 55 kDa enzyme.",
+   "o": [
+    "molecular weight cut-off",
+    "transmembrane pressure",
+    "flux"
+   ],
+   "a": 0,
+   "e": "The MWCO describes the size of molecules a membrane retains."
+  }
+ ],
+ "reading": {
+  "title": "Every Filter Is a Decision",
+  "words": 376,
+  "paras": [
+   "At a fermentation plant in County Cork, the harvest of a 2,000-litre batch is only the beginning of the story. The broth that leaves the bioreactor contains the product, a recombinant enzyme, but it also contains cells, cell debris and host proteins. Before the enzyme can be filled, most of this has to be removed, largely by filters.",
+   "The first step is clarification. After the centrifuge has removed most of the cells, the liquid passes through depth filters. These are thick pads of cellulose fibres and filter aid, which trap particles inside the whole thickness of the material. They can also adsorb some impurities, such as DNA and very fine debris.",
+   "Last spring, the team noticed that the pressure across the depth filters was rising much faster than usual. The cause was traced to a change in the harvest time: the cells were harvested later, when more of them had lysed, so the feed contained more fine particles. After small-scale filterability trials, a filter train with a coarser first layer and a larger area was chosen.",
+   "The second step is tangential flow filtration, or TFF. Here the liquid flows along the surface of the membrane, not straight into it. This sweeping flow limits fouling, which is the main enemy of any membrane process. Water, salts and small molecules pass through as permeate, while the enzyme, whose size is about 55 kDa, stays in the retentate because the membrane has a 10 kDa cut-off.",
+   "TFF is used to concentrate the product and then, by diafiltration, to exchange its buffer. Operators watch two numbers closely: the transmembrane pressure and the flux. If the flux falls while the pressure stays the same, the membrane is probably fouling.",
+   "The last step is sterile filtration through a 0.2 µm sterilising-grade filter, just before the product is filled. Filters of this type are validated with a bacterial challenge test, and the integrity of each filter is checked, usually with a bubble point test, to show that it performed as validated.",
+   "“People think that filtration is just plumbing,” says Róisín Walsh, the process engineer who led the investigation. “In fact, every filter is a decision. <strong>You choose it with data, you prove that it works, and you check it again after every batch.</strong>”"
+  ],
+  "quote": "Choose the filter with data, not with habit.",
+  "questions": [
+   {
+    "q": "Why did the pressure across the depth filters rise faster than usual?",
+    "o": [
+     "The cells were harvested later, so the feed contained more fine particles.",
+     "The centrifuge was not used before the depth filters.",
+     "The depth filters had a smaller pore size than the TFF membrane."
+    ],
+    "a": 0,
+    "e": "A later harvest meant more lysed cells and more fine particles."
+   },
+   {
+    "q": "Why does the enzyme stay in the retentate during TFF?",
+    "o": [
+     "It is much larger than the membrane's cut-off.",
+     "It is adsorbed by the depth filter.",
+     "The flux is too low to carry it through."
+    ],
+    "a": 0,
+    "e": "A 55 kDa enzyme is retained by a 10 kDa membrane."
+   },
+   {
+    "q": "According to the text, what does a falling flux at constant pressure usually show?",
+    "o": [
+     "The membrane is fouling.",
+     "The diafiltration is complete.",
+     "The filter has passed its integrity test."
+    ],
+    "a": 0,
+    "e": "Flux falls when material builds up on the membrane."
+   },
+   {
+    "q": "What is the main message of the text?",
+    "o": [
+     "Filters must be chosen with data and checked after use.",
+     "Filtration is a simple step that needs little attention.",
+     "Depth filtration can replace sterile filtration."
+    ],
+    "a": 0,
+    "e": "“You choose it with data, you prove that it works, and you check it again.”"
+   }
+  ]
+ },
+ "listening": {
+  "title": "A failed integrity test",
+  "intro": "Tomasz, an operator, tells Niamh, the downstream supervisor, about a problem with the sterile filter after the filtration of batch 4417. Later, Ciarán from QA joins them.",
+  "lines": [
+   {
+    "spk": "Tomasz",
+    "voice": "bm_lewis",
+    "text": "Niamh, have you got a minute? The post-use integrity test on the sterile filter for batch 4417 has just failed."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Failed? Which test did you run, the bubble point?"
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_lewis",
+    "text": "Yes. The value was below the minimum that the supplier gives for that filter."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Before we jump to conclusions, how was the filter wetted? Did you flush it with water first?"
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_lewis",
+    "text": "No, I tested it straight away. It was still wet with the product buffer."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "That's probably the reason. Some products lower the surface tension, which makes the bubble point look lower. Our SOP allows a re-test after the filter is flushed with water."
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_george",
+    "text": "Hi both. I heard there's an integrity failure on 4417. Has anything been recorded yet?"
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Not yet. Tomasz is the one who ran the test, and he's going to flush the filter and repeat it."
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_george",
+    "text": "Fine, but please record the first result in the batch record anyway. A failing result is never overwritten."
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_lewis",
+    "text": "Of course. … Ciarán, the re-test after the water flush has passed. The value is well above the minimum now."
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_george",
+    "text": "Good. I'd still like a short note, which explains why the first test failed, attached to the record."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "I'll write it. And let's update the SOP, so that the water flush is done before the first test, not after it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which test failed?",
+    "o": [
+     "The post-use bubble point test on the sterile filter.",
+     "The pre-use diffusion test on the depth filter.",
+     "The flux test on the TFF membrane."
+    ],
+    "a": 0,
+    "e": "Tomasz ran a bubble point test after use on the sterile filter."
+   },
+   {
+    "q": "Why does Niamh think the result was low?",
+    "o": [
+     "The filter was still wet with product buffer, not water.",
+     "The filter was damaged during installation.",
+     "The wrong filter was installed."
+    ],
+    "a": 0,
+    "e": "The product can lower the surface tension and the bubble point."
+   },
+   {
+    "q": "What does Ciarán insist on?",
+    "o": [
+     "The first result must be recorded in the batch record.",
+     "The batch must be rejected immediately.",
+     "The test must be repeated by another operator."
+    ],
+    "a": 0,
+    "e": "A failing result is never overwritten."
+   },
+   {
+    "q": "What change does Niamh propose?",
+    "o": [
+     "Flushing the filter with water before the first test.",
+     "Using a different type of filter.",
+     "Testing the filter only before use."
+    ],
+    "a": 0,
+    "e": "She wants the water flush before the first test in the SOP."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "The main reason why we chose… is that…",
+   "example": "The main reason why we chose this filter train is that it gave the highest throughput."
+  },
+  {
+   "phrase": "Based on the trials / the data, …",
+   "example": "Based on the filterability trials, we increased the filter area by thirty per cent."
+  },
+  {
+   "phrase": "…, which means that…",
+   "example": "The flux has fallen by a third, which means that the membrane is fouling."
+  },
+  {
+   "phrase": "Before we jump to conclusions, …",
+   "example": "Before we jump to conclusions, let's check how the filter was wetted."
+  },
+  {
+   "phrase": "…is the one who / the one that…",
+   "example": "Tomasz is the one who ran the integrity test."
+  }
+ ],
+ "grammar": {
+  "title": "relative clauses: which, that, where, whose",
+  "blocks": [
+   {
+    "h": "A. that / which for things, who / that for people",
+    "p": "A relative clause gives more information about a noun. In a <strong>defining</strong> clause (information we need to identify the noun), use <strong>that</strong> or <strong>which</strong> for things and <strong>who</strong> or <strong>that</strong> for people. Never use <em>who</em> for a thing.",
+    "wrong": "The filter who we used for the final step was a 0.2 µm membrane.",
+    "right": "The filter that we used for the final step was a 0.2 µm membrane.",
+    "examples": [
+     "The membrane that we installed on Monday has a 10 kDa cut-off.",
+     "The engineer who led the investigation works in downstream.",
+     "The capsule which blocked first had the smallest area."
+    ]
+   },
+   {
+    "h": "B. Don't repeat the pronoun",
+    "p": "In Spanish we sometimes add <em>lo / la</em> (<em>el filtro que lo instalamos</em>). In English, the relative pronoun replaces the object, so <strong>don't add it, him or them</strong>. When the pronoun is the object, you can also leave it out: <em>the filter (that) we installed</em>.",
+    "wrong": "The depth filter that we installed it yesterday blocked after two hours.",
+    "right": "The depth filter that we installed yesterday blocked after two hours.",
+    "examples": [
+     "The data we collected in the trials supports the change.",
+     "The buffer that we use for diafiltration is prepared the day before."
+    ]
+   },
+   {
+    "h": "C. where for places, whose for possession",
+    "p": "Use <strong>where</strong> for a place (= <em>in which</em>), followed by a normal sentence: subject + verb. Use <strong>whose</strong> for possession (= <em>cuyo / cuya</em>); it works for people <strong>and</strong> things.",
+    "wrong": "This is the cleanroom where is done the sterile filtration.",
+    "right": "This is the cleanroom where the sterile filtration is done.",
+    "examples": [
+     "The lab where we ran the trials has a small TFF system.",
+     "The enzyme, whose size is about 55 kDa, stays in the retentate.",
+     "We contacted the supplier whose filters gave the best results."
+    ]
+   },
+   {
+    "h": "D. Non-defining clauses: comma + which (never that)",
+    "p": "A <strong>non-defining</strong> clause adds extra information between commas. Use <strong>which</strong> (or <em>who / whose / where</em>), never <em>that</em>. <strong>, which</strong> can also refer to the whole previous idea; this is very useful in reports.",
+    "wrong": "The flux fell by forty per cent, that means the membrane was fouling.",
+    "right": "The flux fell by forty per cent, which means the membrane was fouling.",
+    "examples": [
+     "The depth filters, which are made of cellulose fibres, also adsorb some DNA.",
+     "The harvest was delayed by six hours, which increased the number of fine particles."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The depth filter ___ we installed on Monday blocked after two hours.",
+    "o": [
+     "that",
+     "who",
+     "where"
+    ],
+    "a": 0,
+    "e": "Thing + defining clause: that (or which)."
+   },
+   {
+    "q": "This is the cleanroom ___ the final sterile filtration is done.",
+    "o": [
+     "where",
+     "which",
+     "whose"
+    ],
+    "a": 0,
+    "e": "Place + subject + verb: where."
+   },
+   {
+    "q": "The operator ___ test failed recorded the result immediately.",
+    "o": [
+     "whose",
+     "who",
+     "which"
+    ],
+    "a": 0,
+    "e": "Possession (the operator's test): whose."
+   },
+   {
+    "q": "The flux dropped by forty per cent, ___ suggested fouling.",
+    "o": [
+     "which",
+     "that",
+     "what"
+    ],
+    "a": 0,
+    "e": "After a comma, referring to the whole idea: which, never that."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "The membrane that we used has a 10 kDa cut-off.",
+     "The membrane that we used it has a 10 kDa cut-off.",
+     "The membrane who we used has a 10 kDa cut-off."
+    ],
+    "a": 0,
+    "e": "Don't repeat the pronoun, and don't use who for things."
+   },
+   {
+    "q": "The enzyme, ___ molecular weight is about 55 kDa, is retained by the membrane.",
+    "o": [
+     "whose",
+     "which",
+     "who's"
+    ],
+    "a": 0,
+    "e": "Possession: whose. Who's = who is."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "Last month you changed the depth filter train in the clarification step because the old filters were blocking too early. Ciarán from QA is reviewing the change control and asks you why the new filter was chosen.",
+  "task": "Write 100–150 words: an email to Ciarán explaining why the new filter was chosen. Describe the problem, the trials you ran and the result. Use at least four relative clauses (which, that, who, where, whose) and four words from today's vocabulary.",
+  "checklist": [
+   "A greeting and the reason for writing",
+   "The problem (what happened and why)",
+   "The trials and the data you used to decide",
+   "At least four relative clauses (that, which, where, whose…)",
+   "At least four words from the vocabulary",
+   "A polite closing with an offer to discuss"
+  ],
+  "placeholder": "Hi Ciarán, thank you for your question about the new depth filter. The main reason why we chose it is that…",
+  "model": [
+   "Hi Ciarán,",
+   "Thank you for your question about the change to the clarification step.",
+   "Over the last three batches, the pressure across the depth filters rose much faster than usual. The cause was the later harvest time, which increased the number of fine particles in the feed.",
+   "We ran filterability trials in the laboratory, where we tested three filter trains with small capsules. The train that performed best has a coarser first layer and thirty per cent more area. It also gave the clearest filtrate, which protects the TFF membranes from fouling downstream.",
+   "The supplier, whose technical data is attached, confirmed that the filter material is compatible with our harvest buffer.",
+   "I would be happy to go through the trial data with you on Thursday.",
+   "Best regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "A new graduate engineer asks you: “What is the difference between depth filtration, TFF and sterile filtration?” Answer in about one minute.",
+  "tips": [
+   "Follow the order of the process: clarification, concentration, final filtration.",
+   "Say what each filter removes or retains.",
+   "Use at least three relative clauses (that, which, where, whose).",
+   "Finish with a conclusion: <em>So each filter has a different job…</em>"
+  ],
+  "model": [
+   "Depth filtration is the step that removes cells and fine debris after the centrifuge; the particles are trapped inside the whole filter.",
+   "TFF is a membrane process where the liquid flows along the membrane, which limits fouling, and we use it to concentrate the product and exchange the buffer.",
+   "Sterile filtration is the last step, which uses a validated 0.2 µm filter whose integrity is tested before and after use.",
+   "So each filter has a different job, and we choose each one with data from small-scale trials."
+  ]
+ },
+ "key_lesson": "Use relative clauses to add technical detail in one sentence: that/which for things, who for people, where for places, whose for possession, and “, which” (never “, that”) to comment on a whole idea."
+}
