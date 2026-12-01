@@ -1,0 +1,399 @@
+{
+ "num": 14,
+ "date": "1 December 2026",
+ "area": "Downstream · Purification",
+ "title": "Chromatography and Purification: Capture, Polishing and the Method Summary",
+ "subtitle": "Learn the language of a chromatography run, follow an investigation into a low capture yield, and write a clear method summary with the passive in the past simple and present perfect.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use precise vocabulary for chromatography (resin, column volume, binding capacity, breakthrough, elution, fractions).",
+  "Use the <strong>passive in the past simple</strong> (was/were + past participle) and the <strong>present perfect</strong> (has/have been + past participle) to summarise a method.",
+  "Understand a workplace conversation about which fractions to pool after a polishing run.",
+  "Write a short method summary for a batch report."
+ ],
+ "vocab": [
+  {
+   "term": "ion-exchange chromatography",
+   "ipa": "ˈaɪən ɪksˈtʃeɪndʒ ˌkrəʊməˈtɒɡrəfi",
+   "meaning": "A separation method in which molecules bind to charged groups on a resin and are released by changing the salt concentration or the pH.",
+   "example": "The enzyme is captured by anion-exchange chromatography."
+  },
+  {
+   "term": "resin",
+   "ipa": "ˈrezɪn",
+   "meaning": "The small porous beads packed inside a chromatography column; the molecules bind to their surface.",
+   "example": "The resin has been used for thirty cycles so far."
+  },
+  {
+   "term": "column volume (CV)",
+   "ipa": "ˈkɒləm ˈvɒljuːm",
+   "meaning": "The volume of the packed resin bed; buffer volumes are often given as a number of column volumes.",
+   "example": "The column was washed with five column volumes of buffer."
+  },
+  {
+   "term": "equilibration",
+   "ipa": "ɪˌkwɪlɪˈbreɪʃn",
+   "meaning": "Pumping buffer through the column until the pH and conductivity at the outlet match the buffer, before the product is loaded.",
+   "example": "Equilibration was complete when the outlet conductivity was stable."
+  },
+  {
+   "term": "dynamic binding capacity",
+   "ipa": "daɪˈnæmɪk ˈbaɪndɪŋ kəˈpæsəti",
+   "meaning": "The amount of product a resin can bind under real flow conditions before product starts to leave the column.",
+   "example": "The load was kept well below the dynamic binding capacity of the resin."
+  },
+  {
+   "term": "flow-through",
+   "ipa": "ˈfləʊ θruː",
+   "meaning": "The liquid that passes through the column during loading without binding to the resin.",
+   "example": "A sample of the flow-through was sent to QC."
+  },
+  {
+   "term": "breakthrough",
+   "ipa": "ˈbreɪkθruː",
+   "meaning": "The point at which the product starts to appear in the flow-through because it is no longer binding.",
+   "example": "Breakthrough was detected when the enzyme activity rose in the flow-through."
+  },
+  {
+   "term": "elution",
+   "ipa": "ɪˈluːʃn",
+   "meaning": "The step in which the bound product is released from the resin and leaves the column.",
+   "example": "Elution was carried out with a linear salt gradient."
+  },
+  {
+   "term": "salt gradient",
+   "ipa": "sɔːlt ˈɡreɪdiənt",
+   "meaning": "A gradual (or stepwise) increase in salt concentration used to release bound molecules one after another.",
+   "example": "The impurities eluted earlier in the salt gradient than the enzyme."
+  },
+  {
+   "term": "fraction",
+   "ipa": "ˈfrækʃn",
+   "meaning": "One of the separate portions into which the eluate is collected.",
+   "example": "Fourteen fractions were collected during the elution peak."
+  },
+  {
+   "term": "polishing step",
+   "ipa": "ˈpɒlɪʃɪŋ step",
+   "meaning": "A later purification step that removes the last impurities, such as aggregates and host cell proteins.",
+   "example": "Hydrophobic interaction chromatography is used as the polishing step."
+  },
+  {
+   "term": "host cell proteins (HCPs)",
+   "ipa": "həʊst sel ˈprəʊtiːnz",
+   "meaning": "Proteins from the production organism that are impurities in the final product.",
+   "example": "The HCP level was reduced by each chromatography step."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "The liquid that passes through the column during loading without binding is the…",
+   "o": ["flow-through", "eluate", "resin"],
+   "a": 0,
+   "e": "Unbound material leaves the column in the flow-through."
+  },
+  {
+   "q": "When the product starts to appear in the flow-through, we call it…",
+   "o": ["breakthrough", "equilibration", "polishing"],
+   "a": 0,
+   "e": "Breakthrough = product leaving the column without binding."
+  },
+  {
+   "q": "Buffer volumes for washing a column are often expressed in…",
+   "o": ["column volumes", "fractions", "host cell proteins"],
+   "a": 0,
+   "e": "“Wash with 5 CV” = five column volumes."
+  },
+  {
+   "q": "The step that releases the bound product from the resin is…",
+   "o": ["elution", "equilibration", "loading"],
+   "a": 0,
+   "e": "Elution releases the product, for example with a salt gradient."
+  },
+  {
+   "q": "Proteins from the production organism that remain as impurities are…",
+   "o": ["host cell proteins", "aggregates of the product", "binding sites"],
+   "a": 0,
+   "e": "HCPs come from the host organism, not from the product."
+  },
+  {
+   "q": "A late purification step that removes the last impurities is a…",
+   "o": ["polishing step", "capture step", "clarification step"],
+   "a": 0,
+   "e": "Capture comes first; polishing comes at the end."
+  }
+ ],
+ "reading": {
+  "title": "A Chromatography Run Tells a Story",
+  "words": 380,
+  "paras": [
+   "At a recombinant enzyme plant in County Waterford, the product is purified after TFF in two chromatography steps: an anion-exchange capture step and a hydrophobic interaction polishing step. Every run is recorded in detail, because the method summary in the batch report must show exactly what was done.",
+   "In ion-exchange chromatography, the enzyme binds to charged groups on the resin while the load is pumped through the column. Most impurities either do not bind and leave in the flow-through or are removed by the wash. The enzyme is then eluted with a salt gradient, and the eluate is collected in fractions, which are pooled according to the UV signal and in-process results.",
+   "In September, the yield of the capture step fell from its usual 85 per cent to about 60 per cent in two consecutive batches. Samples of the flow-through were analysed, and significant amounts of enzyme were found in them. In other words, breakthrough had occurred: part of the product had passed through the column without binding.",
+   "The resin was not the cause. Its dynamic binding capacity had been checked a month earlier, and the column had been used for only 30 of the 100 cycles in its lifetime study. Instead, the investigation found that the conductivity of the load was higher than specified. A new batch of diafiltration buffer had been prepared with the wrong salt concentration, and at a higher conductivity the enzyme binds less strongly to the resin.",
+   "Since then, two changes have been made. The load conductivity is now measured and recorded before every run, and the buffer preparation record has been revised so that the salt weight is checked by a second person. Six batches have been purified with the new controls, and the yield has returned to normal.",
+   "The polishing step removes what the capture step leaves behind: host cell proteins, traces of DNA and aggregates of the enzyme itself. After each run, the column is sanitised with sodium hydroxide and stored in 20 per cent ethanol.",
+   "“A chromatography run tells a story,” says Aoife Brennan, the purification lead. “<strong>The method summary has to tell that story clearly: what was done, in what order, and what has changed since the last batch.</strong> If an auditor can't follow it, we haven't finished our job.”"
+  ],
+  "quote": "Write what was done, not what you meant to do.",
+  "questions": [
+   {
+    "q": "What showed that breakthrough had occurred?",
+    "o": [
+     "Significant amounts of enzyme were found in the flow-through.",
+     "The UV peak had a shoulder during elution.",
+     "The resin had reached the end of its lifetime."
+    ],
+    "a": 0,
+    "e": "Product in the flow-through means it passed the column without binding."
+   },
+   {
+    "q": "Why was the resin ruled out as the cause?",
+    "o": [
+     "Its binding capacity had been checked recently and it had been used for only 30 cycles.",
+     "It had been replaced just before the two batches.",
+     "The supplier confirmed that the resin was new."
+    ],
+    "a": 0,
+    "e": "Recent DBC check and only 30 of 100 cycles used."
+   },
+   {
+    "q": "What was the root cause of the low yield?",
+    "o": [
+     "The load conductivity was too high because a buffer was prepared with the wrong salt concentration.",
+     "The salt gradient was too steep during elution.",
+     "The column was not sanitised after the previous run."
+    ],
+    "a": 0,
+    "e": "Higher conductivity weakens binding to an ion-exchange resin."
+   },
+   {
+    "q": "Which change has been made since the investigation?",
+    "o": [
+     "The salt weight in buffer preparation is now checked by a second person.",
+     "The capture step has been replaced by a polishing step.",
+     "The column is now stored in sodium hydroxide."
+    ],
+    "a": 0,
+    "e": "The buffer record was revised to add a second-person check, and load conductivity is measured before every run."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Which fractions do we pool?",
+  "intro": "Sinéad, a downstream scientist, is writing the method summary for yesterday's polishing run. She talks to Darragh, the operator who ran the column. Later, Marco from QC joins them with the first results.",
+  "lines": [
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Morning, Darragh. Has the polishing column been cleaned after yesterday's run?"},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Yes. It was sanitised with sodium hydroxide last night, and it's been stored in twenty per cent ethanol since then."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Great. I'm writing the method summary for the report. How many fractions were collected?"},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Fourteen. But the elution peak had a shoulder on the right side, so fractions eleven to fourteen were kept separate."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Sensible. Have they been analysed yet?"},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Samples were sent to QC first thing this morning. Marco should have some results by now."},
+   {"spk": "Marco", "voice": "bm_george", "text": "Hi both. The HCP results for fractions four to ten have just come in. They're all within our internal target."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Good news. And the shoulder fractions?"},
+   {"spk": "Marco", "voice": "bm_george", "text": "Their HCP results haven't come back yet. But fraction twelve showed more aggregates on the size-exclusion test, so I'd keep it out of the pool for now."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Agreed. So fractions four to ten will be pooled, and the others will be held until all the results have been reviewed."},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Should I record that decision in the batch record?"},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Yes, please, with who made it and when. I'll write it in the summary too: fractions four to ten were pooled, and fractions eleven to fourteen have been put on hold pending analysis."}
+  ],
+  "questions": [
+   {
+    "q": "How was the polishing column stored after cleaning?",
+    "o": [
+     "In twenty per cent ethanol.",
+     "In sodium hydroxide.",
+     "In elution buffer."
+    ],
+    "a": 0,
+    "e": "It was sanitised with sodium hydroxide and then stored in 20% ethanol."
+   },
+   {
+    "q": "Why were fractions eleven to fourteen kept separate?",
+    "o": [
+     "The elution peak had a shoulder on the right side.",
+     "They were collected after the column was sanitised.",
+     "QC had already rejected them."
+    ],
+    "a": 0,
+    "e": "Darragh mentions a shoulder on the right side of the peak."
+   },
+   {
+    "q": "What does Marco say about fractions four to ten?",
+    "o": [
+     "Their HCP results are within the internal target.",
+     "They contain more aggregates than expected.",
+     "They haven't been tested yet."
+    ],
+    "a": 0,
+    "e": "“They're all within our internal target.”"
+   },
+   {
+    "q": "What is decided at the end?",
+    "o": [
+     "Fractions four to ten are pooled; the others are held pending analysis.",
+     "All fourteen fractions are pooled.",
+     "The run is repeated with a new column."
+    ],
+    "a": 0,
+    "e": "Sinéad: four to ten will be pooled, the others will be held."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "The product was eluted with / using…",
+   "example": "The product was eluted using a linear salt gradient over ten column volumes."
+  },
+  {
+   "phrase": "…pending analysis / pending QC results",
+   "example": "Fractions eleven to fourteen have been put on hold pending analysis."
+  },
+  {
+   "phrase": "So far, … has / have been…",
+   "example": "So far, six batches have been purified with the new controls."
+  },
+  {
+   "phrase": "…, in line with the SOP",
+   "example": "The column was sanitised with sodium hydroxide, in line with the SOP."
+  },
+  {
+   "phrase": "…is within / outside the target",
+   "example": "The HCP level of the pool is within the internal target."
+  }
+ ],
+ "grammar": {
+  "title": "passive in the past and present perfect for method summaries",
+  "blocks": [
+   {
+    "h": "A. Past simple passive: was / were + past participle",
+    "p": "A method summary describes what was done in a finished run. The action is more important than the person, so we use the <strong>past simple passive</strong>: <strong>was</strong> (singular) / <strong>were</strong> (plural) + <strong>past participle</strong>. Don't forget the <em>-ed</em> or the irregular participle.",
+    "wrong": "The column was equilibrate with five column volumes of buffer.",
+    "right": "The column was equilibrated with five column volumes of buffer.",
+    "examples": [
+     "The clarified load was applied at a residence time of five minutes.",
+     "Fourteen fractions were collected during elution.",
+     "The column was washed and then eluted with a salt gradient."
+    ]
+   },
+   {
+    "h": "B. Present perfect passive: has / have been + past participle",
+    "p": "Use the <strong>present perfect passive</strong> for actions up to now or with a result that matters now, often with <em>so far, since, already, yet</em>. The word <strong>been</strong> is essential: without it, the sentence becomes active and means something different.",
+    "wrong": "The resin has used for thirty cycles.",
+    "right": "The resin has been used for thirty cycles.",
+    "examples": [
+     "Six batches have been purified with the new controls so far.",
+     "The buffer preparation record has been revised.",
+     "Have the shoulder fractions been analysed yet?"
+    ]
+   },
+   {
+    "h": "C. Past simple or present perfect?",
+    "p": "With a <strong>finished time</strong> (<em>yesterday, on 12 October, during batch 4417, last night</em>) use the <strong>past simple</strong>. With <strong>no finished time</strong>, or with <em>since, so far, already, yet</em>, use the <strong>present perfect</strong>. In Spanish we can say <em>se ha empaquetado el 12 de octubre</em>; in English this is not possible.",
+    "wrong": "The column has been packed on 12 October.",
+    "right": "The column was packed on 12 October.",
+    "examples": [
+     "The column was sanitised last night and has been stored in 20% ethanol since then.",
+     "The method was validated in 2024 and has not been changed since.",
+     "The pool was filtered yesterday; it hasn't been released yet."
+    ]
+   },
+   {
+    "h": "D. Start with the thing, not with “it”",
+    "p": "Spanish uses <em>se</em> + verb with the subject after it (<em>se eluyó la enzima</em>). In English, the thing goes <strong>first</strong>, then <em>was / has been</em> + participle. Don't start with <em>It was…</em> or put the verb first. Add <strong>by</strong> + agent only when the person or tool is important.",
+    "wrong": "It was eluted the enzyme with a salt gradient.",
+    "right": "The enzyme was eluted with a salt gradient.",
+    "examples": [
+     "The salt weight is now checked by a second person.",
+     "The pooling decision was made by the downstream scientist and QA.",
+     "The aggregates were removed by the polishing step."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Yesterday the column ___ with 0.5 M sodium hydroxide.",
+    "o": ["was sanitised", "has been sanitised", "sanitised"],
+    "a": 0,
+    "e": "Finished time (yesterday) + passive: was + past participle."
+   },
+   {
+    "q": "So far, six batches ___ with the new load conductivity check.",
+    "o": ["have been purified", "were purified", "have purified"],
+    "a": 0,
+    "e": "“So far” = up to now: present perfect passive. “Have purified” is active."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "The resin has been used for thirty cycles.",
+     "The resin has used for thirty cycles.",
+     "The resin has been use for thirty cycles."
+    ],
+    "a": 0,
+    "e": "has + been + past participle (used)."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "The column was packed on 12 October.",
+     "The column has been packed on 12 October.",
+     "The column has packed on 12 October."
+    ],
+    "a": 0,
+    "e": "A specific past date needs the past simple."
+   },
+   {
+    "q": "Which is the best sentence for a method summary?",
+    "o": [
+     "The enzyme was eluted with a linear salt gradient.",
+     "It was eluted the enzyme with a linear salt gradient.",
+     "Was eluted the enzyme with a linear salt gradient."
+    ],
+    "a": 0,
+    "e": "The subject (the enzyme) goes first in an English passive sentence."
+   },
+   {
+    "q": "Fractions eleven to fourteen ___ analysed yet.",
+    "o": ["haven't been", "weren't", "hasn't been"],
+    "a": 0,
+    "e": "“Yet” → present perfect; plural subject → have(n't) been."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "Your plant is preparing the batch report for batch 2611 of a recombinant enzyme. You ran the anion-exchange capture step yesterday. The QA reviewer asks you for a short method summary of that step for the report, including anything that has changed since the last batch.",
+  "task": "Write 100–150 words: a method summary of the capture step. Describe what was done (equilibration, load, wash, elution, fractions, cleaning) and what has changed or been done since. Use at least five passives in the past simple and two in the present perfect, and four words from today's vocabulary.",
+  "checklist": [
+   "A short title or opening sentence (step, batch, date)",
+   "The steps in order: equilibration, load, wash, elution, pooling, cleaning",
+   "At least five past simple passives (was/were + participle)",
+   "At least two present perfect passives (has/have been + participle)",
+   "At least four words from the vocabulary",
+   "A final sentence on results or pending analysis"
+  ],
+  "placeholder": "Capture step, batch 2611. The column was equilibrated with…",
+  "model": [
+   "Method summary: anion-exchange capture step, batch 2611",
+   "The column was equilibrated with five column volumes of equilibration buffer until the outlet pH and conductivity were stable. The conductivity of the load was measured and recorded before loading, in line with the revised SOP. The clarified load was then applied at a residence time of five minutes, and a sample of the flow-through was taken for activity testing.",
+   "After a wash of five column volumes, the enzyme was eluted with a linear salt gradient. Twelve fractions were collected, and fractions three to nine were pooled according to the UV signal. The column was sanitised with sodium hydroxide and stored in 20% ethanol.",
+   "The resin has now been used for 36 cycles. The flow-through sample has been analysed, and no breakthrough has been detected.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "A visitor from a customer company asks you: “How do you purify the enzyme after filtration?” Explain the chromatography steps in about one minute.",
+  "tips": [
+   "Follow the order: capture, then polishing.",
+   "Explain in simple words how the product binds and how it is eluted.",
+   "Use at least three passives (is / was / has been + participle).",
+   "Finish with how you know the run was successful."
+  ],
+  "model": [
+   "After filtration, the enzyme is purified in two chromatography steps.",
+   "First, it is captured on an ion-exchange resin, where most impurities are removed in the flow-through and the wash, and then it is eluted with a salt gradient.",
+   "Next, a polishing step is used to remove host cell proteins and aggregates.",
+   "Every fraction is checked before pooling, and so far all batches this year have been purified within our yield and purity targets."
+  ]
+ },
+ "key_lesson": "In a method summary, put the thing first and use the passive: was/were + participle for what was done in a finished run, and has/have been + participle for what has happened up to now (so far, since, yet)."
+}
