@@ -1,0 +1,118 @@
+{
+ "num": 15,
+ "date": "2 December 2026",
+ "area": "Product · Formulation",
+ "title": "Formulating Microbial Inoculants: Carriers, Viability and Shelf Life",
+ "subtitle": "Learn to talk about carriers, protectants and stability data, explain why living products lose viability, and use quantifiers (few, a little, enough, too much) precisely in specifications.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe how a microbial inoculant is formulated and why its carrier and protectants matter.",
+  "Use <strong>few / a few, little / a little, enough, too much / too many</strong> correctly with technical nouns.",
+  "Understand a conversation about stability data and a customer's storage conditions.",
+  "Write a short, clear product specification note for a customer."
+ ],
+ "vocab": [
+  {"term": "inoculant", "ipa": "ɪˈnɒkjələnt", "meaning": "A product that contains live, beneficial microorganisms, applied to seeds, soil or plants.", "example": "Our pea and bean inoculant contains selected Rhizobium strains."},
+  {"term": "carrier", "ipa": "ˈkæriə", "meaning": "The material that holds and protects the microorganisms in the product, such as peat, clay or a liquid.", "example": "Peat is still a popular carrier because it protects the cells well."},
+  {"term": "viability", "ipa": "ˌvaɪəˈbɪləti", "meaning": "The ability of cells to stay alive and grow; usually measured as a viable count.", "example": "Viability falls quickly if the product is stored in a warm place."},
+  {"term": "shelf life", "ipa": "ˈʃelf laɪf", "meaning": "The period during which a product still meets its specification under the stated storage conditions.", "example": "The liquid formulation has a shelf life of twelve months at four degrees."},
+  {"term": "water activity", "ipa": "ˈwɔːtər ækˈtɪvəti", "meaning": "A measure of the water that is available to microorganisms, from 0 to 1.", "example": "We measure water activity because it affects both survival and contamination."},
+  {"term": "protectant", "ipa": "prəˈtektənt", "meaning": "A substance added to help cells survive stress, for example drying or freezing.", "example": "Trehalose is added as a protectant before the cells are dried."},
+  {"term": "spore-former", "ipa": "ˈspɔː ˌfɔːmə", "meaning": "A bacterium, such as Bacillus, that can produce resistant spores.", "example": "Spore-formers usually survive storage much better than Gram-negative bacteria."},
+  {"term": "gamma-irradiated", "ipa": "ˈɡæmə ɪˈreɪdieɪtɪd", "meaning": "Sterilised using gamma radiation, often used for carriers in sealed bags.", "example": "The peat is gamma-irradiated before the culture is injected into the bags."},
+  {"term": "label claim", "ipa": "ˈleɪbl kleɪm", "meaning": "The minimum quality, such as the viable count, that the label promises until the expiry date.", "example": "The product must still meet the label claim on the last day of its shelf life."},
+  {"term": "maturation", "ipa": "ˌmætʃuˈreɪʃn", "meaning": "A period after filling when the cells multiply and adapt inside the carrier.", "example": "After filling, the bags go through a maturation period before release."},
+  {"term": "cold chain", "ipa": "ˈkəʊld tʃeɪn", "meaning": "Keeping a product at a controlled low temperature during storage and transport.", "example": "A break in the cold chain can reduce the viable count."},
+  {"term": "seed treatment", "ipa": "ˈsiːd ˌtriːtmənt", "meaning": "A chemical or biological product applied to seeds before sowing.", "example": "Some chemical seed treatments are not compatible with live bacteria."}
+ ],
+ "vocab_quiz": [
+  {"q": "The material that holds and protects the cells in the product is the…", "o": ["carrier", "label claim", "cold chain"], "a": 0, "e": "Peat, clay and liquids are common carriers."},
+  {"q": "Trehalose is added as a ___ to help the cells survive drying.", "o": ["protectant", "seed treatment", "spore-former"], "a": 0, "e": "A protectant reduces stress damage to the cells."},
+  {"q": "The minimum viable count promised until the expiry date is the…", "o": ["label claim", "water activity", "maturation"], "a": 0, "e": "The product must meet its label claim for its whole shelf life."},
+  {"q": "Bacillus usually survives storage well because it is a…", "o": ["spore-former", "carrier", "protectant"], "a": 0, "e": "Spores are much more resistant than vegetative cells."},
+  {"q": "The truck's refrigeration failed for six hours. This is a break in the…", "o": ["cold chain", "shelf life", "seed treatment"], "a": 0, "e": "cold chain = controlled low temperature during storage and transport."},
+  {"q": "After filling, the cells multiply inside the bags during the ___ period.", "o": ["maturation", "irradiation", "expiry"], "a": 0, "e": "Maturation happens before the product is released."}
+ ],
+ "reading": {
+  "title": "A Product That Is Still Alive",
+  "words": 360,
+  "paras": [
+   "Most products in a warehouse are finished when they leave the production line. A microbial inoculant is different: it is still alive, and from the day it is made, the number of living cells starts to change. For the formulation team at a small biologicals plant in County Clare, this is the central challenge of the job.",
+   "The plant makes two inoculants for peas and beans, both based on Rhizobium. The first is a peat product. The peat is dried, milled, packed into bags and gamma-irradiated. The liquid culture is then injected into each sealed bag, and the bags go through a maturation period, during which the cells multiply and adapt to the carrier.",
+   "The second product is a liquid formulation. It is easier for farmers to apply, but Gram-negative cells survive less well in it. To help them, the team adds protectants and controls the pH and the water activity of the final product.",
+   "Last spring, a distributor in France reported that a few lots of the liquid product were below the label claim after nine months. The lots had passed every release test, so the team looked at what had happened after release.",
+   "The investigation found two causes. First, the lots had spent several weeks in a warehouse with no temperature control, during a hot period. Second, a change of supplier had left the formulation with too little of one protectant, because the new material was less concentrated.",
+   "The corrective actions were simple but strict. The protectant is now added by concentration, not by volume, and the label states the storage temperature more clearly. The team also started a new stability study that includes a period at a higher temperature, to simulate a break in the cold chain.",
+   "\"With a living product, release is not the end of the story,\" says the QC manager. \"It's the beginning of the shelf life.\"",
+   "<strong>A good inoculant is not the one with the highest count on day one, but the one that still meets its label claim on the last day.</strong>"
+  ],
+  "quote": "With a living product, release is not the end of the story. It's the beginning of the shelf life.",
+  "questions": [
+   {"q": "Why is an inoculant different from most other products?", "o": ["It contains living cells, and their number changes after production.", "It is always stored in a warehouse in France.", "It does not need any release tests."], "a": 0, "e": "It is still alive, so viability changes during storage."},
+   {"q": "What happens to the peat bags before the culture is injected?", "o": ["They are gamma-irradiated.", "They go through a maturation period.", "They are filled with protectant."], "a": 0, "e": "The peat is irradiated first; maturation comes after injection."},
+   {"q": "Why did the formulation contain too little protectant?", "o": ["The new supplier's material was less concentrated.", "The operators forgot to add it.", "The warehouse was too hot."], "a": 0, "e": "The same volume of a weaker material gave too little protectant."},
+   {"q": "Why does the new stability study include a period at a higher temperature?", "o": ["To simulate a break in the cold chain.", "To make the cells multiply faster.", "To shorten the maturation period."], "a": 0, "e": "It shows what happens if the product is not kept cool."}
+  ]
+ },
+ "listening": {
+  "title": "Is the shelf life long enough?",
+  "intro": "Siobhán, from customer service, meets Tomás, a formulation scientist, and Niamh, a QC analyst. A cooperative in Brittany wants to know if the new liquid inoculant will last long enough. Listen to their conversation.",
+  "lines": [
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Thanks for coming. The cooperative in Brittany wants a specification note by Friday. Their main question is the shelf life."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "OK. At four degrees, the new liquid formulation is stable for twelve months. We have data from three lots."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "That's right. At twelve months the counts were still about twice the label claim. So there's a little margin, but not a huge one."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "The problem is that they don't have enough cold storage. They'd like to keep it at room temperature."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Then twelve months is too long. At twenty-five degrees, we lose too many cells after about three months."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Yes. In the stability study, very few samples at twenty-five degrees met the label claim at six months."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "So what can we promise them?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Twelve months at two to eight degrees, or three months at room temperature, not above twenty-five. Nothing more."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Fine. And they also asked if they can mix it with their seed treatment."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "We have little data on that. Some chemical seed treatments kill Rhizobium in a few hours."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Let's be careful. We'll say: apply the inoculant separately, or ask us for a compatibility test first."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Perfect. I'll draft the note today and send it to you both for review tomorrow morning."}
+  ],
+  "questions": [
+   {"q": "What is the problem at the cooperative in Brittany?", "o": ["They don't have enough cold storage.", "They need the product by Friday.", "They use too much seed treatment."], "a": 0, "e": "They would like to keep the product at room temperature."},
+   {"q": "What can the company promise at room temperature?", "o": ["Three months, not above twenty-five degrees.", "Twelve months.", "Six months."], "a": 0, "e": "Twelve months only at two to eight degrees."},
+   {"q": "What did the counts look like at twelve months at four degrees?", "o": ["About twice the label claim.", "Just below the label claim.", "Ten times the label claim."], "a": 0, "e": "There is a little margin, but not a huge one."},
+   {"q": "What will they say about mixing with seed treatments?", "o": ["Apply separately, or ask for a compatibility test first.", "It is always safe.", "It is never possible."], "a": 0, "e": "They have little data, so they are careful."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "…is stable for … at …", "example": "The product is stable for twelve months at two to eight degrees."},
+  {"phrase": "There's a little margin, but…", "example": "There's a little margin, but not enough for storage at room temperature."},
+  {"phrase": "We have little data on…", "example": "We have little data on compatibility with chemical seed treatments."},
+  {"phrase": "To be on the safe side, …", "example": "To be on the safe side, apply the inoculant separately from the seed treatment."},
+  {"phrase": "Nothing more than that.", "example": "We can promise three months at room temperature, nothing more than that."}
+ ],
+ "grammar": {
+  "title": "quantifiers: few, a few, little, a little, enough, too much",
+  "blocks": [
+   {"h": "A. Countable or uncountable?", "p": "Use <strong>few / a few / many</strong> with countable nouns (<em>cells, colonies, lots, bags</em>). Use <strong>little / a little / much</strong> with uncountable nouns (<em>moisture, oxygen, time, data, information</em>). Remember: <em>bacteria</em> is plural (countable), and <em>data</em> is usually uncountable in everyday technical English.", "wrong": "There is a few moisture left in the peat.", "right": "There is a little moisture left in the peat.", "examples": ["A few colonies grew on the contamination plate.", "We added a little protectant to the final volume."]},
+   {"h": "B. few or a few? little or a little?", "p": "<strong>a few / a little</strong> = some, a small amount, but enough (positive). <strong>few / little</strong> = almost none, not enough (negative). In reports, <em>very few</em> and <em>very little</em> are common. Never say <em>only few</em>: say <strong>only a few</strong>.", "wrong": "There's little time, so we can repeat the plate count before shipping.", "right": "There's a little time, so we can repeat the plate count before shipping.", "examples": ["Very few samples met the label claim at twenty-five degrees.", "We have little data on seed treatment compatibility."]},
+   {"h": "C. enough: before nouns, after adjectives", "p": "<strong>enough + noun</strong> (<em>enough cold storage</em>) but <strong>adjective + enough</strong> (<em>high enough, long enough</em>). Use <em>not … enough</em> for a negative result.", "wrong": "The viable count is not enough high for the label claim.", "right": "The viable count is not high enough for the label claim.", "examples": ["We don't have enough sterile bags for the next batch.", "Is twelve months long enough for the customer?"]},
+   {"h": "D. too much, too many, too + adjective", "p": "<strong>too</strong> means more than is acceptable. <strong>too much + uncountable</strong> (<em>too much water</em>), <strong>too many + countable</strong> (<em>too many contaminants</em>), <strong>too + adjective</strong> (<em>too wet, too warm</em>). Don't confuse <em>too</em> with <em>very</em>: <em>very</em> is not a problem, <em>too</em> is.", "wrong": "The peat had too much bacteria after the warm storage.", "right": "The peat had too many contaminating bacteria after the warm storage.", "examples": ["We added too much water, so the carrier was too wet.", "At twenty-five degrees, we lose too many cells after three months."]}
+  ],
+  "quiz": [
+   {"q": "There were only ___ contaminant colonies on the plate, so the result was acceptable.", "o": ["a few", "a little", "much"], "a": 0, "e": "Colonies are countable, and 'only a few' is correct (not 'only few')."},
+   {"q": "Very ___ cells survived the drying step, so the lot failed the label claim.", "o": ["few", "little", "a few"], "a": 0, "e": "Cells are countable; 'very few' = almost none (negative)."},
+   {"q": "We still have ___ time before the truck arrives, so let's repeat the test.", "o": ["a little", "a few", "few"], "a": 0, "e": "Time is uncountable; 'a little' = some, enough to do something (positive)."},
+   {"q": "The viable count is not ___ to meet the label claim.", "o": ["high enough", "enough high", "too high"], "a": 0, "e": "adjective + enough."},
+   {"q": "The peat was too wet because we added ___ water.", "o": ["too much", "too many", "enough"], "a": 0, "e": "Water is uncountable: too much."},
+   {"q": "There aren't ___ sterile bags for the next batch.", "o": ["enough", "too much", "a little"], "a": 0, "e": "enough + plural noun in a negative sentence."}
+  ]
+ },
+ "writing": {
+  "situation": "A farmers' cooperative in Brittany is going to buy your new liquid Rhizobium inoculant for peas and beans. They don't have much cold storage, and they want to know how to store and use the product.",
+  "task": "Write 100–150 words: a product specification note for the cooperative. Include the product, the label claim (use a general wording, e.g. \"minimum viable count stated on the label\"), the shelf life and storage conditions, one warning about seed treatments, and a contact for questions. Use at least four quantifiers (a few, little, enough, too much/many…) and four words from today's vocabulary.",
+  "checklist": ["A clear subject and greeting", "Product name and what it contains", "Shelf life and storage conditions (two to eight degrees / room temperature)", "A warning about mixing with seed treatments", "At least four quantifiers used correctly", "At least four words from the vocabulary", "A contact and a polite closing"],
+  "placeholder": "Subject: Product specification – liquid pea and bean inoculant\n\nDear Ms Le Goff,\nPlease find below the main specifications of …",
+  "model": ["Subject: Product specification – liquid pea and bean inoculant", "Dear Ms Le Goff,", "Please find below the key information about our liquid inoculant for peas and beans.", "The product contains a selected Rhizobium strain in a liquid carrier with protectants. It is guaranteed to meet the minimum viable count stated on the label until the expiry date, if it is stored correctly.", "Shelf life: twelve months at 2–8 °C, or three months at room temperature (not above 25 °C). If you do not have enough cold storage, please order only a few weeks' supply at a time. Too much heat, even for a few days, reduces viability.", "Please do not mix the inoculant with chemical seed treatments: we have little data on compatibility, and some products kill the bacteria quickly. We can carry out a compatibility test on request.", "If you have any questions, please contact me directly.", "Kind regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A farmer asks you why the inoculant must be kept cool and used before the expiry date, when other farm products last for years. Explain in about one minute.",
+  "tips": ["Start with the main idea: the product contains living bacteria.", "Explain what happens to viability in warm conditions.", "Use at least two quantifiers (too much heat, very few cells, enough bacteria…).", "Finish with a practical recommendation: <em>So my advice is…</em>"],
+  "model": ["Unlike a fertiliser, this product contains living bacteria, and they slowly die during storage.", "If it's kept cool, enough cells survive until the expiry date, but too much heat kills them much faster.", "After a few weeks in a hot shed, very few cells may be left, and the product won't work in the field.", "So my advice is to keep it in a fridge, buy only what you need for the season, and use it before the date on the label."]
+ },
+ "key_lesson": "Match the quantifier to the noun: a few / few / too many cells (countable), a little / little / too much moisture (uncountable), and put enough after adjectives: high enough, long enough."
+}
