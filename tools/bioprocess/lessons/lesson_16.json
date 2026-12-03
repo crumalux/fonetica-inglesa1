@@ -1,0 +1,118 @@
+{
+ "num": 16,
+ "date": "3 December 2026",
+ "area": "QC · Microbiology",
+ "title": "Counting Live Cells: Plate Counts, CFU, Viability and Purity Tests",
+ "subtitle": "Learn to talk about plate counts, viability and purity checks, and to describe numbers and trends in QC results with precise, professional English.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use the key vocabulary of microbial enumeration: CFU, serial dilution, countable range, log reduction.",
+  "Describe <strong>numbers and trends</strong> correctly: rise, fall, a slight decrease, by / of / to, approximately.",
+  "Understand a conversation between QC colleagues about batch counts and an atypical colony.",
+  "Write a short, clear QC results report with a trend and a conclusion."
+ ],
+ "vocab": [
+  {"term": "colony-forming unit (CFU)", "ipa": "ˈkɒləni ˈfɔːmɪŋ ˈjuːnɪt", "meaning": "A cell or small cluster of cells that grows into one visible colony on agar.", "example": "The result is reported in CFU per gram of powder."},
+  {"term": "serial dilution", "ipa": "ˈsɪəriəl daɪˈluːʃn", "meaning": "A series of dilutions, usually tenfold, that reduces the number of cells step by step.", "example": "A serial dilution was prepared in sterile peptone water."},
+  {"term": "pour plate", "ipa": "pɔː pleɪt", "meaning": "A method in which the sample is mixed with molten agar in a Petri dish.", "example": "We use pour plates for the release test."},
+  {"term": "spread plate", "ipa": "spred pleɪt", "meaning": "A method in which a small volume of sample is spread over the surface of solid agar.", "example": "On a spread plate, the colonies grow only on the surface."},
+  {"term": "countable range", "ipa": "ˈkaʊntəbl reɪndʒ", "meaning": "The minimum and maximum number of colonies per plate that give a reliable count.", "example": "Only plates within the countable range are used for the calculation."},
+  {"term": "too numerous to count (TNTC)", "ipa": "tuː ˈnjuːmərəs tə kaʊnt", "meaning": "Used for a plate with so many colonies that they cannot be counted accurately.", "example": "The first two dilutions were too numerous to count."},
+  {"term": "enumeration", "ipa": "ɪˌnjuːməˈreɪʃn", "meaning": "The process of counting the number of microorganisms in a sample.", "example": "Enumeration of the probiotic strain is part of every release test."},
+  {"term": "viability", "ipa": "ˌvaɪəˈbɪləti", "meaning": "The ability of cells to stay alive and active.", "example": "Freeze-drying always causes some loss of viability."},
+  {"term": "viable but non-culturable (VBNC)", "ipa": "ˈvaɪəbl bət nɒn ˈkʌltʃərəbl", "meaning": "Describes cells that are alive but cannot form colonies on normal media.", "example": "Stressed cells may enter a viable but non-culturable state."},
+  {"term": "purity test", "ipa": "ˈpjʊərəti test", "meaning": "A test that checks that a culture or product contains only the declared organism.", "example": "The purity test showed no foreign colonies."},
+  {"term": "colony morphology", "ipa": "ˈkɒləni mɔːˈfɒlədʒi", "meaning": "The shape, size, colour, edge and surface of a colony.", "example": "Two colonies had a different colony morphology."},
+  {"term": "log reduction", "ipa": "lɒɡ rɪˈdʌkʃn", "meaning": "A decrease measured on a logarithmic scale; one log means ten times fewer cells.", "example": "The heat treatment gave a five-log reduction."}
+ ],
+ "vocab_quiz": [
+  {"q": "A plate with so many colonies that they cannot be counted is reported as…", "o": ["too numerous to count", "within the countable range", "a spread plate"], "a": 0, "e": "TNTC plates are not used for the calculation."},
+  {"q": "Cells that are alive but cannot form colonies on agar are…", "o": ["viable but non-culturable", "colony-forming units", "pure cultures"], "a": 0, "e": "VBNC cells are not detected by a plate count."},
+  {"q": "A decrease from 10 million to 1 million cells per gram is a…", "o": ["one-log reduction", "two-log reduction", "serial dilution"], "a": 0, "e": "Ten times fewer cells = one log."},
+  {"q": "In a ___, the sample is mixed with molten agar in the dish.", "o": ["pour plate", "spread plate", "purity test"], "a": 0, "e": "In a spread plate, the sample goes on the surface of solid agar."},
+  {"q": "A series of tenfold dilutions is called a…", "o": ["serial dilution", "log reduction", "countable range"], "a": 0, "e": "Serial dilution: 1 in 10, 1 in 100, 1 in 1,000…"},
+  {"q": "The shape, size, colour and edge of a colony are its…", "o": ["colony morphology", "viability", "enumeration"], "a": 0, "e": "Colony morphology is a quick first purity check."}
+ ],
+ "reading": {
+  "title": "Counting What Is Still Alive",
+  "words": 377,
+  "paras": [
+   "At a probiotics plant near Cork, the QC microbiology laboratory receives about forty samples a day: fermentation broth, freeze-dried powder, finished capsules and stability samples. For most of them, the key question is simple: how many living bacteria are there? The answer is rarely that simple.",
+   "The standard method is still the plate count. The sample is suspended in a sterile diluent and a serial dilution is prepared. A defined volume of the chosen dilutions is pour-plated or spread on a suitable agar, and the plates are incubated. Each colony is assumed to come from one colony-forming unit, or CFU, which may be a single cell or a small cluster of cells.",
+   "Only plates within the countable range are used. In this laboratory, the SOP accepts plates with between 30 and 300 colonies. Plates with fewer colonies give a statistically weak result, while crowded plates are reported as too numerous to count. The number of colonies is then multiplied by the dilution factor to give the result in CFU per gram or per millilitre.",
+   "Plate counts have limits. Stressed cells, for example after freeze-drying, may be alive but unable to form colonies on agar. These viable but non-culturable cells are not counted, so a plate count can underestimate the real viability of a product. For this reason, many laboratories also use flow cytometry, which uses fluorescent stains to distinguish cells with intact membranes from cells with damaged ones.",
+   "Purity is the second question. A probiotic should contain only the declared strain. Analysts check this by streaking the sample onto non-selective media, examining colony morphology and performing a Gram stain. Any colony that looks different is isolated and sent for identification.",
+   "Last month, the six-month stability results for one batch caused some discussion. The count had fallen from 210 billion to 140 billion CFU per gram, a drop of roughly a third. \"On a log scale, that is a small change,\" explained Siobhán Walsh, the QC microbiology lead. \"It is well under half a log, and the trend has been steady since month one.\" Replicate counts can also differ noticeably.",
+   "Her advice is useful for anyone who reports microbial counts: <strong>look at the trend, the method variability and the log scale before you describe a change as significant.</strong>"
+  ],
+  "quote": "Look at the trend before you look for a problem.",
+  "questions": [
+   {"q": "According to the text, what does one colony on a plate represent?", "o": ["One CFU, which may be a single cell or a small cluster of cells.", "Exactly one living cell.", "One millilitre of the original sample."], "a": 0, "e": "A CFU may be one cell or a small cluster."},
+   {"q": "Why are plates with fewer than 30 colonies not used?", "o": ["They give a statistically weak result.", "They are probably contaminated.", "They are too numerous to count."], "a": 0, "e": "Too few colonies = weak statistics."},
+   {"q": "Why can a plate count underestimate the viability of a product?", "o": ["Some stressed cells are alive but cannot form colonies.", "Flow cytometry kills some of the cells.", "The dilution factor is not used in the calculation."], "a": 0, "e": "Viable but non-culturable cells are not counted."},
+   {"q": "How did Siobhán interpret the six-month result?", "o": ["As a small change on a log scale, with a steady trend.", "As evidence of contamination.", "As a reason to reject the batch immediately."], "a": 0, "e": "A drop of a third is well under half a log."}
+  ]
+ },
+ "listening": {
+  "title": "Release counts and an odd colony",
+  "intro": "Niamh, a QC analyst, is updating Tomás, the QC microbiology supervisor, on the release results for batch 2417, a freeze-dried probiotic powder.",
+  "lines": [
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Morning, Niamh. Have the counts for batch 2417 come through?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "They have. The powder came in at 180 billion CFU per gram, which is comfortably above the minimum of 100 billion."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Good. How does that compare with the last few batches?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "It's slightly lower. The previous three were all around 200 billion, so it's a drop of roughly ten per cent."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Ten per cent is within normal plate variability, isn't it?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "I think so. And the duplicate plates were very close: 176 and 184 colonies."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Fine. What about purity?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "That's what I wanted to mention. On one of the non-selective plates, there were two small white colonies that looked different from the rest."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Did you Gram stain them?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Yes. They were Gram-positive rods, like our strain, but the colonies were much smaller and flatter. So I've sent them for identification."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Good call. When will we have the result?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "The external lab said Monday. Until then, the batch stays in quarantine."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Agreed. Please add a short note to the trend chart as well, so QA can see the whole picture."}
+  ],
+  "questions": [
+   {"q": "What was the viable count for batch 2417?", "o": ["180 billion CFU per gram.", "100 billion CFU per gram.", "200 billion CFU per gram."], "a": 0, "e": "100 billion is the minimum; 200 billion was the previous batches."},
+   {"q": "How does batch 2417 compare with the previous three batches?", "o": ["It is about ten per cent lower.", "It is about ten per cent higher.", "It is exactly the same."], "a": 0, "e": "A drop of roughly ten per cent."},
+   {"q": "Why were two colonies sent for identification?", "o": ["Their colony morphology was different.", "They were Gram-negative.", "The plate was too numerous to count."], "a": 0, "e": "They were Gram-positive rods, but smaller and flatter."},
+   {"q": "What is the status of the batch until Monday?", "o": ["It stays in quarantine.", "It is released.", "It is rejected."], "a": 0, "e": "The batch stays in quarantine until the identification result."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "The count fell / rose from… to…", "example": "The count fell from 210 billion to 140 billion CFU per gram."},
+  {"phrase": "…which represents a decrease of approximately…", "example": "It fell to 175 billion, which represents a decrease of approximately twelve per cent."},
+  {"phrase": "…has remained stable at around…", "example": "The count has remained stable at around 200 billion CFU per gram."},
+  {"phrase": "…is well within / just above the specification.", "example": "The result is well within the specification."},
+  {"phrase": "This is in line with / consistent with…", "example": "This is in line with the results of previous batches."}
+ ],
+ "grammar": {
+  "title": "describing numbers and trends: increase, decrease, approximately, slightly",
+  "blocks": [
+   {"h": "A. Verbs and nouns of change", "p": "Up: <strong>increase, rise (rose, risen), go up</strong>. Down: <strong>decrease, fall (fell, fallen), drop, decline</strong>. No change: <strong>remain stable, level off</strong>. Careful: <em>rise</em> has no object (the count rises); <em>raise</em> needs an object (we raised the temperature). Most of these words are also nouns: <em>an increase in, a fall in, a drop in</em>.", "wrong": "The viable count raised to 180 billion CFU per gram.", "right": "The viable count rose to 180 billion CFU per gram.", "examples": ["The count fell sharply after freeze-drying.", "There was a small drop in viability during storage.", "The count has remained stable since month three."]},
+   {"h": "B. Prepositions: from, to, by, of, in, at", "p": "<strong>from… to…</strong> = the start and end values. <strong>verb + by</strong> = the size of the change. <strong>noun + of</strong> = the size of the change. <strong>noun + in</strong> = the thing that changes. <strong>at</strong> = a stable level. In Spanish we say <em>disminuyó en un 30 %</em>, but in English it is <em>decreased by 30%</em>.", "wrong": "The count decreased in 30% during the stability study.", "right": "The count decreased by 30% during the stability study.", "examples": ["The count fell from 210 billion to 140 billion CFU per gram.", "There was a decrease of 30% in the viable count.", "The count has stayed at around 200 billion CFU per gram."]},
+   {"h": "C. Size and speed: adjective + noun, verb + adverb", "p": "Use an <strong>adjective before a noun</strong> (<em>a slight decrease, a sharp drop, a steady decline, a gradual increase</em>) and an <strong>adverb after a verb</strong> (<em>decreased slightly, dropped sharply, declined steadily</em>). In QC reports, be careful with <em>significant</em>: it can suggest a statistical test. If you didn't do one, use <em>marked</em> or <em>clear</em>.", "wrong": "There was a slightly decrease in the count.", "right": "There was a slight decrease in the count.", "examples": ["The count decreased slightly between month three and month six.", "We saw a sharp drop in viability after the drying step.", "The count declined steadily over the shelf life."]},
+   {"h": "D. Approximate numbers and logs", "p": "<strong>approximately, about, around, roughly</strong> go directly before the number, with no preposition. <strong>just over / just under</strong> = a little more or less; <strong>well over / well under / well within</strong> = a lot. For microbial counts, also use <strong>log</strong>: a one-log reduction means ten times fewer cells.", "wrong": "The result is approximately of 175 billion CFU per gram.", "right": "The result is approximately 175 billion CFU per gram.", "examples": ["Ninety-eight colonies is just under one hundred.", "The result is well within the specification.", "The pasteurisation step gave a reduction of more than five logs."]}
+  ],
+  "quiz": [
+   {"q": "During the stability study, the count ___ from 210 to 140 billion CFU per gram.", "o": ["fell", "felled", "has fall"], "a": 0, "e": "fall – fell – fallen. 'Felled' means cut down a tree."},
+   {"q": "There was a sharp ___ in viability after freeze-drying.", "o": ["drop", "dropped", "dropping"], "a": 0, "e": "After an adjective (sharp) we need a noun: a sharp drop."},
+   {"q": "The viable count decreased ___ 30%.", "o": ["by", "in", "of"], "a": 0, "e": "verb + by = the size of the change."},
+   {"q": "There was a decrease ___ 30% in the viable count.", "o": ["of", "by", "at"], "a": 0, "e": "noun + of = the size of the change."},
+   {"q": "Between month three and month six, the count increased only ___.", "o": ["slightly", "slight", "a slight"], "a": 0, "e": "After a verb we use an adverb: increased slightly."},
+   {"q": "The specification is 100 colonies. The plate has 98 colonies, so the count is ___ the limit.", "o": ["just under", "just over", "well over"], "a": 0, "e": "98 is a little less than 100: just under."}
+  ]
+ },
+ "writing": {
+  "situation": "You are responsible for QC microbiology. The month-3 stability results for batch LP-2409, a freeze-dried probiotic powder, are ready. Viable count at release: 200 billion CFU/g. Viable count at month 3: 175 billion CFU/g. Minimum specification at the end of shelf life: 100 billion CFU/g. Previous batches lost about 10–15% by month 3. Purity: uniform colony morphology on non-selective agar; Gram stain showed only Gram-positive rods, consistent with the declared strain.",
+  "task": "Write 100–150 words: a short QC results report by email to Fiona, the QA manager. Describe the count and the trend, the purity result and your conclusion. Use at least four trend expressions (fell slightly, a decrease of, approximately, well within…) and four words from today's vocabulary.",
+  "checklist": ["A greeting and a clear first sentence that says what the email is about", "The numbers with the correct prepositions (from… to…, by, of)", "At least four trend expressions (slightly, approximately, remained, well above…)", "At least four words from the vocabulary", "The purity result", "A clear conclusion and the next step", "A polite closing"],
+  "placeholder": "Dear Fiona, Please find below the month-3 stability results for batch LP-2409. The viable count …",
+  "model": ["Dear Fiona,", "Please find below the month-3 stability results for batch LP-2409.", "The viable count fell slightly, from 200 billion CFU per gram at release to approximately 175 billion. This is a decrease of about 12 per cent, which is well under one log and within normal plate count variability. All the plates used for the calculation were within the countable range.", "The purity test was satisfactory. Colony morphology was uniform on the non-selective agar, and the Gram stain showed only Gram-positive rods, consistent with the declared strain.", "Overall, the count has remained well above the minimum specification of 100 billion CFU per gram, and the trend is in line with previous batches. The next test is scheduled for month 6.", "Kind regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A colleague from production asks why the plate count of a freeze-dried powder is lower than the flow cytometry result. Explain it in about one minute.",
+  "tips": ["Start with what each method measures: colonies on agar vs cells with intact membranes.", "Mention stressed or viable but non-culturable cells.", "Use at least two trend or number expressions (slightly lower, roughly, about half a log…).", "Finish with a conclusion: <em>So we look at…</em>"],
+  "model": ["The two methods don't measure exactly the same thing: a plate count only detects cells that can grow into colonies, while flow cytometry counts cells with intact membranes.", "After freeze-drying, some cells are stressed, so they are alive but they can't form colonies on agar straight away.", "That's why the plate count is usually slightly lower, in our case by roughly half a log.", "So we don't compare single numbers; we look at the trend for each method over time."]
+ },
+ "key_lesson": "To describe results, use verb + by (decreased by 12%), noun + of (a decrease of 12%), adverbs after verbs (fell slightly) and adjectives before nouns (a slight fall); put approximately directly before the number."
+}
