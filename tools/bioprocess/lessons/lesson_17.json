@@ -1,0 +1,118 @@
+{
+ "num": 17,
+ "date": "4 December 2026",
+ "area": "Quality · Environmental monitoring",
+ "title": "Cleanrooms and Environmental Monitoring: Grades, Plates and Limits",
+ "subtitle": "Learn the language of cleanroom grades, airflow and microbial monitoring, and give clear recommendations with should, ought to and had better.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe how a cleanroom is designed and monitored: grades, HEPA filters, pressure differentials and airlocks.",
+  "Explain the difference between settle plates, contact plates and active air sampling, and between alert and action limits.",
+  "Give advice and recommendations with <strong>should</strong>, <strong>ought to</strong> and <strong>had better</strong>, and choose the right level of strength.",
+  "Write a short training note for new staff who will work in a cleanroom."
+ ],
+ "vocab": [
+  {"term": "cleanroom grade", "ipa": "ˈkliːnruːm ɡreɪd", "meaning": "The class of a cleanroom (A, B, C or D in EU GMP), based on how clean the air must be.", "example": "Aseptic filling takes place in a Grade A zone with a Grade B background."},
+  {"term": "HEPA filter", "ipa": "ˈhepə ˈfɪltə", "meaning": "A high-efficiency filter that removes almost all particles from the air supplied to a room.", "example": "The HEPA filters are tested for leaks at regular intervals."},
+  {"term": "unidirectional airflow", "ipa": "ˌjuːnɪdəˈrekʃənl ˈeəfləʊ", "meaning": "Clean air that moves in one direction at a steady speed, sweeping particles away from the product.", "example": "Never put your hand between the unidirectional airflow and an open vial."},
+  {"term": "pressure differential", "ipa": "ˈpreʃə ˌdɪfəˈrenʃl", "meaning": "The difference in air pressure between two rooms, which keeps air moving from cleaner to less clean areas.", "example": "The pressure differential between Grade B and Grade C is checked continuously."},
+  {"term": "airlock", "ipa": "ˈeəlɒk", "meaning": "A small room with two doors between areas of different grades; both doors should not be open at the same time.", "example": "Wait until the first door closes before you open the second door of the airlock."},
+  {"term": "gowning", "ipa": "ˈɡaʊnɪŋ", "meaning": "Putting on the special clothing required to enter a cleanroom, in a fixed order.", "example": "New operators must pass a gowning qualification before entering Grade B."},
+  {"term": "settle plate", "ipa": "ˈsetl pleɪt", "meaning": "An open agar plate left in a room for a set time to collect microorganisms that fall from the air.", "example": "Settle plates are placed near the filling needles during the whole operation."},
+  {"term": "contact plate", "ipa": "ˈkɒntækt pleɪt", "meaning": "A plate with a raised agar surface that is pressed onto a surface, a glove or a gown.", "example": "A contact plate is taken from each glove at the end of the session."},
+  {"term": "active air sampling", "ipa": "ˈæktɪv eə ˈsɑːmplɪŋ", "meaning": "Pulling a known volume of air onto agar with a sampler, so the result is given per cubic metre.", "example": "Active air sampling is performed during set-up and filling."},
+  {"term": "alert limit", "ipa": "əˈlɜːt ˈlɪmɪt", "meaning": "A level that gives early warning of a possible drift from normal conditions.", "example": "Two results above the alert limit in one week started a trend review."},
+  {"term": "action limit", "ipa": "ˈækʃn ˈlɪmɪt", "meaning": "A level that, if exceeded, requires an investigation and corrective action.", "example": "Any result above the action limit is handled as a deviation."},
+  {"term": "excursion", "ipa": "ɪkˈskɜːʃn", "meaning": "A result or condition that goes outside its limits for a period of time.", "example": "The pressure excursion lasted ninety seconds while a door was propped open."}
+ ],
+ "vocab_quiz": [
+  {"q": "An open agar plate exposed to the room air to collect falling microorganisms is a…", "o": ["settle plate", "contact plate", "HEPA filter"], "a": 0, "e": "Settle plates collect microorganisms that settle out of the air."},
+  {"q": "To sample a glove or a gown sleeve, you press a ___ onto it.", "o": ["contact plate", "settle plate", "pressure differential"], "a": 0, "e": "Contact plates have a raised agar surface for surfaces and garments."},
+  {"q": "A result above the ___ requires an investigation and corrective action.", "o": ["action limit", "alert limit", "cleanroom grade"], "a": 0, "e": "Alert = early warning; action = investigate and act."},
+  {"q": "The small room between two areas, where only one door should be open at a time, is the…", "o": ["airlock", "excursion", "gowning"], "a": 0, "e": "Airlocks protect the pressure cascade between grades."},
+  {"q": "Air flows from cleaner to less clean areas because of the…", "o": ["pressure differential", "contact plate", "alert limit"], "a": 0, "e": "Higher pressure in the cleaner room pushes air outwards."},
+  {"q": "The pressure dropped below its limit for two minutes. This was a pressure…", "o": ["excursion", "gowning", "settle plate"], "a": 0, "e": "An excursion is a period outside the limits."}
+ ],
+ "reading": {
+  "title": "Invisible Enemies, Visible Data",
+  "words": 360,
+  "paras": [
+   "At a sterile filling plant near Shannon, the most important part of every batch is something that nobody can see: the air. Before a single vial is filled, the facility has to show that the environment around the product is under control.",
+   "The building is divided into zones of different cleanroom grades. Filling happens in a Grade A zone, where HEPA-filtered unidirectional airflow sweeps particles away from open containers. This zone sits inside a Grade B room, which is surrounded by Grade C and Grade D areas. Pressure differentials keep air moving from the cleanest areas towards the less clean ones, and airlocks protect this cascade when people and materials move between rooms.",
+   "However, design is only half of the story. The other half is environmental monitoring. Particle counters run continuously in Grade A. Microbiologists also use three main tools: settle plates that collect microorganisms falling from the air, active air samplers that pull a known volume of air onto agar, and contact plates that are pressed onto surfaces, gloves and gowns.",
+   "Every result is compared with alert and action limits. An alert result is a signal to look more closely; an action result requires an investigation. In Grade A, the revised EU GMP Annex 1 expects no growth at all, and any microorganism that is recovered in Grade A or B is identified to species level.",
+   "\"People are our biggest source of contamination,\" says Niamh Walsh, the site's environmental monitoring lead. \"A good operator moves slowly, keeps their hands out of the airflow and never touches a sterile surface. If you work too fast, you should expect to see it on the plates.\"",
+   "For this reason, gowning is treated as a qualified skill, not a routine. New staff practise in a training room, are sampled with contact plates after gowning, and must pass several times before they enter Grade B.",
+   "Single results matter, but trends often matter more. A slow increase in counts in one room may point to a damaged gasket, a cleaning problem or a change in behaviour long before an action limit is reached.",
+   "As Niamh puts it, <strong>the plates do not lie; they simply tell you what your people and your systems did yesterday.</strong>"
+  ],
+  "quote": "If you work too fast, you should expect to see it on the plates.",
+  "questions": [
+   {"q": "What is the role of the pressure differentials between rooms?", "o": ["To keep air moving from cleaner areas to less clean areas.", "To make the HEPA filters last longer.", "To help settle plates collect more microorganisms."], "a": 0, "e": "The cascade pushes air from the cleanest rooms outwards."},
+   {"q": "Which tool measures microorganisms in a known volume of air?", "o": ["An active air sampler.", "A settle plate.", "A contact plate."], "a": 0, "e": "Active samplers pull a known volume of air onto agar."},
+   {"q": "According to the text, what happens to microorganisms recovered in Grade A or B?", "o": ["They are identified to species level.", "They are only counted, not identified.", "They are ignored if the count is below the alert limit."], "a": 0, "e": "Identification to species level supports the investigation of their source."},
+   {"q": "Why does the text say that trends often matter more than single results?", "o": ["A slow increase can reveal a problem before an action limit is reached.", "Single results are usually wrong.", "Trends are required only in Grade D."], "a": 0, "e": "Trending gives early warning of drift."}
+  ]
+ },
+ "listening": {
+  "title": "A result on a gown sleeve",
+  "intro": "Róisín, a QC microbiologist, meets Ciarán, the filling supervisor, and Aoife, a new operator, after a contact plate from yesterday's filling session gave an unexpected result.",
+  "lines": [
+   {"spk": "Róisín", "voice": "bf_isabella", "text": "Morning, Ciarán. I've just read the plates from yesterday's filling session. The contact plate from Aoife's left sleeve had three colonies."},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "Three? That's above the alert limit for Grade B, isn't it?"},
+   {"spk": "Róisín", "voice": "bf_isabella", "text": "It's above the alert limit, but it's not an action-limit result. All the settle plates and air samples in Grade A were clean."},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "I'm really sorry. Did I do something wrong during gowning?"},
+   {"spk": "Róisín", "voice": "bf_isabella", "text": "Not necessarily. The colonies look like typical skin flora, so we're sending them for identification. But I noticed on the video that you leaned over the line twice to fix a stopper."},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "Yes, that's the risk. You should always use the sterile tongs for stoppers, and you ought to keep your arms below the level of the open vials."},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "I didn't want to stop the line. It was only a few seconds."},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "I understand, but a few seconds in the airflow is enough. Next time, you'd better call me and stop the line. A short stop is much cheaper than a rejected batch."},
+   {"spk": "Róisín", "voice": "bf_isabella", "text": "I'd also recommend a refresher on aseptic behaviour before your next session. It takes about an hour."},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "OK. Should I repeat the gowning qualification as well?"},
+   {"spk": "Róisín", "voice": "bf_isabella", "text": "Not for one alert result. But if we see another one on your gown this month, we'd better review your qualification."},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "Fine. I'll book the refresher for Monday, and Róisín, could you add this result to the monthly trend report?"}
+  ],
+  "questions": [
+   {"q": "Where was the unexpected result found?", "o": ["On a contact plate from Aoife's left sleeve.", "On a settle plate in Grade A.", "In an active air sample in the airlock."], "a": 0, "e": "Three colonies on the contact plate from her left sleeve."},
+   {"q": "How serious is the result?", "o": ["It is above the alert limit but not at the action limit.", "It is above the action limit.", "It is within all limits."], "a": 0, "e": "Róisín says it is above the alert limit, not an action-limit result."},
+   {"q": "What did Aoife do that worried Róisín?", "o": ["She leaned over the line twice to fix a stopper.", "She skipped a step in gowning.", "She left a door of the airlock open."], "a": 0, "e": "The video showed her leaning over the line."},
+   {"q": "When will they review Aoife's gowning qualification?", "o": ["If another result appears on her gown this month.", "On Monday, after the refresher.", "Immediately, before the next shift."], "a": 0, "e": "Only if there is another result on her gown this month."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "It's above the alert limit, but…", "example": "It's above the alert limit, but it's not an action-limit result."},
+  {"phrase": "I'd (strongly) recommend…", "example": "I'd strongly recommend a refresher on aseptic behaviour."},
+  {"phrase": "A … is much cheaper than a …", "example": "A short stop is much cheaper than a rejected batch."},
+  {"phrase": "Not necessarily. …", "example": "Not necessarily. The colonies look like typical skin flora."},
+  {"phrase": "Could you add this to…?", "example": "Could you add this result to the monthly trend report?"}
+ ],
+ "grammar": {
+  "title": "should, ought to, had better for recommendations",
+  "blocks": [
+   {"h": "A. should / shouldn't: the normal way to give advice", "p": "Use <strong>should + base verb</strong> (no <em>to</em>) for advice and recommendations. The negative is <strong>shouldn't</strong>. To ask for advice: <em>Should I…?</em>", "wrong": "You should to disinfect your gloves before you touch the stopper bowl.", "right": "You should disinfect your gloves before you touch the stopper bowl.", "examples": ["You should move slowly in Grade B.", "Operators shouldn't talk over open containers.", "Should I sample the glove before or after the intervention?"]},
+   {"h": "B. ought to: the same meaning, a little more formal", "p": "<strong>ought to + base verb</strong> means the same as <em>should</em>. It is less common, especially in questions. The negative is <strong>ought not to</strong>, but most people say <em>shouldn't</em>.", "wrong": "You ought keep your arms below the open vials.", "right": "You ought to keep your arms below the open vials.", "examples": ["We ought to review the trend data every month.", "New staff ought to practise gowning in the training room first."]},
+   {"h": "C. had better ('d better): a strong warning in a specific situation", "p": "Use <strong>had better + base verb</strong> when there is a <strong>risk or a bad consequence</strong> right now. It refers to the present or near future, not the past, even though it looks like a past form. Negative: <strong>had better not</strong>. Don't use it for general rules.", "wrong": "You had better to call QA. / You hadn't better open the door.", "right": "You'd better call QA now. / You'd better not open the door.", "examples": ["The pressure alarm is on. We'd better stop the filling.", "You'd better not enter until the airlock door has closed."]},
+   {"h": "D. Strength: from advice to obligation", "p": "<em>should / ought to</em> = advice; <em>had better</em> = urgent advice with a warning; <em>must / have to</em> = obligation. Note: EU GMP guidelines are written with <strong>should</strong>, but inspectors expect them to be followed, so don't treat 'should' in Annex 1 as optional.", "examples": ["You should check the plate's expiry date. (advice)", "You'd better replace that torn glove now. (urgent warning)", "Grade A results must be reviewed before batch release. (obligation)"]}
+  ],
+  "quiz": [
+   {"q": "You ___ disinfect your gloves after touching a non-sterile surface.", "o": ["should", "should to", "ought"], "a": 0, "e": "should + base verb, without 'to'."},
+   {"q": "New staff ___ practise gowning several times before entering Grade B.", "o": ["ought to", "ought", "had better to"], "a": 0, "e": "ought always needs 'to'."},
+   {"q": "The pressure alarm in the filling room is sounding. We ___ stop the line now.", "o": ["had better", "had better to", "would better"], "a": 0, "e": "had better + base verb for an urgent situation."},
+   {"q": "Your glove has a small tear. You'd better ___ it before you continue.", "o": ["replace", "to replace", "replacing"], "a": 0, "e": "'d better + base verb."},
+   {"q": "Which is the correct negative?", "o": ["You'd better not open both airlock doors.", "You hadn't better open both airlock doors.", "You'd not better open both airlock doors."], "a": 0, "e": "The negative is had better not + verb."},
+   {"q": "Which sentence is a general recommendation for a training note, not an urgent warning?", "o": ["Operators should keep their hands out of the unidirectional airflow.", "You'd better leave the room immediately.", "We'd better stop the filling now."], "a": 0, "e": "Use should for general advice; had better is for a specific, urgent situation."}
+  ]
+ },
+ "writing": {
+  "situation": "Three new operators will start working in your aseptic filling area next month. Your manager asks you to prepare a short training note about correct behaviour in the cleanroom and why environmental monitoring matters.",
+  "task": "Write 100–150 words: a training note for new staff. Explain briefly how the cleanroom is monitored, then give at least four recommendations and one strong warning. Use should, ought to and had better (at least once each) and four words from today's vocabulary.",
+  "checklist": ["A clear title and a short introduction (who the note is for and why)", "One or two sentences about how the area is monitored (plates, limits)", "At least four recommendations with should / ought to", "One strong warning with had better (not)", "At least four words from the vocabulary", "A short closing (who to contact with questions)"],
+  "placeholder": "Training note: working in the Grade B filling room\nWelcome to the aseptic filling team. This note explains…",
+  "model": ["Training note: working in the Grade B filling room", "Welcome to the aseptic filling team. People are the main source of contamination in a cleanroom, so your behaviour is checked every day with settle plates, active air sampling and contact plates on your gloves and gown. Results above the alert or action limit are always investigated.", "Here is some advice for your first weeks. You should move slowly and keep your hands out of the unidirectional airflow. You ought to disinfect your gloves after touching any non-sterile surface. You should use sterile tongs, never your fingers, for stoppers. In the airlock, you should wait until one door is fully closed before you open the other.", "One warning: if you notice a torn glove or a pressure alarm, you'd better stop and call your supervisor immediately. A short stop is always better than a rejected batch.", "If you have any questions, please contact me or the EM team.", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A visitor from the finance department asks why the plant spends so much money on environmental monitoring. Explain it in about one minute and give one recommendation.",
+  "tips": ["Start with the main idea: we cannot see microorganisms, so we have to measure them.", "Mention two tools (settle plates, contact plates, active air sampling).", "Explain alert and action limits in simple words.", "Finish with a recommendation using <em>should</em> or <em>ought to</em>."],
+  "model": ["In a sterile area, the biggest risk is something we cannot see, so we measure the air, the surfaces and even the operators' gloves every day.", "We use settle plates, active air samplers and contact plates, and we compare every result with an alert limit and an action limit.", "An alert result tells us to look more closely, and an action result starts an investigation, often long before the product is affected.", "In my opinion, we should see monitoring as insurance: a few hundred plates a week are much cheaper than one rejected batch."]
+ },
+ "key_lesson": "Use should / ought to for advice, had better for an urgent warning with a consequence, and must for real obligations — and always add the base verb without 'to' after should and had better."
+}
