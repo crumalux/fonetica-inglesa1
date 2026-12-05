@@ -1,0 +1,117 @@
+{
+ "num": 18,
+ "date": "5 December 2026",
+ "area": "Validation",
+ "title": "Qualifying a New Fermenter: IQ, OQ, PQ and Process Validation",
+ "subtitle": "Learn the language of equipment qualification, follow a project meeting about a delayed OQ, and report project status with the present perfect continuous.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Explain the qualification life cycle, from the URS to IQ, OQ, PQ and process performance qualification.",
+  "Use the <strong>present perfect continuous</strong> to describe ongoing project work and how long it has been going on.",
+  "Understand a weekly project meeting about an OQ failure and a new schedule.",
+  "Write a clear weekly project status update for management and QA."
+ ],
+ "vocab": [
+  {"term": "user requirement specification (URS)", "ipa": "ˈjuːzə rɪˈkwaɪəmənt ˌspesɪfɪˈkeɪʃn", "meaning": "The document that describes what the user needs the equipment or system to do.", "example": "Every OQ test should be traceable to a requirement in the URS."},
+  {"term": "factory acceptance test (FAT)", "ipa": "ˈfæktəri əkˈseptəns test", "meaning": "Tests carried out at the supplier's factory before the equipment is shipped.", "example": "We found two wiring errors during the factory acceptance test in Germany."},
+  {"term": "commissioning", "ipa": "kəˈmɪʃənɪŋ", "meaning": "Engineering activities that bring new equipment into safe, working operation.", "example": "Commissioning showed that the agitator was rotating in the wrong direction."},
+  {"term": "installation qualification (IQ)", "ipa": "ˌɪnstəˈleɪʃn ˌkwɒlɪfɪˈkeɪʃn", "meaning": "Documented proof that the equipment is installed according to the approved design.", "example": "During IQ we checked the material certificates and the calibration of every instrument."},
+  {"term": "operational qualification (OQ)", "ipa": "ˌɒpəˈreɪʃənl ˌkwɒlɪfɪˈkeɪʃn", "meaning": "Documented proof that the equipment works as intended across its operating ranges.", "example": "The alarms and interlocks are challenged during operational qualification."},
+  {"term": "performance qualification (PQ)", "ipa": "pəˈfɔːməns ˌkwɒlɪfɪˈkeɪʃn", "meaning": "Documented proof that the equipment performs consistently under real or simulated production conditions.", "example": "Performance qualification will include three runs with sterile medium."},
+  {"term": "process performance qualification (PPQ)", "ipa": "ˈprəʊses pəˈfɔːməns ˌkwɒlɪfɪˈkeɪʃn", "meaning": "Commercial-scale batches that show the whole process consistently makes product of the required quality.", "example": "The PPQ batches can only start after the PQ report has been approved."},
+  {"term": "acceptance criteria", "ipa": "əkˈseptəns kraɪˈtɪəriə", "meaning": "The pre-defined limits a test result must meet to pass.", "example": "The acceptance criteria are written in the protocol before testing starts."},
+  {"term": "protocol", "ipa": "ˈprəʊtəkɒl", "meaning": "The approved document that describes how a qualification test will be done and judged.", "example": "QA has to approve the protocol before anyone executes it."},
+  {"term": "punch list", "ipa": "ˈpʌntʃ lɪst", "meaning": "A list of small open items that must be fixed before a project is finished.", "example": "There are still six items on the punch list, mostly missing labels."},
+  {"term": "sign off (on)", "ipa": "saɪn ˈɒf", "meaning": "Give formal approval to a document or a stage of work.", "example": "The QA manager signed off the IQ report on Friday."},
+  {"term": "critical path", "ipa": "ˈkrɪtɪkl pɑːθ", "meaning": "The chain of tasks that decides the end date of a project; a delay here delays everything.", "example": "The OQ retest is now on the critical path for the first PPQ batch."}
+ ],
+ "vocab_quiz": [
+  {"q": "Documented proof that the equipment is installed according to the approved design is the…", "o": ["installation qualification", "performance qualification", "punch list"], "a": 0, "e": "IQ = installed correctly (drawings, materials, calibration, utilities)."},
+  {"q": "Tests at the supplier's site before shipment are called the…", "o": ["factory acceptance test", "site acceptance test", "process performance qualification"], "a": 0, "e": "FAT is done at the factory; SAT is done after delivery, on site."},
+  {"q": "The limits that a result must meet to pass, defined before testing, are the…", "o": ["acceptance criteria", "critical path", "user requirements"], "a": 0, "e": "Acceptance criteria must be fixed in advance, not chosen after seeing the data."},
+  {"q": "Missing labels and a loose cable cover are typical items on the…", "o": ["punch list", "protocol", "URS"], "a": 0, "e": "A punch list collects small open items to close before handover."},
+  {"q": "If a task is on the ___, any delay moves the project end date.", "o": ["critical path", "punch list", "commissioning"], "a": 0, "e": "The critical path decides the final date."},
+  {"q": "Before a protocol is executed, QA has to ___ it.", "o": ["sign off", "commission", "punch"], "a": 0, "e": "sign off = give formal approval."}
+ ],
+ "reading": {
+  "title": "From Crate to Qualified Vessel",
+  "words": 340,
+  "paras": [
+   "When a new 1,000-litre fermenter arrived at a contract manufacturer near Shannon last spring, the production team expected to use it within three months. Seven months later, the vessel has been standing in its suite, connected and clean, but it has not produced a single GMP batch. Nobody is surprised. Qualification takes time, and it is supposed to.",
+   "The work started long before the crate was opened. The user requirement specification described what the vessel had to do: working volume, temperature range, agitation, aeration, steam-in-place and data recording. Every later test has to be traceable back to one of these requirements, usually through a traceability matrix.",
+   "At the supplier's factory, engineers carried out the factory acceptance test and found two wiring errors, which were corrected before shipment. On site, commissioning checked that utilities, valves and the agitator worked safely. Then installation qualification confirmed, with documents, that the vessel had been built and installed as designed: material certificates, weld records, drawings and instrument calibration.",
+   "Operational qualification is where the project has been struggling. The team has been testing alarms, interlocks and control loops for five weeks. Most tests have passed, but the jacket temperature loop overshot its set point during a step test and failed the acceptance criteria in the protocol. The supplier has been retuning the controller, and a retest is planned.",
+   "A failed OQ test is not a disaster. It is recorded as a deviation, investigated and closed before the next stage. What would be serious is changing the acceptance criteria after seeing the results.",
+   "Performance qualification will follow, with runs using sterile medium to show that the vessel stays sterile and its controls perform under realistic conditions. Only after the PQ report is approved can process performance qualification begin: commercial-scale batches that demonstrate the whole process, not just the equipment.",
+   "The validation lead summarises it simply: <strong>\"We aren't proving that the fermenter works once. We're proving that it works the same way every time, and that we can show the evidence to an inspector.\"</strong>"
+  ],
+  "quote": "Qualification proves the equipment; process validation proves the process.",
+  "questions": [
+   {"q": "Why must every test be linked to the URS?", "o": ["Because each test has to be traceable to a user requirement.", "Because the supplier writes the URS after the FAT.", "Because the URS replaces the IQ protocol."], "a": 0, "e": "The traceability matrix links requirements to tests."},
+   {"q": "Which activity confirmed material certificates, weld records and calibration?", "o": ["Installation qualification.", "Operational qualification.", "Performance qualification."], "a": 0, "e": "IQ verifies the installation against the design."},
+   {"q": "What happened during the OQ step test?", "o": ["The jacket temperature overshot the set point and failed the acceptance criteria.", "The agitator rotated in the wrong direction.", "The vessel lost sterility during a medium run."], "a": 0, "e": "The temperature loop overshot and failed."},
+   {"q": "According to the text, what would be a serious problem?", "o": ["Changing the acceptance criteria after seeing the results.", "Recording a failed test as a deviation.", "Retesting the temperature loop."], "a": 0, "e": "Criteria must be fixed before testing; a documented failure is normal."}
+  ]
+ },
+ "listening": {
+  "title": "The weekly validation meeting",
+  "intro": "Niamh, the project lead, is chairing the weekly meeting about fermenter FR-301 with Tom, the automation engineer, and Priya from QA. Listen to their update.",
+  "lines": [
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Right, let's start with FR-301. Tom, where are we with the OQ?"},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "We've completed twenty-one of the twenty-four tests. All twenty-one have passed except the jacket temperature step test."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "And how long has the supplier been working on that loop?"},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Since last Tuesday. Their engineer has been retuning the controller remotely, and the overshoot has come down to about half a degree in our dry runs."},
+   {"spk": "Priya", "voice": "bf_emma", "text": "Just to be clear, those dry runs are engineering runs, not protocol execution. The official retest has to follow the approved protocol."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Absolutely. We haven't changed the acceptance criteria, only the tuning parameters, and the change has been raised through change control."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Good. Priya, what's the status of the deviation?"},
+   {"spk": "Priya", "voice": "bf_emma", "text": "I've been reviewing the investigation all week. The root cause is clear: the default tuning from the factory wasn't suitable for our steam supply. I can close it once the retest passes."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "So when can we do the retest?"},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Next Thursday, if the change is approved on Monday. The other three tests can run the same day."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "That means PQ moves by one week, to the fourteenth of January. It's on the critical path, so I'll update the site director today."},
+   {"spk": "Priya", "voice": "bf_emma", "text": "And please add the six punch list items to the report. Two of them are missing instrument tags, and we need those before PQ."}
+  ],
+  "questions": [
+   {"q": "How many OQ tests have been completed so far?", "o": ["Twenty-one of twenty-four.", "Twenty-four of twenty-four.", "Three of twenty-four."], "a": 0, "e": "Tom says they have completed twenty-one of the twenty-four tests."},
+   {"q": "Why does Priya say the dry runs don't count?", "o": ["They are engineering runs, not execution of the approved protocol.", "The supplier did them without permission.", "The overshoot was still too high."], "a": 0, "e": "Only protocol execution counts as qualification evidence."},
+   {"q": "What was the root cause of the failure?", "o": ["The factory default tuning didn't suit the site's steam supply.", "A temperature probe was not calibrated.", "The acceptance criteria were too strict."], "a": 0, "e": "Priya explains the tuning wasn't suitable for their steam supply."},
+   {"q": "What is the new start date for PQ?", "o": ["The fourteenth of January.", "Next Thursday.", "Next Monday."], "a": 0, "e": "Niamh says PQ moves by one week, to 14 January."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "Where are we with…?", "example": "Where are we with the OQ of the CIP skid?"},
+  {"phrase": "We've completed X of Y…", "example": "We've completed eighteen of the twenty-four OQ tests."},
+  {"phrase": "…has been raised through change control.", "example": "The new tuning parameters have been raised through change control."},
+  {"phrase": "…is on the critical path.", "example": "The retest is on the critical path, so any delay moves PQ."},
+  {"phrase": "…moves by (one week) to…", "example": "The first PPQ batch moves by one week to the end of February."}
+ ],
+ "grammar": {
+  "title": "present perfect continuous for project status",
+  "blocks": [
+   {"h": "A. Form and main use", "p": "Form: <strong>has / have been + verb-ing</strong>. Use it for an activity that <strong>started in the past and is still going on now</strong> (or has only just stopped). In status reports it shows that work is <em>in progress</em>.", "wrong": "We are testing the alarms since Monday.", "right": "We have been testing the alarms since Monday.", "examples": ["The team has been executing the OQ protocol for five weeks.", "The supplier has been retuning the temperature controller since Tuesday."]},
+   {"h": "B. Continuous (activity) vs simple (result)", "p": "Use the <strong>continuous</strong> for the activity and its duration. Use the <strong>present perfect simple</strong> for finished results and quantities: <em>how many</em>, <em>how much</em>, <em>already</em>.", "wrong": "We have been completing twenty-one tests.", "right": "We have completed twenty-one tests.", "examples": ["We've been running OQ tests all month, and we've completed twenty-one of them.", "Priya has been reviewing the deviation, but she hasn't closed it yet."]},
+   {"h": "C. How long…? with for and since", "p": "Ask about duration with <strong>How long have you been…?</strong> Use <strong>for</strong> + a period (for three weeks) and <strong>since</strong> + a starting point (since 2 November, since the FAT).", "wrong": "How long are you working on the PQ protocol?", "right": "How long have you been working on the PQ protocol?", "examples": ["How long has the vessel been waiting for the retest?", "It has been waiting since the step test failed."]},
+   {"h": "D. Verbs that don't take the continuous", "p": "State verbs such as <strong>know, need, belong, consist, understand, own</strong> normally stay in the simple form, even for a situation that continues.", "wrong": "We have been knowing about the overshoot since the FAT.", "right": "We have known about the overshoot since the FAT.", "examples": ["The project has needed extra automation support since October.", "QA has known about the punch list items for two weeks."]}
+  ],
+  "quiz": [
+   {"q": "The supplier ___ the controller since last Tuesday.", "o": ["has been retuning", "is retuning", "retuned"], "a": 0, "e": "Activity started in the past and still in progress + since: present perfect continuous."},
+   {"q": "So far we ___ twenty-one of the twenty-four tests.", "o": ["have completed", "have been completing", "are completing"], "a": 0, "e": "A finished quantity takes the present perfect simple."},
+   {"q": "How long ___ on the IQ documents?", "o": ["have you been working", "are you working", "do you work"], "a": 0, "e": "How long + present perfect continuous for duration up to now."},
+   {"q": "The team has been executing the OQ protocol ___ five weeks.", "o": ["for", "since", "during"], "a": 0, "e": "for + a period of time."},
+   {"q": "We ___ about the wiring errors since the FAT.", "o": ["have known", "have been knowing", "are knowing"], "a": 0, "e": "know is a state verb: use the simple form."},
+   {"q": "Which sentence is best for a status report?", "o": ["We have been reviewing the deviation, and the root cause has been identified.", "We have been identifying the root cause yesterday.", "We are reviewing the deviation since Monday."], "a": 0, "e": "Continuous for the ongoing review; simple (passive) for the finished result."}
+  ]
+ },
+ "writing": {
+  "situation": "You are the production lead on the FR-301 fermenter project. Every Friday you send a short status update to the site director and the QA manager.",
+  "task": "Write 100–150 words: this week's status update. Say what the team has been working on, what has been completed, any problem or deviation, the impact on the schedule and the next steps. Use the present perfect continuous at least three times and four words from today's vocabulary.",
+  "checklist": ["A clear subject line and greeting", "What has been in progress this week (present perfect continuous)", "What has been completed (present perfect simple)", "One problem or deviation and its impact on the schedule", "Next steps with dates", "At least four words from the vocabulary", "A short professional closing"],
+  "placeholder": "Subject: FR-301 qualification – weekly status (week 49)\n\nDear Martin and Aisling,\n\nThis week the team has been…",
+  "model": ["Subject: FR-301 qualification – weekly status (week 49)", "Dear Martin and Aisling,", "This week the team has been executing the remaining OQ tests, and we have now completed twenty-one of twenty-four. All of them have passed except the jacket temperature step test, which overshot the set point and failed the acceptance criteria.", "The supplier has been retuning the controller since Tuesday, and the change has been raised through change control. QA has been reviewing the deviation, and the root cause has been identified.", "Impact: the retest is on the critical path, so PQ moves by one week to 14 January. Meanwhile, we have been closing the punch list; six items remain open.", "Next steps: change approval on Monday and the OQ retest on Thursday.", "Best regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A new graduate asks you: \"What's the difference between IQ, OQ and PQ, and where is your project now?\" Answer in about one minute.",
+  "tips": ["Give one simple sentence for each stage: installed, operates, performs.", "Mention that every test comes from the URS and has acceptance criteria.", "Use the present perfect continuous to describe where the project is now.", "Finish with what comes next: <em>After that, …</em>"],
+  "model": ["IQ proves that the equipment has been installed as designed, OQ proves that it works across its operating ranges, and PQ proves that it performs consistently under real conditions.", "Every test is linked to the user requirements and has acceptance criteria that are fixed before we start.", "We've been running the OQ for five weeks, and we've been waiting for one retest since a temperature loop failed.", "After PQ, we'll start the process performance qualification batches."]
+ },
+ "key_lesson": "For project status, use the present perfect continuous for work in progress (we've been testing since…) and the present perfect simple for results (we've completed 21 tests)."
+}
