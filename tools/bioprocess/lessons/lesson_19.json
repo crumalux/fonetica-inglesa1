@@ -1,0 +1,118 @@
+{
+ "num": 19,
+ "date": "6 December 2026",
+ "area": "Quality · Audits",
+ "title": "Preparing for an ISO 9001 or FSSC 22000 Audit",
+ "subtitle": "Learn the language of certification audits, listen to a mock audit on the fermentation floor, and ask polite, correct indirect questions.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe how a site prepares for a certification audit: scope, previous findings, mock recall and people.",
+  "Use <strong>indirect questions</strong> (Could you tell me…? Do you know whether…?) with the correct word order.",
+  "Understand a mock audit interview between QA, a supervisor and an operator.",
+  "Write a list of likely auditor questions with short, evidence-based answers for your team."
+ ],
+ "vocab": [
+  {"term": "certification body", "ipa": "ˌsɜːtɪfɪˈkeɪʃn ˈbɒdi", "meaning": "An independent organisation that audits a company and issues the certificate (for example ISO 9001 or FSSC 22000).", "example": "The certification body has confirmed the audit dates and the names of the two auditors."},
+  {"term": "scope (of certification)", "ipa": "skəʊp", "meaning": "The products, processes and sites that the certificate covers.", "example": "The new freeze-drying line must be included in the scope before the audit."},
+  {"term": "surveillance audit", "ipa": "səˈveɪləns ˈɔːdɪt", "meaning": "A regular audit between recertifications to check that the system is still working.", "example": "This year we only have a surveillance audit, so it will be shorter than the recertification."},
+  {"term": "opening meeting", "ipa": "ˈəʊpənɪŋ ˈmiːtɪŋ", "meaning": "The short meeting at the start of an audit where the auditor confirms the plan, scope and timetable.", "example": "The site director and all department heads attend the opening meeting."},
+  {"term": "objective evidence", "ipa": "əbˈdʒektɪv ˈevɪdəns", "meaning": "Facts that can be checked, such as records, logbooks or data, which show that a requirement is met.", "example": "The auditor asked for objective evidence that the pH probe had been calibrated."},
+  {"term": "nonconformity", "ipa": "ˌnɒnkənˈfɔːməti", "meaning": "A failure to meet a requirement; auditors classify it, for example as major or minor.", "example": "The missing training record was raised as a minor nonconformity."},
+  {"term": "opportunity for improvement (OFI)", "ipa": "ˌɒpəˈtjuːnəti fər ɪmˈpruːvmənt", "meaning": "An auditor's suggestion that is not a nonconformity but could make the system better.", "example": "The auditor noted an opportunity for improvement in how we trend complaints."},
+  {"term": "prerequisite programme (PRP)", "ipa": "ˌpriːˈrekwəzɪt ˈprəʊɡræm", "meaning": "Basic conditions and activities needed for food safety, such as cleaning, pest control, hygiene and maintenance.", "example": "Hoses stored on the floor can be a finding against the prerequisite programmes."},
+  {"term": "HACCP plan", "ipa": "ˈhæsɪp plæn", "meaning": "The document that identifies food safety hazards and the controls, limits and monitoring at critical control points.", "example": "The HACCP plan was updated when we changed the medium sterilisation step."},
+  {"term": "mock recall", "ipa": "ˌmɒk ˈriːkɔːl", "meaning": "A practice exercise that traces a batch back to its materials and forward to its customers.", "example": "Our last mock recall took three hours because one certificate was in the wrong folder."},
+  {"term": "management review", "ipa": "ˈmænɪdʒmənt rɪˈvjuː", "meaning": "A planned meeting where top management reviews the performance of the management system and decides on actions.", "example": "The results of the internal audits are presented at the management review."},
+  {"term": "internal audit", "ipa": "ɪnˈtɜːnl ˈɔːdɪt", "meaning": "An audit that the company carries out on its own system, using trained staff who don't audit their own work.", "example": "An internal audit in October found that two SOPs were overdue for review."}
+ ],
+ "vocab_quiz": [
+  {"q": "The independent organisation that audits the site and issues the certificate is the…", "o": ["certification body", "management review", "prerequisite programme"], "a": 0, "e": "The certification body carries out the external audit and grants the certificate."},
+  {"q": "Records, logbooks and data that show a requirement is met are…", "o": ["objective evidence", "opportunities for improvement", "scope"], "a": 0, "e": "Auditors base their conclusions on objective evidence, not on what people say they usually do."},
+  {"q": "Cleaning, pest control and staff hygiene are examples of…", "o": ["prerequisite programmes", "nonconformities", "surveillance audits"], "a": 0, "e": "PRPs are the basic hygiene and operating conditions for food safety."},
+  {"q": "A practice exercise that traces a batch backwards and forwards is a…", "o": ["mock recall", "opening meeting", "HACCP plan"], "a": 0, "e": "A mock recall tests traceability before a real problem happens."},
+  {"q": "An auditor's suggestion that is NOT a failure to meet a requirement is an…", "o": ["opportunity for improvement", "nonconformity", "internal audit"], "a": 0, "e": "An OFI is a suggestion; a nonconformity is a failure to meet a requirement."},
+  {"q": "The products, processes and sites that a certificate covers are its…", "o": ["scope", "evidence", "review"], "a": 0, "e": "If a new line isn't in the scope, the certificate doesn't cover it."}
+ ],
+ "reading": {
+  "title": "Ready on an Ordinary Tuesday",
+  "words": 376,
+  "paras": [
+   "At a plant near Limerick that produces fermented dairy cultures and probiotic ingredients, the quality team has a familiar date in the calendar: in three weeks, the certification body will arrive for an integrated audit. It will combine the FSSC 22000 recertification audit and the ISO 9001 surveillance audit on the same days, carried out by two auditors.",
+   "The two standards look at the site from different angles. ISO 9001 asks whether the quality management system is planned, controlled and improved: customer requirements, internal audits, management review and corrective actions. FSSC 22000 builds on ISO 22000 and adds sector prerequisite programmes and its own additional requirements, so the auditors will also look closely at the HACCP plan, hygiene, allergen control, food defence and food fraud.",
+   "Preparation started with the scope of certification. Does the certificate still describe what the plant really makes? Last year a freeze-dried culture line was added, so the quality manager checked that it had been included in the food safety management system and in the hazard analysis.",
+   "Next, the team reviewed the findings of the last audit. Each nonconformity needed a root cause, a corrective action and evidence that the action had worked. Auditors almost always ask about previous findings, and a corrective action that was closed on paper but never verified is an easy new finding.",
+   "The most useful exercise, however, was a mock recall. The quality team chose a finished batch at random and asked the warehouse and production to trace it back to its raw materials, packaging and starter culture, and forward to the customers. It took longer than expected, because one supplier's certificate of analysis had been filed in the wrong folder.",
+   "Finally, the team prepared people, not just documents. Supervisors practised answering questions with objective evidence, such as a record, a logbook entry or a trend chart, rather than \"we always do it like that\". Operators were reminded that it is perfectly acceptable to say, \"I don't know, but I can show you where to find it.\"",
+   "The quality manager puts it this way: <strong>\"An audit isn't an exam you can cram for. The auditor wants to see the system working on an ordinary Tuesday, so our job is to make every Tuesday ready for an audit.\"</strong>"
+  ],
+  "quote": "Show the evidence, not the habit.",
+  "questions": [
+   {"q": "Why did the quality manager check the scope of certification?", "o": ["A new freeze-dried culture line had been added last year.", "The certification body had changed its auditors.", "The ISO 9001 certificate had expired."], "a": 0, "e": "The new line had to be included in the food safety system and the hazard analysis."},
+   {"q": "According to the text, what is an easy new finding for an auditor?", "o": ["A corrective action closed on paper but never verified.", "A nonconformity with a clear root cause.", "A mock recall that finds a misfiled document."], "a": 0, "e": "Corrective actions need evidence that they actually worked."},
+   {"q": "Why did the mock recall take longer than expected?", "o": ["A supplier's certificate of analysis was in the wrong folder.", "The warehouse could not find the finished batch.", "The starter culture had no lot number."], "a": 0, "e": "One certificate of analysis had been filed in the wrong place."},
+   {"q": "What did the team tell operators about answering auditors?", "o": ["It is acceptable to say they don't know and show where to find the information.", "They should always give an answer, even if they are not sure.", "They should send every question to the quality manager."], "a": 0, "e": "Saying \"I don't know, but I can show you where to find it\" is honest and acceptable."}
+  ]
+ },
+ "listening": {
+  "title": "A mock audit on the fermentation floor",
+  "intro": "One week before the real audit, Siobhán from QA is playing the auditor. She interviews Darragh, the fermentation supervisor, and Marek, an operator. Listen to how she asks her questions and how they answer.",
+  "lines": [
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Good morning, Darragh. Let's treat this as the real audit. Could you tell me what the team is working on today?"},
+   {"spk": "Darragh", "voice": "bm_george", "text": "Of course. We're running batch 4471 in fermenter F-12. It's a lactic acid culture for a yoghurt customer, and we inoculated it at six o'clock this morning."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Thank you. Can you show me how you know that the right starter culture was used?"},
+   {"spk": "Darragh", "voice": "bm_george", "text": "Yes. The culture lot number is in the batch record. Marek, could you open it for her?"},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "Sure. Here it is: culture lot C-2209, scanned from the vial label and checked by a second person at five past six."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Good. I'd also like to know when the pH probe was last calibrated."},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "This morning, before inoculation. The two-point calibration is in the logbook, with the buffer lot numbers."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "And do you know whether those buffers are still in date?"},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "Let me check. Yes, both of them expire in March."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Fine. Darragh, could you explain what you would do if the cooling failed during the fermentation?"},
+   {"spk": "Darragh", "voice": "bm_george", "text": "Honestly, I don't remember every step. But the response is in SOP F-031, and I can show you where it is in the system."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "That's actually a good answer. Auditors prefer that to a guess. One small point, though: the hose at the cleaning station is lying on the floor. In the real audit, that could be a finding against the prerequisite programmes."},
+   {"spk": "Darragh", "voice": "bm_george", "text": "Fair enough. We'll put it back on the hose reel today and remind the whole shift."}
+  ],
+  "questions": [
+   {"q": "How does the team prove that the right starter culture was used?", "o": ["The lot number was scanned into the batch record and checked by a second person.", "Darragh remembers the vial from the freezer.", "The customer sends the culture with a certificate."], "a": 0, "e": "Marek shows lot C-2209 in the batch record, scanned and second-person checked."},
+   {"q": "When was the pH probe calibrated?", "o": ["This morning, before inoculation.", "Last week, during maintenance.", "At the end of the previous batch."], "a": 0, "e": "Marek says it was calibrated this morning, before inoculation."},
+   {"q": "Why does Siobhán say Darragh's answer about the cooling failure is good?", "o": ["He admits he doesn't remember every step and shows where the procedure is, instead of guessing.", "He describes every step of the SOP from memory.", "He says the cooling system never fails."], "a": 0, "e": "Auditors prefer an honest answer with a reference to the procedure."},
+   {"q": "What problem does Siobhán find?", "o": ["A hose at the cleaning station is lying on the floor.", "The buffers are out of date.", "The batch record is missing the culture lot."], "a": 0, "e": "The hose on the floor could be a finding against the PRPs."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "Could you show me…?", "example": "Could you show me the calibration record for this probe?"},
+  {"phrase": "Let me check that for you.", "example": "Let me check that for you; the certificate should be in the supplier file."},
+  {"phrase": "I'm not sure, but I can show you where to find it.", "example": "I'm not sure of the exact limit, but I can show you where to find it in the HACCP plan."},
+  {"phrase": "Here's the record that shows…", "example": "Here's the record that shows the CIP cycle was completed and verified."},
+  {"phrase": "Just to make sure I understand, are you asking whether…?", "example": "Just to make sure I understand, are you asking whether the deviation was closed or whether the CAPA was effective?"}
+ ],
+ "grammar": {
+  "title": "indirect questions: Could you tell me…? Do you know whether…?",
+  "blocks": [
+   {"h": "A. Wh- questions: no inversion after the opening phrase", "p": "Indirect questions are more polite, so auditors and colleagues use them a lot. Start with <strong>Could you tell me / Do you know / Can you explain</strong> + <strong>wh-word + subject + verb</strong>. The second part uses normal sentence word order, not question order.", "wrong": "Could you tell me where are the batch records?", "right": "Could you tell me where the batch records are?", "examples": ["Could you tell me when the HACCP plan was last reviewed?", "Do you know who approved the cleaning validation report?"]},
+   {"h": "B. No do / does / did in the indirect part", "p": "In a direct question we add <strong>do, does, did</strong>. In an indirect question we drop them and put the main verb in the correct tense.", "wrong": "Can you explain how do you verify the metal detector?", "right": "Can you explain how you verify the metal detector?", "examples": ["Could you tell me how often you check the pest control traps?", "Do you know when the supplier sent the new certificate?"]},
+   {"h": "C. Yes/no questions: if or whether", "p": "When the direct question has no wh-word (Is…? Was…? Did…?), use <strong>if</strong> or <strong>whether</strong>. <em>Whether</em> is a little more formal and common in written audit language, and it is the usual choice before <em>or not</em>.", "wrong": "Do you know is the balance calibrated?", "right": "Do you know whether the balance is calibrated?", "examples": ["Could you check if the buffers are still in date?", "The auditor asked whether the corrective action had been verified or not."]},
+   {"h": "D. Statements that introduce a question", "p": "Some openings are statements, not questions: <strong>I'd like to know…, I wonder…, I'm not sure…</strong>. They also use normal word order, and they end with a <strong>full stop</strong>, not a question mark.", "wrong": "I'd like to know when was the probe calibrated?", "right": "I'd like to know when the probe was calibrated.", "examples": ["I wonder whether the new line is included in the scope.", "I'm not sure who is responsible for the mock recall."]}
+  ],
+  "quiz": [
+   {"q": "Could you tell me where ___?", "o": ["the cleaning records are", "are the cleaning records", "do the cleaning records are"], "a": 0, "e": "Indirect question: subject + verb (the records are), no inversion."},
+   {"q": "Do you know ___ the scales were calibrated this month?", "o": ["whether", "that", "what"], "a": 0, "e": "A yes/no question becomes indirect with whether (or if)."},
+   {"q": "Can you explain how ___ the metal detector?", "o": ["you check", "do you check", "you do check"], "a": 0, "e": "Drop do/does/did in the indirect part: how you check."},
+   {"q": "I'd like to know when ___ last updated.", "o": ["the HACCP plan was", "was the HACCP plan", "did the HACCP plan"], "a": 0, "e": "Normal word order after I'd like to know: the plan was updated."},
+   {"q": "Which sentence is correctly written?", "o": ["I wonder who approved this deviation.", "I wonder who approved this deviation?", "I wonder who did approve this deviation."], "a": 0, "e": "I wonder… is a statement: full stop, and no did."},
+   {"q": "Choose the correct indirect question.", "o": ["Could you tell me what the acceptance criteria were?", "Could you tell me what were the acceptance criteria?", "Could you tell me what did the acceptance criteria were?"], "a": 0, "e": "wh-word + subject + verb: what the acceptance criteria were."}
+  ]
+ },
+ "writing": {
+  "situation": "Your site has an FSSC 22000 and ISO 9001 audit in two weeks. You want to prepare the fermentation team, so you send them a short list of questions the auditors may ask, with good answers.",
+  "task": "Write 100–150 words: an email with four or five likely auditor questions and a short answer to each. Write every question as an indirect question (Could you tell me…? Do you know whether…? Can you explain how…?). Each answer should point to objective evidence. Use at least four words from today's vocabulary.",
+  "checklist": ["A clear subject line and greeting", "Four or five questions, all written as indirect questions", "Correct word order: wh-word + subject + verb, or whether / if", "Each answer points to a record, logbook or SOP (objective evidence)", "At least four words from the vocabulary", "One piece of advice for answering auditors", "A short professional closing"],
+  "placeholder": "Subject: Audit preparation – likely questions for the fermentation team\n\nHi all,\n\nHere are some questions the auditors may ask:\n1. Could you tell me…",
+  "model": ["Subject: Audit preparation – likely questions for the fermentation team", "Hi all,", "Here are five questions the auditors may ask, with short answers based on objective evidence:", "1. Could you tell me how you know the right culture was used? – The culture lot is scanned into the batch record and checked by a second person.", "2. Do you know when the pH probe was last calibrated? – Before every batch; the results are in the calibration logbook.", "3. Can you explain what happens if the medium sterilisation temperature is not reached? – The batch is put on hold and a deviation is raised, as described in the SOP.", "4. Could you show me where the cleaning records are? – In the CIP folder and in the control system.", "5. Do you know whether last year's nonconformities are closed? – Yes; the evidence is in the CAPA log.", "If you don't know an answer, say so and show where to find it.", "Best regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "During the audit, the auditor asks you: \"Could you explain how you would trace a finished batch back to its raw materials?\" Answer in about one minute, and ask one polite indirect question to check what the auditor wants to see.",
+  "tips": ["Start by checking the question: <em>Just to make sure I understand, would you like…?</em>", "Describe the trace in steps: finished batch → batch record → materials and culture lots → suppliers.", "Mention objective evidence: batch record, lot numbers, certificates of analysis.", "Offer to show it: <em>I can show you our last mock recall.</em>"],
+  "model": ["Just to make sure I understand, could you tell me whether you'd like to see a live trace or the results of our last mock recall?", "We start from the batch number on the finished product, and the batch record shows the lot numbers of every raw material, the packaging and the starter culture.", "From those lot numbers we can find the supplier, the date of receipt and the certificate of analysis, and the dispatch records show which customers received the batch.", "In our last mock recall we completed the whole trace in under three hours, and I can show you the report."]
+ },
+ "key_lesson": "In indirect questions, keep normal word order after the opening phrase (Could you tell me where the records are?), drop do/does/did, and use whether or if for yes/no questions."
+}
