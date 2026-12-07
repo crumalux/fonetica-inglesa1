@@ -1,0 +1,488 @@
+{
+ "num": 20,
+ "date": "7 December 2026",
+ "area": "Continuous improvement · Lean Six Sigma",
+ "title": "Lean Six Sigma in a Bioprocess Plant: Reducing Batch Failures",
+ "subtitle": "Learn the language of DMAIC projects, listen to an improvement proposal for a contamination problem, and use the second conditional to make polite, persuasive proposals.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe the steps of a DMAIC project to reduce batch failures: charter, data, root cause, improvement and control.",
+  "Use the <strong>second conditional</strong> (If we installed…, we would…) to present proposals politely and tentatively.",
+  "Understand a meeting where an engineer presents an improvement proposal to a manager and QA.",
+  "Write a short improvement proposal for your manager, supported by data."
+ ],
+ "vocab": [
+  {
+   "term": "DMAIC",
+   "ipa": "dəˈmeɪɪk",
+   "meaning": "The five phases of a Six Sigma improvement project: Define, Measure, Analyse, Improve and Control.",
+   "example": "We followed DMAIC, so we didn't propose any solution until we had analysed the data."
+  },
+  {
+   "term": "project charter",
+   "ipa": "ˈprɒdʒekt ˈtʃɑːtə",
+   "meaning": "A short document that defines the problem, the goal, the scope, the team and the timeline of an improvement project.",
+   "example": "The project charter set a clear goal: halve the batch failure rate within nine months."
+  },
+  {
+   "term": "critical to quality (CTQ)",
+   "ipa": "ˈkrɪtɪkl tə ˈkwɒləti",
+   "meaning": "A measurable characteristic that the customer needs and that decides whether the product is acceptable.",
+   "example": "Final enzyme activity is the most important CTQ for our brewing customers."
+  },
+  {
+   "term": "Pareto chart",
+   "ipa": "pəˈriːtəʊ tʃɑːt",
+   "meaning": "A bar chart that shows causes from the most frequent to the least frequent, so you can see the few causes that explain most problems.",
+   "example": "The Pareto chart showed that three causes explained most of the failed batches."
+  },
+  {
+   "term": "fishbone diagram",
+   "ipa": "ˈfɪʃbəʊn ˈdaɪəɡræm",
+   "meaning": "A cause-and-effect diagram (also called an Ishikawa diagram) that groups possible causes under headings such as methods, materials, machines and people.",
+   "example": "Operators added several causes to the fishbone diagram that the engineers hadn't considered."
+  },
+  {
+   "term": "root cause",
+   "ipa": "ruːt kɔːz",
+   "meaning": "The basic reason why a problem happens; if you remove it, the problem shouldn't come back.",
+   "example": "The root cause wasn't the operator but a transfer step with no time limit."
+  },
+  {
+   "term": "control chart",
+   "ipa": "kənˈtrəʊl tʃɑːt",
+   "meaning": "A graph of a process result over time with a centre line and control limits, used to see whether the process is stable.",
+   "example": "We plot the age of every seed culture on a control chart."
+  },
+  {
+   "term": "special-cause variation",
+   "ipa": "ˈspeʃl kɔːz ˌveəriˈeɪʃn",
+   "meaning": "Variation that comes from a specific, identifiable cause rather than from the normal random noise of the process.",
+   "example": "The points outside the control limits were special-cause variation linked to weekend transfers."
+  },
+  {
+   "term": "process capability (Cpk)",
+   "ipa": "ˈprəʊses ˌkeɪpəˈbɪləti",
+   "meaning": "A number that compares the spread and the centring of a process with its specification limits; a higher Cpk means fewer results out of specification.",
+   "example": "Process capability for final activity improved after we standardised the seed age."
+  },
+  {
+   "term": "right first time (RFT)",
+   "ipa": "raɪt fɜːst taɪm",
+   "meaning": "The percentage of batches that meet all requirements without rework, reprocessing or deviations.",
+   "example": "Our right-first-time rate went up from 90 to 96 per cent."
+  },
+  {
+   "term": "error-proofing (poka-yoke)",
+   "ipa": "ˈerə ˌpruːfɪŋ",
+   "meaning": "A simple design or system feature that prevents a mistake or makes it immediately visible.",
+   "example": "As an error-proofing step, the batch record won't let you continue if the seed age is outside the range."
+  },
+  {
+   "term": "standard work",
+   "ipa": "ˈstændəd wɜːk",
+   "meaning": "The agreed best way to do a task, written down so that every shift does it the same way.",
+   "example": "The new seed transfer window is now part of standard work on all shifts."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "A bar chart that ranks causes from the most frequent to the least frequent is a…",
+   "o": [
+    "Pareto chart",
+    "control chart",
+    "project charter"
+   ],
+   "a": 0,
+   "e": "A Pareto chart helps you find the few causes that explain most problems."
+  },
+  {
+   "q": "The document that defines the problem, goal, scope and team of a project is the…",
+   "o": [
+    "project charter",
+    "fishbone diagram",
+    "standard work"
+   ],
+   "a": 0,
+   "e": "The charter is written in the Define phase."
+  },
+  {
+   "q": "Points outside the control limits that come from an identifiable cause show…",
+   "o": [
+    "special-cause variation",
+    "process capability",
+    "right first time"
+   ],
+   "a": 0,
+   "e": "Special-cause variation has a specific cause that you can find and remove."
+  },
+  {
+   "q": "A system that blocks a step when the input is wrong is an example of…",
+   "o": [
+    "error-proofing",
+    "a Pareto chart",
+    "a CTQ"
+   ],
+   "a": 0,
+   "e": "Error-proofing (poka-yoke) prevents the mistake instead of relying on memory."
+  },
+  {
+   "q": "The percentage of batches that meet all requirements without rework is the…",
+   "o": [
+    "right-first-time rate",
+    "root cause",
+    "control limit"
+   ],
+   "a": 0,
+   "e": "RFT measures how many batches are good the first time."
+  },
+  {
+   "q": "In DMAIC, the letter A stands for…",
+   "o": [
+    "Analyse",
+    "Approve",
+    "Audit"
+   ],
+   "a": 0,
+   "e": "Define, Measure, Analyse, Improve, Control."
+  }
+ ],
+ "reading": {
+  "title": "One Batch in Ten",
+  "words": 379,
+  "paras": [
+   "At a plant in County Cork that produces enzymes for the food and brewing industries by submerged fermentation, the production team had a number that nobody liked. Over the previous year, roughly one batch in ten had failed its specification or needed rework. Every failed batch meant wasted raw materials, about four days of lost fermenter time and, sometimes, a late delivery.",
+   "The site director asked the continuous improvement team to run a Lean Six Sigma project, following the DMAIC structure: Define, Measure, Analyse, Improve and Control. In the Define phase, the team wrote a project charter with a clear goal: to halve the batch failure rate within nine months, without buying new equipment.",
+   "Before discussing solutions, the team measured. They reviewed 140 batch records and the related deviation reports and built a Pareto chart of the reasons for failure. Three causes explained most of the problem: low final enzyme activity, microbial contamination and variable raw materials. Low activity alone accounted for almost half of the failures.",
+   "In the Analyse phase, operators, QC analysts and engineers met for a fishbone workshop and listed possible causes under methods, materials, machines, measurement and people. The data then pointed in one direction. A control chart of seed culture age showed special-cause variation: when the transfer to the production fermenter was delayed, mostly at weekends, the seed was older than the process description allowed, and those batches tended to give lower activity.",
+   "The improvements were small and cheap. The team defined a fixed transfer window, added a visual timer on the seed vessel and introduced an error-proofing step: the electronic batch record now blocks the transfer if the seed age is outside the validated range. Because the change affected a GMP process, it went through change control first.",
+   "In the Control phase, the new transfer window became part of standard work, every shift was trained, and the seed-age control chart is now reviewed at the weekly production meeting. After six months, the failure rate had fallen from about ten per cent to four per cent, and the right-first-time rate was the highest the site had recorded.",
+   "The continuous improvement lead is clear about the lesson: <strong>\"Nobody here was careless. The process made the mistake easy, so we changed the process, not the people.\"</strong>"
+  ],
+  "quote": "Fix the process, not the people.",
+  "questions": [
+   {
+    "q": "What was the goal written in the project charter?",
+    "o": [
+     "To halve the batch failure rate within nine months without new equipment.",
+     "To buy a new production fermenter within nine months.",
+     "To remove all contamination from the plant."
+    ],
+    "a": 0,
+    "e": "The charter set the goal of halving the failure rate in nine months, without new equipment."
+   },
+   {
+    "q": "What did the Pareto chart show?",
+    "o": [
+     "Three causes explained most failures, and low activity was almost half of them.",
+     "Contamination was the only cause of failed batches.",
+     "All causes were equally frequent."
+    ],
+    "a": 0,
+    "e": "Low activity, contamination and raw materials explained most failures; low activity was almost half."
+   },
+   {
+    "q": "What did the control chart of seed culture age reveal?",
+    "o": [
+     "Delayed transfers, mostly at weekends, produced older seed and lower activity.",
+     "The seed culture was always too young at transfer.",
+     "The night shift used the wrong culture medium."
+    ],
+    "a": 0,
+    "e": "Special-cause variation linked delayed weekend transfers to older seed and lower activity."
+   },
+   {
+    "q": "Why did the change go through change control?",
+    "o": [
+     "Because it affected a GMP process.",
+     "Because the new equipment was expensive.",
+     "Because the customer asked for it."
+    ],
+    "a": 0,
+    "e": "Changes to a GMP process need change control before they are implemented."
+   }
+  ]
+ },
+ "listening": {
+  "title": "A proposal to stop contaminations",
+  "intro": "Aoife, a process engineer, presents an improvement proposal to Conor, the production manager, and Ruth from QA. The problem is contamination in the production fermenters. Listen to how she makes her proposal.",
+  "lines": [
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Thanks for coming, both of you. As you know, contamination is now our second biggest cause of failed batches. We've had five this year."
+   },
+   {
+    "spk": "Conor",
+    "voice": "bm_george",
+    "text": "Five too many. What did the analysis show?"
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Four of the five were linked to the feed line. It's connected by hand with a flexible hose after the main sterilisation, and that connection is the weak point."
+   },
+   {
+    "spk": "Ruth",
+    "voice": "bf_emma",
+    "text": "That matches the deviation reports. The same connection appears in almost every investigation."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "So my proposal is this. If we installed a fixed, hard-piped feed line with its own steam barrier, we would remove the manual connection completely."
+   },
+   {
+    "spk": "Conor",
+    "voice": "bm_george",
+    "text": "How much would that cost?"
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "About thirty-eight thousand euro per fermenter. Based on what the failed batches cost us this year, the payback would be under twelve months."
+   },
+   {
+    "spk": "Conor",
+    "voice": "bm_george",
+    "text": "That's a lot for this year's budget. If you were in my position, where would you start?"
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "I'd start with fermenter three. It had two of the five contaminations, so we would see the effect sooner."
+   },
+   {
+    "spk": "Ruth",
+    "voice": "bf_emma",
+    "text": "From a quality point of view, it would need a change control, and we'd have to requalify the sterilisation cycle for the new line."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Of course. If we raised the change control this week, could validation fit the runs in before the end of January?"
+   },
+   {
+    "spk": "Ruth",
+    "voice": "bf_emma",
+    "text": "I think so, as long as engineering sends us the drawings in time."
+   },
+   {
+    "spk": "Conor",
+    "voice": "bm_george",
+    "text": "All right. Let's do fermenter three first, and we'll decide on the others when we see the data in spring."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What were most of the contaminations linked to?",
+    "o": [
+     "The manual hose connection of the feed line.",
+     "The quality of the raw materials.",
+     "The air filters on the fermenters."
+    ],
+    "a": 0,
+    "e": "Four of the five were linked to the feed line connected by hand with a flexible hose."
+   },
+   {
+    "q": "Why does Aoife suggest starting with fermenter three?",
+    "o": [
+     "It had two of the five contaminations, so the effect would be visible sooner.",
+     "It is the cheapest fermenter to modify.",
+     "It is the only fermenter with a feed line."
+    ],
+    "a": 0,
+    "e": "Fermenter three had two of the five contaminations."
+   },
+   {
+    "q": "What does Ruth say the change would need?",
+    "o": [
+     "A change control and requalification of the sterilisation cycle.",
+     "Approval from the customer.",
+     "A new SOP for the night shift only."
+    ],
+    "a": 0,
+    "e": "Ruth mentions change control and requalifying the sterilisation cycle."
+   },
+   {
+    "q": "What does Conor decide?",
+    "o": [
+     "To modify fermenter three first and decide on the others later.",
+     "To modify all four fermenters at once.",
+     "To wait until spring before doing anything."
+    ],
+    "a": 0,
+    "e": "Fermenter three first; the others will be decided when the data are available in spring."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "What if we…?",
+   "example": "What if we moved the seed transfer to the start of the day shift?"
+  },
+  {
+   "phrase": "I'd like to propose that…",
+   "example": "I'd like to propose that we trial the new transfer window on one fermenter first."
+  },
+  {
+   "phrase": "The main benefit would be…",
+   "example": "The main benefit would be fewer batches with low final activity."
+  },
+  {
+   "phrase": "Based on the data, …",
+   "example": "Based on the data, delayed transfers explain most of the low-activity batches."
+  },
+  {
+   "phrase": "As a first step, we could…",
+   "example": "As a first step, we could add the seed age to the batch record and review it weekly."
+  }
+ ],
+ "grammar": {
+  "title": "second conditional for proposals",
+  "blocks": [
+   {
+    "h": "A. Form: If + past simple, would / could + infinitive",
+    "p": "Use the <strong>second conditional</strong> to present an idea that is possible but not decided yet. The <em>if</em> clause uses the <strong>past simple</strong>, but the meaning is present or future. The result clause uses <strong>would</strong> (certain result), <strong>could</strong> (possibility) or <strong>might</strong> (less sure). Never use <em>would</em> in the <em>if</em> clause.",
+    "wrong": "If we would install a hard-piped feed line, we would remove the manual connection.",
+    "right": "If we installed a hard-piped feed line, we would remove the manual connection.",
+    "examples": [
+     "If we standardised the transfer window, we could reduce the variation in seed age.",
+     "If the batch record blocked the transfer, operators wouldn't need to remember the limit."
+    ]
+   },
+   {
+    "h": "B. Second or first conditional? Proposal or plan",
+    "p": "The <strong>first conditional</strong> (If we install…, we will…) sounds like a real plan or a likely situation. The <strong>second conditional</strong> sounds more tentative and polite, so it is ideal when you are asking a manager to approve an idea. Don't mix the two forms in one sentence.",
+    "wrong": "If we will reduce the variation in seed age, the failures would go down.",
+    "right": "If we reduced the variation in seed age, the failures would go down.",
+    "examples": [
+     "Plan (already approved): If the trial works, we will extend it to all fermenters.",
+     "Proposal (not approved yet): If we trialled it on one fermenter, we would have data by March."
+    ]
+   },
+   {
+    "h": "C. If I were you… for advice",
+    "p": "To give advice or to ask for someone's opinion, use <strong>If I were you</strong> / <strong>If you were in my position</strong>. In formal and written English, use <strong>were</strong> with all persons (I, he, she, it). <em>Was</em> is common in speech, but <em>were</em> is safer in a proposal.",
+    "wrong": "If I would be you, I would start with fermenter three.",
+    "right": "If I were you, I would start with fermenter three.",
+    "examples": [
+     "If you were in my position, where would you start?",
+     "If the raw material were more consistent, we wouldn't need to adjust the medium so often."
+    ]
+   },
+   {
+    "h": "D. Soft openings: What if…? Suppose… It would help if…",
+    "p": "Proposals often start with <strong>What if we…?</strong>, <strong>Suppose we…</strong> or <strong>It would help if…</strong>. When they introduce a tentative idea, they are followed by the <strong>past simple</strong>, just like the <em>if</em> clause of the second conditional, never by <em>would</em>.",
+    "wrong": "What if we would add a checklist at the seed transfer?",
+    "right": "What if we added a checklist at the seed transfer?",
+    "examples": [
+     "Suppose we reviewed the control chart every week: would we see the drift earlier?",
+     "It would help if operators recorded the seed age at every transfer."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "If we ___ a visual timer on the seed vessel, transfers would be on time more often.",
+    "o": [
+     "installed",
+     "would install",
+     "will install"
+    ],
+    "a": 0,
+    "e": "Second conditional: if + past simple, would + infinitive."
+   },
+   {
+    "q": "If the failure rate fell to four per cent, we ___ a lot of raw material every year.",
+    "o": [
+     "would save",
+     "will save",
+     "saved"
+    ],
+    "a": 0,
+    "e": "The result clause of the second conditional uses would + infinitive."
+   },
+   {
+    "q": "If I ___ you, I would present the Pareto chart first.",
+    "o": [
+     "were",
+     "would be",
+     "am"
+    ],
+    "a": 0,
+    "e": "If I were you is the standard form for advice."
+   },
+   {
+    "q": "What if we ___ the transfer window to two hours?",
+    "o": [
+     "limited",
+     "would limit",
+     "have limited"
+    ],
+    "a": 0,
+    "e": "What if + past simple for a tentative proposal; never would after if."
+   },
+   {
+    "q": "Which sentence presents a tentative proposal (not a decision already taken)?",
+    "o": [
+     "If we trained the night shift on the checklist, we could reduce errors at weekends.",
+     "We will train the night shift on the checklist next week.",
+     "If we will train the night shift, we could reduce errors."
+    ],
+    "a": 0,
+    "e": "The second conditional sounds tentative; the second option is a decision and the third mixes forms."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "If the raw material were more consistent, we wouldn't need to adjust the medium so often.",
+     "If the raw material would be more consistent, we wouldn't need to adjust the medium so often.",
+     "If the raw material was more consistent, we don't need to adjust the medium so often."
+    ],
+    "a": 0,
+    "e": "Past simple (were) in the if clause and would in the result clause."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "In the last six months, several batches in your plant have failed or needed rework. You have looked at the batch records and found one main cause. Your manager has asked you to send a short proposal before the next production meeting.",
+  "task": "Write 100–150 words: an email to your manager with an improvement proposal. Describe the problem with one or two figures, explain the root cause you found, propose one or two improvements and say what the benefit would be. Use the second conditional at least three times (If we…, we would/could…; What if we…?; It would help if…). Use at least four words from today's vocabulary.",
+  "checklist": [
+   "A clear subject line and greeting",
+   "The problem, with one or two figures from the data",
+   "The root cause you found and how (Pareto chart, control chart…)",
+   "One or two proposals in the second conditional (at least three conditionals in total)",
+   "The expected benefit and a first step or trial",
+   "At least four words from the vocabulary",
+   "A short professional closing"
+  ],
+  "placeholder": "Subject: Proposal to reduce batch failures\n\nHi …,\n\nAs you asked, here is my proposal…",
+  "model": [
+   "Subject: Proposal to reduce low-activity batches",
+   "Hi Siobhán,",
+   "As you asked, here is a short proposal for Thursday's meeting. Since June, five of our 48 batches have failed because of low final activity, which is one of our main CTQs.",
+   "A Pareto chart of the deviation reports and a control chart of seed age point to the same root cause: when the seed transfer is delayed, the seed culture is too old.",
+   "If we defined a fixed transfer window, we would remove most of this special-cause variation. It would also help if the batch record blocked the transfer when the seed age was outside the range, as a simple error-proofing step.",
+   "If we trialled these changes on F-12 for three months, we could measure the effect on our right-first-time rate before changing standard work.",
+   "Best regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "At the monthly meeting, the site director asks you: \"If you had a budget of twenty thousand euro to reduce batch failures, what would you do with it?\" Answer in about one minute, using the second conditional and at least one figure.",
+  "tips": [
+   "Start with the data: <em>Based on the data, our biggest problem is…</em>",
+   "Make the proposal with the second conditional: <em>If I had that budget, I would…</em>",
+   "Say what the benefit would be: <em>The main benefit would be…</em>",
+   "Finish with a careful first step: <em>As a first step, we could…</em>"
+  ],
+  "model": [
+   "Based on the data, our biggest problem is low final activity, which caused almost half of our failed batches last year.",
+   "If I had that budget, I would spend most of it on error-proofing the seed transfer, for example by adding a seed-age check to the electronic batch record.",
+   "The main benefit would be fewer batches with old seed, and if the failure rate fell by half, the investment would pay for itself within a year.",
+   "As a first step, we could trial the change on one fermenter and review the control chart every week."
+  ]
+ },
+ "key_lesson": "To make a polite proposal, use the second conditional: If + past simple, would / could + infinitive (If we installed a fixed line, we would remove the risk). Never put would in the if clause, and use were in If I were you."
+}
