@@ -1,0 +1,117 @@
+{
+ "num": 21,
+ "date": "8 December 2026",
+ "area": "Maintenance · TPM",
+ "title": "TPM and Equipment Reliability: from Breakdowns to Predictive Maintenance",
+ "subtitle": "Learn the language of preventive and predictive maintenance, and compare how things used to work with how they work now.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use the key vocabulary of TPM, preventive and predictive maintenance in a fermentation plant.",
+  "Use <strong>used to</strong> and <strong>would</strong> for past habits and the <strong>present simple</strong> for current routines.",
+  "Follow a meeting about a vibration trend on an agitator gearbox and the decision to plan a repair.",
+  "Write a before-and-after comparison for the site newsletter."
+ ],
+ "vocab": [
+  {"term": "total productive maintenance (TPM)", "ipa": "ˈtəʊtl prəˈdʌktɪv ˈmeɪntənəns", "meaning": "A system in which operators and engineers share responsibility for keeping equipment in good condition.", "example": "Total productive maintenance involves everyone, not only the maintenance team."},
+  {"term": "breakdown", "ipa": "ˈbreɪkdaʊn", "meaning": "A sudden failure that stops a machine from working.", "example": "A breakdown of the agitator in the middle of a batch is very expensive."},
+  {"term": "unplanned downtime", "ipa": "ʌnˈplænd ˈdaʊntaɪm", "meaning": "Time when equipment cannot be used because of a problem that nobody scheduled.", "example": "Unplanned downtime fell by a third after the new programme."},
+  {"term": "preventive maintenance", "ipa": "prɪˈventɪv ˈmeɪntənəns", "meaning": "Work done at fixed intervals to stop failures before they happen.", "example": "Preventive maintenance on the pumps is scheduled every six months."},
+  {"term": "predictive maintenance", "ipa": "prɪˈdɪktɪv ˈmeɪntənəns", "meaning": "Maintenance based on measurements that show the real condition of a component.", "example": "With predictive maintenance, we replace a bearing when the data shows wear."},
+  {"term": "condition monitoring", "ipa": "kənˈdɪʃn ˈmɒnɪtərɪŋ", "meaning": "Regular measurement of signals such as vibration, temperature or oil quality to follow the health of equipment.", "example": "Condition monitoring gives us an early warning of problems."},
+  {"term": "vibration analysis", "ipa": "vaɪˈbreɪʃn əˈnæləsɪs", "meaning": "Measuring and studying how a rotating machine vibrates in order to find faults.", "example": "Vibration analysis showed early wear in the gearbox bearings."},
+  {"term": "mechanical seal", "ipa": "məˈkænɪkl siːl", "meaning": "The part that stops leaks where a rotating shaft enters a vessel or pump.", "example": "A leaking mechanical seal can put the sterility of the fermenter at risk."},
+  {"term": "autonomous maintenance", "ipa": "ɔːˈtɒnəməs ˈmeɪntənəns", "meaning": "Simple cleaning, inspection and checks that operators do themselves on their own equipment.", "example": "Autonomous maintenance takes ten minutes at the start of each shift."},
+  {"term": "mean time between failures (MTBF)", "ipa": "miːn taɪm bɪˈtwiːn ˈfeɪljəz", "meaning": "The average time that a piece of equipment works before it fails.", "example": "The mean time between failures of the seals has almost doubled."},
+  {"term": "work order", "ipa": "ˈwɜːk ˌɔːdə", "meaning": "An official request, usually in the maintenance system, to carry out a specific job.", "example": "Please raise a work order in the CMMS before you start the repair."},
+  {"term": "critical spare part", "ipa": "ˈkrɪtɪkl speə pɑːt", "meaning": "A replacement part that must be kept in stock because its failure would stop production.", "example": "Agitator seals are critical spare parts, so we always keep two in the store."}
+ ],
+ "vocab_quiz": [
+  {"q": "Work done at fixed intervals to stop failures before they happen is…", "o": ["preventive maintenance", "a breakdown", "unplanned downtime"], "a": 0, "e": "Preventive = planned in advance, by time or running hours."},
+  {"q": "Replacing a bearing because the measurements show it is starting to wear is…", "o": ["predictive maintenance", "breakdown maintenance", "autonomous maintenance"], "a": 0, "e": "Predictive maintenance is based on the real condition of the part."},
+  {"q": "The part that stops leaks where the agitator shaft enters the vessel is the…", "o": ["mechanical seal", "work order", "gearbox"], "a": 0, "e": "Mechanical seals are critical for sterility in a fermenter."},
+  {"q": "Before you start a repair, you need to raise a ___ in the CMMS.", "o": ["work order", "spare part", "breakdown"], "a": 0, "e": "Every maintenance job is recorded as a work order."},
+  {"q": "Cleaning, inspection and simple checks done by the operators themselves are called…", "o": ["autonomous maintenance", "vibration analysis", "predictive maintenance"], "a": 0, "e": "Autonomous maintenance is one of the pillars of TPM."},
+  {"q": "The average time a machine works before it fails is the…", "o": ["mean time between failures", "unplanned downtime", "condition monitoring"], "a": 0, "e": "MTBF goes up when reliability improves."}
+ ],
+ "reading": {
+  "title": "From Firefighting to Forecasting",
+  "words": 339,
+  "paras": [
+   "Five years ago, the maintenance team at a contract fermentation plant in County Clare spent most of its time firefighting. When an agitator motor failed or a seal started leaking, an operator would phone the engineer on duty, production would stop, and everybody would wait for parts. On a 2,300-litre fermenter, a failed seal often meant a lost batch, because the vessel could no longer be considered closed and sterile.",
+   "\"We didn't use to plan maintenance; we used to react to it,\" says Niamh Walsh, the site's reliability engineer. \"We had a maintenance system, but it was really a list of jobs that had already gone wrong.\"",
+   "The change began with total productive maintenance. Today, operators carry out autonomous maintenance at the start of each shift. They clean and inspect their equipment, read the gauges and report small abnormalities, such as an unusual noise or a drop of condensate near a seal, before they turn into breakdowns.",
+   "Preventive maintenance is now scheduled in the CMMS according to running hours and the manufacturers' recommendations. Critical spare parts, including mechanical seals and agitator bearings, are kept in stock, and the minimum quantities are reviewed every quarter.",
+   "The biggest step was predictive maintenance. A technician now follows a monthly vibration route on all agitator drives and gearboxes, gearbox oil is sent for wear-particle analysis, and electrical panels are checked with a thermal camera. These techniques show the real condition of a component, so the team can replace it when it starts to deteriorate rather than when it fails.",
+   "Because the plant works under GMP, every intervention is documented in a work order. After a seal is replaced, the vessel passes a pressure hold test and a sterilisation cycle before it returns to production.",
+   "The results are clear: unplanned downtime has fallen sharply, and the mean time between failures of the agitator seals has almost doubled. But Niamh believes the real change is cultural. <strong>Operators used to see a breakdown as the engineers' problem; now they see an unusual noise as their own.</strong>"
+  ],
+  "quote": "The cheapest breakdown is the one that never happens.",
+  "questions": [
+   {"q": "Why did a failed seal often mean a lost batch?", "o": ["Because the fermenter could no longer be considered closed and sterile.", "Because the operators didn't know how to replace it.", "Because the engineer on duty was not available."], "a": 0, "e": "A leaking seal breaks the sterile barrier of the vessel."},
+   {"q": "What do operators do at the start of each shift?", "o": ["They clean, inspect and report small abnormalities.", "They replace the mechanical seals.", "They carry out vibration analysis."], "a": 0, "e": "That is autonomous maintenance."},
+   {"q": "What is the main advantage of predictive maintenance, according to the text?", "o": ["Parts are replaced when they start to deteriorate, not when they fail.", "It needs fewer spare parts in stock.", "It removes the need for GMP documentation."], "a": 0, "e": "It shows the real condition of a component."},
+   {"q": "What does Niamh consider the real change?", "o": ["Operators now feel responsible for their equipment.", "The plant bought a new maintenance system.", "The seals are now made of a better material."], "a": 0, "e": "The change is cultural: an unusual noise is now everyone's problem."}
+  ]
+ },
+ "listening": {
+  "title": "A rising vibration trend",
+  "intro": "Niall, a maintenance technician, meets Sinéad, the production supervisor, and Grace from QA to discuss the agitator gearbox of fermenter F-301.",
+  "lines": [
+   {"spk": "Niall", "voice": "bm_lewis", "text": "I've got the results from this month's vibration route. The gearbox on F-301 is trending upwards. It's the third reading in a row that's higher than the last one."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "Is it urgent? We've got a batch in there until Friday."},
+   {"spk": "Niall", "voice": "bm_lewis", "text": "Not yet. The pattern points to early bearing wear, not a failure this week. But I wouldn't leave it for another month."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "A few years ago we'd just run it until it failed. I remember losing a whole batch that way."},
+   {"spk": "Niall", "voice": "bm_lewis", "text": "Exactly. So my proposal is to measure it every day until the harvest, and replace the bearings during the turnaround on Saturday."},
+   {"spk": "Grace", "voice": "bf_isabella", "text": "Do we have the parts on site?"},
+   {"spk": "Niall", "voice": "bm_lewis", "text": "The bearing kit is in the store. The new oil seal for the gearbox arrives on Wednesday, so we'll be ready."},
+   {"spk": "Grace", "voice": "bf_isabella", "text": "Is it a like-for-like replacement?"},
+   {"spk": "Niall", "voice": "bm_lewis", "text": "Yes, same part numbers. And the gearbox isn't a product-contact part. We don't touch the mechanical seal."},
+   {"spk": "Grace", "voice": "bf_isabella", "text": "Then a work order is enough, no change control. Just attach the vibration report to it, please."},
+   {"spk": "Sinéad", "voice": "bf_emma", "text": "And if the daily reading jumps before Friday?"},
+   {"spk": "Niall", "voice": "bm_lewis", "text": "Then I'll call you straight away and we'll decide together. I'll send you both the readings every morning."}
+  ],
+  "questions": [
+   {"q": "What did the vibration data show?", "o": ["Three readings in a row, each higher than the previous one.", "A sudden failure of the gearbox.", "A leak at the mechanical seal."], "a": 0, "e": "The trend is upwards: early bearing wear."},
+   {"q": "When will the bearings be replaced?", "o": ["During the turnaround on Saturday.", "Immediately, in the middle of the batch.", "Next month, after the next vibration route."], "a": 0, "e": "After the harvest, during Saturday's turnaround."},
+   {"q": "What did the plant use to do in a situation like this?", "o": ["Run the equipment until it failed.", "Stop the batch at once.", "Replace the whole gearbox every year."], "a": 0, "e": "Sinéad: 'we'd just run it until it failed'."},
+   {"q": "Why does Grace say that a work order is enough?", "o": ["It's a like-for-like replacement of a non-product-contact part.", "The repair will be done by an external company.", "The batch has already been harvested."], "a": 0, "e": "Same part numbers, and the mechanical seal is not touched."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "We used to…, but now we…", "example": "We used to wait for breakdowns, but now we plan the repairs."},
+  {"phrase": "…is trending upwards / downwards", "example": "The vibration on the gearbox is trending upwards."},
+  {"phrase": "…before it turns into…", "example": "Report the noise before it turns into a breakdown."},
+  {"phrase": "Let's plan it for the next turnaround / shutdown.", "example": "It isn't urgent, so let's plan it for the next turnaround."},
+  {"phrase": "It's a like-for-like replacement, so…", "example": "It's a like-for-like replacement, so a work order is enough."}
+ ],
+ "grammar": {
+  "title": "used to and would vs present simple: before and after",
+  "blocks": [
+   {"h": "A. used to + infinitive: past habits and states", "p": "Use <strong>used to + infinitive</strong> for things that were true or happened regularly in the past but are <strong>not true now</strong>. Negative: <em>didn't use to</em>. Question: <em>Did you use to…?</em> (no <em>-d</em> after <em>did</em>).", "wrong": "We didn't used to plan maintenance.", "right": "We didn't use to plan maintenance.", "examples": ["We used to replace the seals only when they leaked.", "The plant didn't use to have a vibration programme.", "Did you use to keep spare bearings in stock?"]},
+   {"h": "B. would: repeated past actions (not states)", "p": "<strong>would + infinitive</strong> can also describe repeated actions in the past, especially in a story. But it is <strong>not</strong> used for states (have, be, know, believe). For states, use <em>used to</em>.", "wrong": "We would have an old maintenance system.", "right": "We used to have an old maintenance system.", "examples": ["When a pump failed, the operator would phone the engineer on duty.", "Production would stop, and everybody would wait for parts."]},
+   {"h": "C. Now: present simple for current routines", "p": "To describe how things work <strong>now</strong>, use the <strong>present simple</strong> with <em>now, today, these days, nowadays</em>. Typical contrast: <em>used to… but now…</em>. Never say <em>use to</em> for the present.", "wrong": "Now we use to check the gauges every shift.", "right": "Now we check the gauges every shift.", "examples": ["We used to react to failures, but now we plan maintenance.", "These days, operators inspect their equipment at the start of each shift."]},
+   {"h": "D. Careful: be used to + -ing", "p": "<strong>be used to + noun / -ing</strong> means <em>to be familiar with something</em> (estar acostumbrado). It is a different structure and can be about the present.", "wrong": "I'm used to check the vibration data every morning.", "right": "I'm used to checking the vibration data every morning.", "examples": ["The operators are used to the new checklists now.", "At first it was hard, but now I'm used to working with the CMMS."]}
+  ],
+  "quiz": [
+   {"q": "Five years ago, we ___ replace parts only after a breakdown.", "o": ["used to", "use to", "were used to"], "a": 0, "e": "Past habit: used to + infinitive."},
+   {"q": "The plant ___ a vibration programme before 2022.", "o": ["didn't use to have", "didn't used to have", "wouldn't have"], "a": 0, "e": "Negative: didn't use to. 'have' is a state, so not would."},
+   {"q": "When the agitator failed, the operator ___ the engineer on duty.", "o": ["would call", "is calling", "use to call"], "a": 0, "e": "would for a repeated past action."},
+   {"q": "Which sentence is NOT correct?", "o": ["We would have an old CMMS.", "We used to have an old CMMS.", "We had an old CMMS."], "a": 0, "e": "would is not used with states like 'have' (possession)."},
+   {"q": "Nowadays, operators ___ their equipment at the start of each shift.", "o": ["inspect", "used to inspect", "would inspect"], "a": 0, "e": "Present routine: present simple."},
+   {"q": "After six months, the team is used to ___ the new checklists.", "o": ["using", "use", "used"], "a": 0, "e": "be used to + -ing = be familiar with."}
+  ]
+ },
+ "writing": {
+  "situation": "Your site newsletter is preparing a special issue on reliability. The editor asks you to write a short piece about how maintenance of the fermenters has changed since the TPM programme started.",
+  "task": "Write 120–150 words for the newsletter comparing how maintenance used to work and how it works now. Use <em>used to</em> or <em>would</em> at least three times, the present simple for the current situation, and at least four words from today's vocabulary.",
+  "checklist": ["A short title and an opening sentence", "The 'before' situation with used to / would (at least three times)", "The 'now' situation in the present simple (now, today, these days)", "At least one concrete result (downtime, MTBF, lost batches)", "At least four words from the vocabulary", "A short closing sentence and your name"],
+  "placeholder": "From breakdowns to planning\n\nA few years ago, maintenance in our fermentation area used to…",
+  "model": ["From breakdowns to planning", "A few years ago, maintenance in our fermentation area used to be almost completely reactive. When an agitator or a pump failed, the operator would call the engineer on duty, production would stop and we would wait for spare parts. We didn't use to analyse failures, so the same problems kept coming back.", "Today, things are very different. Operators carry out autonomous maintenance at the start of every shift, and they report small abnormalities before they turn into breakdowns. Preventive maintenance is planned in the CMMS, and critical spare parts are always in stock. Every month, a vibration route checks the agitator gearboxes, so we replace worn bearings during planned turnarounds.", "As a result, unplanned downtime has fallen and the mean time between failures of our seals has almost doubled. Thank you all for making it happen!", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A new colleague asks you how maintenance worked in a plant where you worked before, and how it works in a good plant today. Speak for about one minute.",
+  "tips": ["Start with the past: <em>In my previous plant, we used to…</em>", "Give one or two typical past actions with <em>would</em>.", "Describe today's practice in the present simple: <em>Now we…</em>", "Finish with the main benefit: <em>The big difference is that…</em>"],
+  "model": ["In one of my previous plants, we used to work almost only with breakdown maintenance.", "When a seal started leaking, we would stop the fermenter and wait for the mechanic, and sometimes we lost the batch.", "Now operators check their equipment every shift, and vibration analysis tells us when a bearing is starting to wear.", "The big difference is that we plan the repair for the next turnaround instead of losing a batch."]
+ },
+ "key_lesson": "For the past, use used to (habits and states) and would (repeated actions, never states); for today's routines, use the present simple: We used to wait for breakdowns, but now we plan maintenance."
+}
