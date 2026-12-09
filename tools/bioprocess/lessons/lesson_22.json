@@ -1,0 +1,142 @@
+{
+ "num": 22,
+ "date": "9 December 2026",
+ "area": "Safety · Biosafety",
+ "title": "Biosafety and Risk Assessment: Biological Agents, PPE and Spills",
+ "subtitle": "Learn the language of biological risk assessment and spill response, and give clear rules and warnings with must, have to and be supposed to.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Talk about biological agents, risk groups, containment and the hierarchy of controls with precise vocabulary.",
+  "Use <strong>must</strong>, <strong>have to</strong> and <strong>be supposed to</strong> correctly to describe rules, obligations and expectations.",
+  "Give clear <strong>warnings</strong> to colleagues: <em>Make sure you…, Be careful not to…, otherwise…</em>",
+  "Write a short, structured risk assessment for a task with a biological hazard."
+ ],
+ "vocab": [
+  {"term": "biological agent", "ipa": "ˌbaɪəˈlɒdʒɪkl ˈeɪdʒənt", "meaning": "A microorganism, cell culture or similar material that could cause infection, allergy or toxicity.", "example": "Every biological agent on site must be listed in the risk assessment."},
+  {"term": "risk group", "ipa": "rɪsk ɡruːp", "meaning": "One of four categories (1 to 4) used in the EU to classify biological agents by how dangerous they are.", "example": "Our new production strain is classified in risk group 2."},
+  {"term": "containment level", "ipa": "kənˈteɪnmənt ˈlevl", "meaning": "The set of physical and procedural measures used to keep a biological agent inside the process or the room.", "example": "The suite was designed for containment level 2."},
+  {"term": "aerosol", "ipa": "ˈeərəsɒl", "meaning": "Very small droplets or particles in the air, which can carry microorganisms and be inhaled.", "example": "Opening a centrifuge tube too quickly can create an aerosol."},
+  {"term": "biosafety cabinet (BSC)", "ipa": "ˈbaɪəʊseɪfti ˈkæbɪnət", "meaning": "A ventilated enclosure with HEPA filters that protects the operator, and in some classes the product, from airborne particles.", "example": "Open the culture tubes inside the biosafety cabinet, not on the bench."},
+  {"term": "personal protective equipment (PPE)", "ipa": "ˈpɜːsənl prəˈtektɪv ɪˈkwɪpmənt", "meaning": "Gloves, lab coats, safety glasses, respirators and similar items worn to protect the worker.", "example": "PPE is important, but it is the last line of defence."},
+  {"term": "spill kit", "ipa": "spɪl kɪt", "meaning": "A ready-to-use box with absorbent material, disinfectant, bags, PPE and instructions for cleaning up a spill.", "example": "The spill kit is kept next to the door of the inoculum lab."},
+  {"term": "contact time", "ipa": "ˈkɒntækt taɪm", "meaning": "The time a disinfectant must stay on a surface to be effective.", "example": "Leave the disinfectant for the full contact time before you wipe it up."},
+  {"term": "decontaminate", "ipa": "ˌdiːkənˈtæmɪneɪt", "meaning": "Remove or inactivate microorganisms on a surface, a piece of equipment or a waste stream.", "example": "All waste broth is decontaminated before it leaves the building."},
+  {"term": "hierarchy of controls", "ipa": "ˈhaɪərɑːki əv kənˈtrəʊlz", "meaning": "The order in which risk controls are preferred: elimination, substitution, engineering controls, administrative controls and finally PPE.", "example": "Following the hierarchy of controls, we closed the transfer system instead of buying better masks."},
+  {"term": "near miss", "ipa": "ˌnɪə ˈmɪs", "meaning": "An event that could have caused harm but did not.", "example": "A cracked sample bottle that didn't leak should still be reported as a near miss."},
+  {"term": "likelihood and severity", "ipa": "ˈlaɪklihʊd ənd sɪˈverəti", "meaning": "The two factors usually combined to rate a risk: how probable the harm is and how serious it would be.", "example": "We scored the likelihood and severity of each hazard from one to five."}
+ ],
+ "vocab_quiz": [
+  {"q": "Very small droplets in the air that can carry microorganisms are called…", "o": ["an aerosol", "a spill kit", "a containment level"], "a": 0, "e": "Aerosols are the main route of exposure in many lab tasks."},
+  {"q": "A disinfectant only works if it stays on the surface for the full…", "o": ["contact time", "risk group", "near miss"], "a": 0, "e": "contact time = how long the disinfectant must act."},
+  {"q": "A bottle cracked in the centrifuge, but nothing leaked and nobody was exposed. This is a…", "o": ["near miss", "biological agent", "containment level"], "a": 0, "e": "It could have caused harm, but it didn't: a near miss."},
+  {"q": "According to the ___, engineering controls come before PPE.", "o": ["hierarchy of controls", "spill kit", "contact time"], "a": 0, "e": "Elimination, substitution, engineering, administrative, PPE."},
+  {"q": "The EU classifies biological agents into four…", "o": ["risk groups", "aerosols", "spill kits"], "a": 0, "e": "Risk groups 1 to 4, from lowest to highest hazard."},
+  {"q": "Before the waste broth goes to drain, it has to be…", "o": ["decontaminated", "aerosolised", "classified"], "a": 0, "e": "decontaminate = inactivate the microorganisms."}
+ ],
+ "reading": {
+  "title": "A New Strain, a New Risk Assessment",
+  "words": 363,
+  "paras": [
+   "When the process development team at a contract manufacturing site near Limerick agreed to produce an enzyme with a new bacterial strain, everybody focused on titres and timelines. Then the biosafety officer, Gráinne Walsh, asked a simple question: \"Which risk group is it?\" The answer was group 2, and the existing risk assessment for the fermentation suite was suddenly out of date.",
+   "Until then, the site had only worked with group 1 organisms, which are unlikely to cause disease in healthy workers. A group 2 agent can cause disease, although it is unlikely to spread to the community and effective treatment is usually available. Under the EU directive on biological agents and the Irish regulations that apply it, the employer has to assess the risk before the work starts and review it whenever something changes.",
+   "Gráinne's team walked through the whole process, from the cryovial to the waste tank. For each step they asked three questions: what could go wrong, who could be exposed, and how likely and how serious the harm would be. The highest scores came from tasks that generate aerosols: opening vials, sampling, centrifugation and connecting transfer lines.",
+   "The team followed the hierarchy of controls. They could not eliminate the organism, because it was the product. Instead, they moved all open handling into a biosafety cabinet, replaced open transfers with closed, steamed connections and added a validated heat treatment for the waste broth. Only after these engineering controls did they look at PPE.",
+   "Procedures changed as well. Operators now have to complete biosafety training before they are allowed into the suite, and food and drink are strictly prohibited. Every sample bottle is supposed to travel in a closed, labelled secondary container, and the team checks this during routine walk-downs.",
+   "The spill procedure was rewritten and practised. People must alert colleagues, leave the area and let aerosols settle before they return with the spill kit. Disinfectant is applied from the edge towards the centre and left for the full contact time.",
+   "<strong>\"PPE is the last line of defence, not the first,\"</strong> Gráinne told the project meeting. \"If our safety depends on a pair of gloves, we haven't finished the risk assessment.\""
+  ],
+  "quote": "If our safety depends on a pair of gloves, we haven't finished the risk assessment.",
+  "questions": [
+   {"q": "Why did the site need a new risk assessment?", "o": ["The new strain belonged to a higher risk group than the organisms used before.", "The fermentation suite had failed an inspection.", "The enzyme titre was lower than expected."], "a": 0, "e": "The site had only used group 1 organisms; the new strain was group 2."},
+   {"q": "Which tasks received the highest risk scores?", "o": ["Tasks that generate aerosols, such as sampling and centrifugation.", "Writing batch records.", "Cleaning the office areas."], "a": 0, "e": "Aerosol-generating tasks scored highest."},
+   {"q": "Why couldn't the team eliminate the hazard?", "o": ["Because the organism itself was needed to make the product.", "Because the regulations did not allow it.", "Because PPE was cheaper."], "a": 0, "e": "Elimination was impossible: the organism was the product."},
+   {"q": "What is Gráinne's main message?", "o": ["Safety should rely mainly on engineering and procedural controls, not on PPE.", "Gloves are not necessary with group 2 organisms.", "Risk assessments should be written only once."], "a": 0, "e": "PPE is the last line of defence."}
+  ]
+ },
+ "listening": {
+  "title": "A spill in the inoculum lab",
+  "intro": "Tomasz, an operator, calls Siobhán, the shift supervisor, after a spill in the inoculum lab. Later, Mark from EHS (environment, health and safety) joins them. Listen to how they handle it.",
+  "lines": [
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "Siobhán, it's Tomasz. I've had a spill in the inoculum lab. A sample bottle slipped out of my hand next to the centrifuge."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "OK, first things first. Are you all right? Did any of it get on your skin or your face?"},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "No, only on my lower sleeve and the floor. I took off the coat, told Aisling to leave, and closed the door behind us."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Good, that's exactly what you're supposed to do. How much was in the bottle?"},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "About fifty millilitres of culture from F-201. The bottle broke, so there's glass as well."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Right. Our SOP says you have to wait thirty minutes before you go back in, so the aerosol can settle. Don't go in before that, even if it looks fine."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "Understood. I'll put a sign on the door. Should I start the clean-up after that?"},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Not alone. Mark from EHS is on his way and he'll go in with you. Make sure you use the tongs for the glass, never your hands."},
+   {"spk": "Mark", "voice": "bm_george", "text": "Hi both. I've got the spill kit. Tomasz, when we go in, cover the spill with the absorbent pads first, then pour the disinfectant from the edge towards the middle."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "And how long do we leave it?"},
+   {"spk": "Mark", "voice": "bm_george", "text": "Twenty minutes, that's the contact time on the label. Be careful not to splash it when you pour, otherwise you'll spread the contamination."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Thanks, Mark. Tomasz, when you've finished, put everything in the yellow bin for autoclaving and fill in the incident report before the end of your shift."}
+  ],
+  "questions": [
+   {"q": "What did Tomasz do immediately after the spill?", "o": ["He removed his lab coat, told his colleague to leave and closed the door.", "He cleaned the floor with paper towels.", "He finished his work in the centrifuge first."], "a": 0, "e": "He removed the contaminated coat, alerted Aisling and closed the door."},
+   {"q": "Why does Tomasz have to wait thirty minutes before going back in?", "o": ["So that the aerosol can settle.", "So that the disinfectant can act.", "Because Mark is in a meeting."], "a": 0, "e": "The SOP waiting time lets the aerosol settle."},
+   {"q": "How should the glass be picked up?", "o": ["With tongs.", "With gloved hands.", "With the absorbent pads."], "a": 0, "e": "\"Make sure you use the tongs for the glass, never your hands.\""},
+   {"q": "Where does the twenty-minute contact time come from?", "o": ["The disinfectant label.", "The centrifuge manual.", "The batch record of F-201."], "a": 0, "e": "Mark says it is the contact time on the label."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "First things first: …", "example": "First things first: is anybody hurt or exposed?"},
+  {"phrase": "Make sure you… before you…", "example": "Make sure you close the lid before you start the centrifuge."},
+  {"phrase": "Be careful not to…, otherwise…", "example": "Be careful not to shake the bottle, otherwise you'll create an aerosol."},
+  {"phrase": "You're supposed to…, but…", "example": "You're supposed to use a secondary container, but I've seen people carry bottles in their hands."},
+  {"phrase": "Let's not take any chances.", "example": "The bottle might be cracked, so let's not take any chances and open it in the cabinet."}
+ ],
+ "grammar": {
+  "title": "must, have to and be supposed to; giving warnings",
+  "blocks": [
+   {"h": "A. must and have to: obligation", "p": "Both express obligation in the present. <strong>must</strong> is common in written rules, SOPs and signs, and when the speaker personally thinks something is necessary. <strong>have to</strong> is more common in speech and stresses an obligation that comes from outside (a regulation, an SOP, the boss). <strong>must</strong> has no past form: for the past, use <strong>had to</strong>. Both are followed by the infinitive <em>without to</em> after must.", "wrong": "Yesterday we must decontaminate the whole floor.", "right": "Yesterday we had to decontaminate the whole floor.", "examples": ["All open handling must be done in the biosafety cabinet.", "Operators have to complete biosafety training before they enter the suite.", "Last month we had to update the risk assessment for the new strain."]},
+   {"h": "B. mustn't vs don't have to", "p": "In the negative, the meaning changes completely. <strong>mustn't</strong> = it is forbidden (prohibition). <strong>don't have to</strong> = it is not necessary, you can choose. In Spanish, think of <em>no debes</em> versus <em>no hace falta</em>.", "wrong": "You don't have to pipette by mouth. It's dangerous.", "right": "You mustn't pipette by mouth. It's dangerous.", "examples": ["You mustn't eat or drink in the fermentation suite.", "The cabinet is serviced by the supplier, so we don't have to do it ourselves.", "You don't have to wear a respirator for this task, but you must wear safety glasses."]},
+   {"h": "C. be supposed to: what the rule or plan expects", "p": "<strong>be supposed to + infinitive</strong> describes what a rule, SOP or plan says should happen, often when reality is different. It is softer than <em>must</em>. In the past, <strong>was/were supposed to</strong> often means that it did <em>not</em> happen. Don't forget the <em>-d</em>: supposed, not <em>suppose</em>.", "wrong": "Sample bottles are suppose to travel in a secondary container.", "right": "Sample bottles are supposed to travel in a secondary container.", "examples": ["We're supposed to report near misses within the same shift.", "The door was supposed to be closed, but someone had propped it open.", "You're not supposed to leave the spill kit in the corridor."]},
+   {"h": "D. Giving warnings", "p": "To warn a colleague, use the imperative with clear structures: <strong>Make sure (that) you…</strong>, <strong>Be careful not to + infinitive</strong>, <strong>Never…</strong>, <strong>Don't forget to…</strong>, <strong>Watch out for…</strong>. Add the consequence with <strong>otherwise</strong> or <strong>or</strong>. Note the verb patterns: <em>forget to do</em>, <em>be careful not to do</em>.", "wrong": "Be careful of not create aerosols when you open the tube.", "right": "Be careful not to create aerosols when you open the tube.", "examples": ["Make sure you check the disinfectant's expiry date.", "Never open the centrifuge before the rotor has stopped.", "Close the lid properly, otherwise a leak will contaminate the whole rotor."]}
+  ],
+  "quiz": [
+   {"q": "Last night the operators ___ evacuate the inoculum lab because of a spill.", "o": ["had to", "must", "musted"], "a": 0, "e": "must has no past form: use had to."},
+   {"q": "Mouth pipetting is forbidden. You ___ pipette by mouth.", "o": ["mustn't", "don't have to", "aren't need to"], "a": 0, "e": "Prohibition = mustn't. don't have to = not necessary."},
+   {"q": "The supplier services the biosafety cabinet, so we ___ do it ourselves.", "o": ["don't have to", "mustn't", "aren't allowed"], "a": 0, "e": "It isn't necessary for us: don't have to."},
+   {"q": "The door ___ closed, but someone propped it open.", "o": ["was supposed to be", "was suppose to be", "must be"], "a": 0, "e": "was supposed to = the rule expected it, but it didn't happen. Remember the -d."},
+   {"q": "Be careful ___ splash the disinfectant when you pour it.", "o": ["not to", "of not", "don't"], "a": 0, "e": "be careful not to + infinitive."},
+   {"q": "Close the centrifuge lid properly, ___ a leak will spread aerosols.", "o": ["otherwise", "unless", "although"], "a": 0, "e": "otherwise introduces the consequence of not following the warning."}
+  ]
+ },
+ "writing": {
+  "situation": "Your site will start sampling a new risk group 2 production strain from a 2,000 L fermenter. The EHS manager asks you, as the process lead, to write a short risk assessment for the task \"taking an in-process sample and carrying it to the QC laboratory\".",
+  "task": "Write a short risk assessment of 100–150 words. Describe the hazard, who could be harmed, how likely and how serious the harm is, the controls already in place and any extra controls. Use <em>must</em> or <em>have to</em>, <em>be supposed to</em> and at least one warning (<em>Make sure…, Be careful not to…, otherwise…</em>).",
+  "checklist": [
+   "A clear title with the task and the organism's risk group",
+   "The hazard and who could be harmed",
+   "A rating of likelihood and severity",
+   "Existing controls, following the hierarchy of controls",
+   "At least one extra control with must / have to and one with be supposed to",
+   "At least one warning with otherwise or or",
+   "At least four words from today's vocabulary and your name"
+  ],
+  "placeholder": "Risk assessment: in-process sampling of F-201 (risk group 2 strain)\n\nHazard: …",
+  "model": [
+   "Risk assessment: in-process sampling of F-201 (risk group 2 strain)",
+   "Hazard: exposure to aerosols or splashes of culture during sampling and transport. Operators, QC analysts and anyone in the corridor could be harmed.",
+   "Rating: likelihood 2, severity 3 (medium risk).",
+   "Existing controls: the sampling port is steam-sterilised and closed, samples are taken in a closed system, and operators wear gloves, a lab coat and safety glasses.",
+   "Extra controls: samples have to travel in a closed, labelled secondary container, and the bottles must be opened only in the biosafety cabinet. Operators are supposed to check the spill kit at the start of each shift. Make sure the container is closed before you leave the suite, otherwise a leak could contaminate the corridor. Any near miss must be reported the same day.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "A new operator is starting in the fermentation suite next week, where you work with a risk group 2 organism. Explain the main safety rules and give two warnings. Speak for about one minute.",
+  "tips": [
+   "Start with the context: <em>In this suite we work with a risk group 2 organism, so…</em>",
+   "Give rules with <em>must</em>, <em>have to</em> and <em>mustn't</em>.",
+   "Explain what normally happens with <em>be supposed to</em>.",
+   "Finish with a warning: <em>Be careful not to…, otherwise…</em>"
+  ],
+  "model": [
+   "In this suite we work with a risk group 2 organism, so you have to complete the biosafety training before your first shift.",
+   "All open handling must be done in the biosafety cabinet, and you mustn't eat or drink anywhere in the suite.",
+   "Samples are supposed to travel in a closed secondary container, and you're supposed to check the spill kit every morning.",
+   "Be careful not to open a centrifuge before the rotor has stopped, otherwise you could create an aerosol."
+  ]
+ },
+ "key_lesson": "must and have to express obligation (past: had to); mustn't means it is forbidden, but don't have to means it isn't necessary; be supposed to describes what the rule expects, often when reality is different. Warn with Make sure you… / Be careful not to…, otherwise…"
+}
