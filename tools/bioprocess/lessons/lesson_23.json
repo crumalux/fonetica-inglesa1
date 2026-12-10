@@ -1,0 +1,117 @@
+{
+ "num": 23,
+ "date": "10 December 2026",
+ "area": "Supply chain · Quality",
+ "title": "Raw Materials and Suppliers: Qualification, CoA and Incoming Inspection",
+ "subtitle": "Learn the language of supplier qualification and incoming control, and use reported speech to explain clearly what a supplier said, asked or promised.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use precise vocabulary for supplier qualification, certificates of analysis and incoming inspection.",
+  "Use <strong>reported speech</strong> to report phone calls and meetings with suppliers accurately.",
+  "Understand a workplace conversation about a problem with a raw-material delivery.",
+  "Write a clear, firm and polite email to a supplier about a nonconformity."
+ ],
+ "vocab": [
+  {"term": "supplier qualification", "ipa": "səˈplaɪə ˌkwɒlɪfɪˈkeɪʃn", "meaning": "The process of checking and approving a supplier before you buy materials from it.", "example": "Supplier qualification includes a questionnaire, trial lots and, for critical materials, an audit."},
+  {"term": "approved supplier list (ASL)", "ipa": "əˈpruːvd səˈplaɪə lɪst", "meaning": "The controlled list of suppliers that the company is allowed to buy from.", "example": "Purchasing can only order from companies on the approved supplier list."},
+  {"term": "certificate of analysis (CoA)", "ipa": "səˈtɪfɪkət əv əˈnæləsɪs", "meaning": "A document from the supplier showing the test results of a specific lot.", "example": "Every delivery must arrive with a certificate of analysis for the correct lot."},
+  {"term": "incoming inspection", "ipa": "ˈɪnkʌmɪŋ ɪnˈspekʃn", "meaning": "The checks carried out when a material arrives: documents, labels, packaging and samples.", "example": "During incoming inspection, the operator noticed two damaged bags."},
+  {"term": "quarantine", "ipa": "ˈkwɒrəntiːn", "meaning": "The status of a material that cannot be used until Quality has approved it.", "example": "All new deliveries are kept in quarantine until they are released."},
+  {"term": "release (a lot)", "ipa": "rɪˈliːs", "meaning": "Officially approve a material so that it can be used in production.", "example": "QC released the lot once the identity test had passed."},
+  {"term": "identity test", "ipa": "aɪˈdentəti test", "meaning": "A test that confirms that the material is really what the label says.", "example": "An identity test is performed on a sample from the delivery."},
+  {"term": "quality agreement", "ipa": "ˈkwɒləti əˈɡriːmənt", "meaning": "A written contract that defines the quality responsibilities of the supplier and the customer.", "example": "The quality agreement says that the supplier must notify us of significant changes."},
+  {"term": "change notification", "ipa": "tʃeɪndʒ ˌnəʊtɪfɪˈkeɪʃn", "meaning": "A formal message from a supplier informing the customer about a change to its process, site or materials.", "example": "We never received a change notification about the new drying site."},
+  {"term": "nonconformity", "ipa": "ˌnɒnkənˈfɔːməti", "meaning": "A failure to meet a requirement, a specification or an agreement.", "example": "The wrong lot number on the CoA was recorded as a nonconformity."},
+  {"term": "retained sample", "ipa": "rɪˈteɪnd ˈsɑːmpl", "meaning": "A sample of a lot that is kept for possible future testing or investigation.", "example": "QC tested the retained samples of the three previous lots."},
+  {"term": "traceability", "ipa": "ˌtreɪsəˈbɪləti", "meaning": "The ability to follow a material from the supplier to every batch where it was used.", "example": "Good traceability allowed us to find every batch made with that lot."}
+ ],
+ "vocab_quiz": [
+  {"q": "A document from the supplier with the test results of a specific lot is a…", "o": ["certificate of analysis", "quality agreement", "change notification"], "a": 0, "e": "The CoA reports the results for one lot."},
+  {"q": "A new delivery cannot be used yet. Its status is…", "o": ["quarantine", "released", "retained"], "a": 0, "e": "Materials stay in quarantine until Quality releases them."},
+  {"q": "The written contract that defines the quality responsibilities of supplier and customer is the…", "o": ["quality agreement", "approved supplier list", "certificate of analysis"], "a": 0, "e": "The quality agreement defines responsibilities, such as notifying changes."},
+  {"q": "A test that confirms the material is really what the label says is an…", "o": ["identity test", "incoming inspection", "audit"], "a": 0, "e": "An identity test checks what the material is."},
+  {"q": "The supplier moved production to a new site but didn't tell us. We should have received a…", "o": ["change notification", "retained sample", "release"], "a": 0, "e": "Significant changes are communicated with a change notification."},
+  {"q": "To find every batch made with a suspect lot, you need good…", "o": ["traceability", "quarantine", "qualification"], "a": 0, "e": "Traceability links each material lot to the batches where it was used."}
+ ],
+ "reading": {
+  "title": "The Peptone That Looked Fine on Paper",
+  "words": 375,
+  "paras": [
+   "At a microbial fermentation plant near Cork, the warehouse receives around forty deliveries a week: sugars, peptones, yeast extract, salts, antifoam and filters. Each one arrives with a certificate of analysis, and each one goes straight into quarantine. Nothing is used in production until Quality has released it.",
+   "Before a supplier can deliver anything, it has to be qualified. The process usually starts with a questionnaire and a review of the supplier's certificates, followed by trial lots and, for critical materials, an on-site audit. The key responsibilities are then written into a quality agreement, including the duty to notify the customer of any significant change to the process.",
+   "Last spring, the system was put to the test. A delivery of soy peptone arrived with a CoA that was fully within specification. However, during incoming inspection, a warehouse operator noticed that two bags were damaged and that the powder inside had formed hard lumps. She also reported that the lot number on the labels did not match the number on the certificate.",
+   "The lot was placed on hold, and the QA specialist, Niamh Brennan, phoned the supplier. The account manager told her that the CoA belonged to the correct lot and that the wrong number had been typed by mistake. When Niamh asked whether anything had changed in production, he admitted that the company had moved its drying step to a new site two months earlier.",
+   "No change notification had been sent, although the quality agreement required one. QC tested the retained samples and found that the moisture content was higher than in previous lots, although it was still within the limit. In small-scale trials, the new lot also gave slightly slower growth than the reference lot.",
+   "The investigation led to three actions. The supplier was asked to issue a corrected CoA and to submit the site change formally. The plant increased its incoming testing of that material to every lot until confidence was restored. Finally, the supplier's risk rating was raised and a new audit was planned.",
+   "<strong>A certificate of analysis tells you what the supplier measured; it does not tell you what the supplier changed.</strong> That is why qualification is not a single event but a relationship that has to be monitored, lot after lot."
+  ],
+  "quote": "The paperwork was perfect, and that was exactly the problem.",
+  "questions": [
+   {"q": "What did the warehouse operator notice during incoming inspection?", "o": ["Damaged bags with lumps and a lot number that didn't match the CoA.", "A CoA with results outside the specification.", "A delivery that arrived two months late."], "a": 0, "e": "The CoA was within specification; the problems were the bags and the lot number."},
+   {"q": "What had the supplier changed?", "o": ["It had moved its drying step to a new site.", "It had changed the soy variety.", "It had stopped testing moisture."], "a": 0, "e": "The account manager admitted that the drying step had moved to a new site."},
+   {"q": "What did QC find in the retained samples?", "o": ["Higher moisture than in previous lots, but still within the limit.", "Moisture above the specification limit.", "No difference from previous lots."], "a": 0, "e": "The moisture was higher but still within the limit."},
+   {"q": "What is the main message of the text?", "o": ["A CoA does not reveal process changes, so suppliers must be monitored continuously.", "Certificates of analysis are usually false.", "Damaged bags are the most common supplier problem."], "a": 0, "e": "A CoA shows what was measured, not what was changed."}
+  ]
+ },
+ "listening": {
+  "title": "A tanker with the wrong seal",
+  "intro": "Tomás, a QC analyst, tells Niamh, the QA specialist, about a problem with this morning's glucose syrup delivery. Listen to their conversation.",
+  "lines": [
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Niamh, have you got a minute? It's about this morning's glucose delivery."},
+   {"spk": "Niamh", "voice": "bf_emma", "text": "Sure. Is there a problem with the tanker?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Maybe. Gráinne in the warehouse said the seal number on the outlet valve didn't match the one on the delivery note."},
+   {"spk": "Niamh", "voice": "bf_emma", "text": "Did she accept the load?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "No. She told the driver to wait and called me. Apart from that, everything looks fine. The CoA is within specification."},
+   {"spk": "Niamh", "voice": "bf_emma", "text": "Have you rung the supplier?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Yes. The dispatcher said they had replaced the seal at the depot because the first one was broken, but they'd forgotten to update the paperwork."},
+   {"spk": "Niamh", "voice": "bf_emma", "text": "That's possible, but we need it in writing."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "I asked them to send an email with both seal numbers and a photo of the broken seal. They promised it would arrive within the hour."},
+   {"spk": "Niamh", "voice": "bf_emma", "text": "Good. Until we have it, the tanker isn't unloaded. And take a sample from the top hatch for identity and Brix, just in case."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Will do. Should I open a deviation?"},
+   {"spk": "Niamh", "voice": "bf_emma", "text": "Record it as an incoming nonconformity for now. If their email doesn't explain the seal change, we'll reject the load."}
+  ],
+  "questions": [
+   {"q": "What problem did Gráinne find?", "o": ["The seal number didn't match the delivery note.", "The CoA was out of specification.", "The tanker arrived without a driver."], "a": 0, "e": "The seal number on the outlet valve didn't match the delivery note."},
+   {"q": "What explanation did the dispatcher give?", "o": ["They had replaced a broken seal and forgotten to update the paperwork.", "The driver had opened the valve during the journey.", "The tanker had been sent to the wrong customer."], "a": 0, "e": "The first seal was broken and was replaced at the depot."},
+   {"q": "What did Tomás ask the supplier to send?", "o": ["An email with both seal numbers and a photo.", "A new certificate of analysis.", "A second tanker."], "a": 0, "e": "Both seal numbers and a photo of the broken seal."},
+   {"q": "What will happen if the email doesn't explain the seal change?", "o": ["The load will be rejected.", "A deviation will be closed.", "The tanker will be unloaded anyway."], "a": 0, "e": "Niamh says they'll reject the load."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "According to the CoA, …", "example": "According to the CoA, the moisture content is within specification."},
+  {"phrase": "They assured us that…", "example": "They assured us that the wrong number had been typed by mistake."},
+  {"phrase": "We would appreciate it if you could…", "example": "We would appreciate it if you could send a corrected certificate by Friday."},
+  {"phrase": "Pending the outcome of the investigation, …", "example": "Pending the outcome of the investigation, the lot will remain in quarantine."},
+  {"phrase": "Could you please confirm whether…?", "example": "Could you please confirm whether any process change has been made?"}
+ ],
+ "grammar": {
+  "title": "reported speech",
+  "blocks": [
+   {"h": "A. Reporting statements: the tense moves back", "p": "After a past reporting verb (<em>said, told, explained, admitted</em>), the verb usually moves one step back: present → past, past and present perfect → <strong>past perfect</strong>, will → <strong>would</strong>, can → <strong>could</strong>. Time words also change: <em>yesterday → the day before, today → that day</em>. If the fact is still true now, you can keep the present: <em>She said the limit is 5%.</em>", "wrong": "The supplier said that the lot is tested yesterday.", "right": "The supplier said that the lot had been tested the day before.", "examples": ["\"We will send a new CoA.\" → They said they would send a new CoA.", "\"The seal was broken.\" → The dispatcher said the seal had been broken.", "\"We can't deliver until Monday.\" → She said they couldn't deliver until Monday."]},
+   {"h": "B. Say or tell?", "p": "<strong>tell</strong> always needs a person: <em>tell somebody (that)…</em>. <strong>say</strong> has no person after it, or uses <em>to</em>: <em>say (to somebody) that…</em>.", "wrong": "The account manager said me that the number was wrong.", "right": "The account manager told me that the number was wrong.", "examples": ["He told Niamh that the CoA belonged to the correct lot.", "He said that the wrong number had been typed by mistake."]},
+   {"h": "C. Reporting questions: no inversion, no do/did", "p": "For yes/no questions, use <strong>if</strong> or <strong>whether</strong>. For wh- questions, keep the question word. In both cases, use <strong>normal statement word order</strong>: subject + verb, without <em>do/does/did</em> and without a question mark.", "wrong": "Niamh asked when did they move the drying step?", "right": "Niamh asked when they had moved the drying step.", "examples": ["\"Has anything changed?\" → She asked whether anything had changed.", "\"What is the lot number?\" → The auditor asked what the lot number was."]},
+   {"h": "D. Reporting requests and instructions", "p": "Use <strong>ask / tell + person + (not) to + infinitive</strong>. Don't use <em>that</em> + clause after <em>ask</em> for requests.", "wrong": "We asked them that they send a corrected CoA.", "right": "We asked them to send a corrected CoA.", "examples": ["QA told the warehouse not to use the lot.", "The auditor asked us to show the incoming inspection records."]}
+  ],
+  "quiz": [
+   {"q": "\"We tested the lot last week.\" → She said they ___ the lot the week before.", "o": ["had tested", "have tested", "test"], "a": 0, "e": "Past simple → past perfect after a past reporting verb; 'the week before' confirms it."},
+   {"q": "The supplier ___ us that the seal had been replaced.", "o": ["told", "said", "spoke"], "a": 0, "e": "tell + person: told us that…"},
+   {"q": "\"What is the lot number?\" → The auditor asked me ___.", "o": ["what the lot number was", "what was the lot number", "what did the lot number be"], "a": 0, "e": "Reported questions use statement word order: subject + verb."},
+   {"q": "\"Can you send a new CoA?\" → We asked them ___ a new CoA.", "o": ["if they could send", "could they send", "that they could send"], "a": 0, "e": "Yes/no question → if/whether + statement order; can → could."},
+   {"q": "\"Please send photos of the damaged bags.\" → I asked the driver ___ photos of the damaged bags.", "o": ["to send", "that he sends", "sending"], "a": 0, "e": "ask + person + to + infinitive."},
+   {"q": "\"Don't unload the tanker.\" → She told the driver ___ the tanker.", "o": ["not to unload", "to not unloading", "don't unload"], "a": 0, "e": "Negative instruction: tell + person + not to + infinitive."}
+  ]
+ },
+ "writing": {
+  "situation": "You are the QA lead. A lot of yeast extract (lot YE-2611) arrived yesterday. During incoming inspection, three drums had damaged liners and the lot number on the labels did not match the CoA. You phoned the supplier's account manager, who said the CoA was correct and that he would check with production.",
+  "task": "Write 100–150 words: an email to the supplier's quality manager. Describe the nonconformity, report what was said in your phone call (at least three reported-speech structures: said/told, asked whether, asked … to), and request clear actions with a deadline. Use at least four words from today's vocabulary.",
+  "checklist": ["A formal greeting and the reason for writing (lot and date)", "A clear description of what was found during incoming inspection", "The current status of the lot (quarantine / on hold)", "At least three reported-speech structures (told me that…, asked whether…, asked them to…)", "Specific requests with a deadline (corrected CoA, investigation, change notification)", "At least four words from the vocabulary", "A polite, firm closing"],
+  "placeholder": "Dear Ms Walsh,\nI am writing about lot YE-2611 of yeast extract, which we received on 9 December. During incoming inspection, …",
+  "model": ["Dear Ms Walsh,", "I am writing about lot YE-2611 of yeast extract, which we received on 9 December.", "During incoming inspection, our warehouse team found that three drums had damaged liners and that the lot number on the labels did not match the certificate of analysis. The lot has been placed in quarantine pending investigation.", "Yesterday I spoke to your account manager, Mr Daly. He told me that the CoA was correct and that the wrong number had been printed on the labels. When I asked whether anything had changed in your process, he said he would check with production.", "We would appreciate it if you could send a corrected CoA and a short investigation report by 18 December. Could you also confirm whether any process change has been made since your last change notification?", "Best regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Your manager asks what happened when you phoned a supplier about a problem lot. Report the conversation in about one minute.",
+  "tips": ["Start with the problem: what was found during incoming inspection.", "Report what the supplier said: <em>He told me that… / She said that…</em>", "Report your questions and requests: <em>I asked whether… / I asked them to…</em>", "Finish with the status and the next step: <em>Until then, the lot will stay in quarantine.</em>"],
+  "model": ["This morning I phoned the supplier about the peptone lot with the damaged bags.", "The account manager told me that the certificate was correct and that the wrong lot number had been typed by mistake.", "When I asked whether they had changed anything in production, he admitted that the drying step had moved to a new site.", "I asked him to send a corrected CoA and a formal change notification by Friday, and until then the lot will stay in quarantine."]
+ },
+ "key_lesson": "When you report a supplier conversation, be precise: told me that + past/past perfect, asked whether + subject + verb, asked them to + verb."
+}
