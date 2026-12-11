@@ -1,0 +1,118 @@
+{
+ "num": 24,
+ "date": "11 December 2026",
+ "area": "Digital · Data",
+ "title": "Process Data: SCADA, LIMS and Trending",
+ "subtitle": "Learn to talk about where process and lab data come from, how they are reviewed and trended, and how to explain a data-review procedure using gerunds and infinitives correctly.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use the key vocabulary of plant and laboratory data systems: SCADA, historian, LIMS, audit trail, trending.",
+  "Use <strong>gerunds and infinitives</strong> correctly: <em>avoid exporting</em>, <em>decide to review</em>, <em>before approving</em>, <em>to compare</em>.",
+  "Understand a data-review meeting about a slow trend, an audit-trail finding and a clock problem.",
+  "Write a clear explanation of a data-review procedure for a new colleague."
+ ],
+ "vocab": [
+  {"term": "SCADA", "ipa": "ˈskeɪdə", "meaning": "Supervisory control and data acquisition: the system that shows and records real-time data from the plant's sensors and controllers.", "example": "The operators follow the fermentation on the SCADA screens."},
+  {"term": "process historian", "ipa": "ˈprəʊses hɪˈstɔːriən", "meaning": "A database that stores time-based process data, such as temperature and pH, for long periods.", "example": "We exported two years of pH data from the process historian."},
+  {"term": "LIMS", "ipa": "lɪmz", "meaning": "Laboratory information management system: software that manages samples, test results and specifications.", "example": "Every IPC result is entered in the LIMS and checked by a second analyst."},
+  {"term": "audit trail", "ipa": "ˈɔːdɪt treɪl", "meaning": "A secure record of who created, changed or deleted data, when, and why.", "example": "The audit trail shows that the result was changed two days later."},
+  {"term": "time stamp", "ipa": "ˈtaɪm stæmp", "meaning": "The date and time that a system records automatically with each value or action.", "example": "The time stamp of the sample doesn't match the SCADA data."},
+  {"term": "trending", "ipa": "ˈtrendɪŋ", "meaning": "Regularly plotting data over time to see patterns and slow changes.", "example": "Monthly trending showed that base consumption was increasing."},
+  {"term": "control chart", "ipa": "kənˈtrəʊl tʃɑːt", "meaning": "A graph of results over time with a centre line and control limits, used to see if a process is stable.", "example": "The final OD of each batch is plotted on a control chart."},
+  {"term": "drift", "ipa": "drɪft", "meaning": "A slow, gradual change in a measurement or a process, often without any alarm.", "example": "The pH probe had been drifting slowly between calibrations."},
+  {"term": "set point", "ipa": "ˈset pɔɪnt", "meaning": "The target value that a controller tries to maintain.", "example": "The temperature set point is 30 °C during the growth phase."},
+  {"term": "review by exception", "ipa": "rɪˈvjuː baɪ ɪkˈsepʃn", "meaning": "A review method where people focus on the events and values that the system flags as unusual.", "example": "With review by exception, QA only checks the flagged events in detail."},
+  {"term": "raw data", "ipa": "rɔː ˈdeɪtə", "meaning": "The original data as first recorded, before any calculation or summary.", "example": "The raw data must be kept and must be available for inspection."},
+  {"term": "sign off", "ipa": "saɪn ˈɒf", "meaning": "Formally approve something, usually with a signature.", "example": "The supervisor signs off the batch record before it goes to QA."}
+ ],
+ "vocab_quiz": [
+  {"q": "The secure record of who changed a result, when and why, is the…", "o": ["audit trail", "time stamp", "set point"], "a": 0, "e": "The audit trail is a key data-integrity control."},
+  {"q": "The pH reading changed very slowly over several weeks without any alarm. This is called…", "o": ["drift", "sign-off", "raw data"], "a": 0, "e": "Drift is a slow, gradual change."},
+  {"q": "Samples, test results and specifications are managed in the…", "o": ["LIMS", "SCADA", "control chart"], "a": 0, "e": "LIMS = laboratory information management system."},
+  {"q": "The target value that the temperature controller tries to maintain is the…", "o": ["set point", "audit trail", "time stamp"], "a": 0, "e": "The controller keeps the process value close to the set point."},
+  {"q": "Two years of temperature data are stored in the…", "o": ["process historian", "batch label", "control limit"], "a": 0, "e": "The historian stores time-based process data."},
+  {"q": "The supervisor must ___ the batch record before it goes to QA.", "o": ["sign off", "drift", "trend"], "a": 0, "e": "sign off = formally approve."}
+ ],
+ "reading": {
+  "title": "The Drift Nobody Saw on the Screen",
+  "words": 360,
+  "paras": [
+   "At a microbial fermentation plant near Cork, every 2,000-litre batch produces millions of data points. The SCADA system collects readings from the temperature, pH, dissolved-oxygen and pressure sensors every few seconds, and a process historian stores them for years. Meanwhile, the LIMS records every sample, every result and the specification it was compared with. Having so much data is useful, but it is not the same as understanding it.",
+   "For a long time, the review of batch data consisted of checking that each critical parameter had stayed within its limits. If nothing had gone out of range, the batch record was signed off and sent to QA for release. The system was designed to catch alarms, not slow changes.",
+   "Last spring, Orla Brennan, a process engineer, decided to try a different approach. Instead of looking at each batch on its own, she started plotting the same parameters across twenty consecutive batches. She noticed that the base consumption during the pH-control phase had been increasing gradually, batch after batch, although every single value was still within the limits.",
+   "Nobody remembered seeing an alarm, because there hadn't been one. After investigating, the team found that the pH probe of one fermenter had been drifting between calibrations. It was reading slightly low, so the controller added more base than necessary, and the real pH was actually a little above the set point. The probe was replaced, and the calibration interval was reviewed.",
+   "The plant now follows a monthly trending procedure. Key process parameters and IPC results are exported from the historian and the LIMS, plotted on control charts, and reviewed by production, QC and QA together. Any unusual pattern, such as a long run of points on one side of the centre line, is discussed even when no limit has been exceeded.",
+   "Data integrity is part of the review too. Before approving a batch, QA checks the LIMS audit trail to make sure that no result has been changed or deleted without a justification. Orla admits that reviewing audit trails is not her favourite task, but she agrees that it is worth doing.",
+   "Her conclusion is simple. <strong>A value within specification does not necessarily mean a process in control.</strong>"
+  ],
+  "quote": "Limits tell you whether a batch passed. Trends tell you whether the next one will.",
+  "questions": [
+   {"q": "How was batch data reviewed in the past?", "o": ["By checking that each parameter had stayed within its limits.", "By plotting control charts every month.", "By checking only the LIMS audit trail."], "a": 0, "e": "The old review looked for values out of range, not for slow changes."},
+   {"q": "What did Orla notice when she compared twenty batches?", "o": ["Base consumption had been increasing gradually.", "Several pH values were out of specification.", "The SCADA system had lost some data."], "a": 0, "e": "Every value was within limits, but the trend was going up."},
+   {"q": "Why was more base being added than necessary?", "o": ["The pH probe was reading slightly low.", "The pH set point had been changed.", "The base pump was broken."], "a": 0, "e": "The controller reacted to a falsely low reading, so the real pH was above the set point."},
+   {"q": "What does QA check in the LIMS before approving a batch?", "o": ["That no result has been changed or deleted without a justification.", "That the calibration interval has been reviewed.", "That the SCADA screens are working."], "a": 0, "e": "The audit trail review is part of data integrity."}
+  ]
+ },
+ "listening": {
+  "title": "The monthly data review",
+  "intro": "Siobhán, a QA specialist, and Mark, a production supervisor, are reviewing last month's data for fermenter F-301. Listen to their meeting.",
+  "lines": [
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Right, let's start with fermenter F-301. Mark, have you had a chance to look at last month's trends?"},
+   {"spk": "Mark", "voice": "bm_george", "text": "Yes. Most parameters look stable, but I'd like to show you the agitation speed. The DO controller has been asking for higher agitation in the last four batches."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Higher than before? By how much?"},
+   {"spk": "Mark", "voice": "bm_george", "text": "About ten per cent at the end of the feed phase. Every value is within range, so the system didn't raise any alarms."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Could it be the culture? Did anyone change the inoculum?"},
+   {"spk": "Mark", "voice": "bm_george", "text": "No, it's the same working cell bank. I suspect the air sparger. It's worth checking it for a partial blockage during the next shutdown."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Agreed. Can you raise a work order for maintenance? Now, the LIMS. While reviewing the audit trail, I found that an optical density result for batch 118 was changed two days after it had been entered."},
+   {"spk": "Mark", "voice": "bm_george", "text": "Ah, that was Ciarán. He had typed forty-two instead of four point two. He told me he'd forgotten to add the reason."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "The correction itself is fine, but a change without a reason isn't acceptable. I'd recommend raising a minor deviation and reminding the team to enter a justification every time."},
+   {"spk": "Mark", "voice": "bm_george", "text": "Fair enough. I'll speak to him tomorrow. One more thing: the clocks."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "The clocks?"},
+   {"spk": "Mark", "voice": "bm_george", "text": "The SCADA time and the LIMS time are about six minutes apart. When you try to match a sample to the process data, it's really confusing."},
+   {"spk": "Siobhán", "voice": "bf_isabella", "text": "Good catch. IT should synchronise both systems with the same time server. Let's add it to the action list and review it at the next meeting."}
+  ],
+  "questions": [
+   {"q": "Which parameter did Mark want to show Siobhán?", "o": ["The agitation speed.", "The pH.", "The temperature."], "a": 0, "e": "The DO controller has been asking for higher agitation."},
+   {"q": "What does Mark think may be causing the change?", "o": ["A partially blocked air sparger.", "A new working cell bank.", "A faulty pH probe."], "a": 0, "e": "He suggests checking the sparger during the next shutdown."},
+   {"q": "What was the problem with the OD result for batch 118?", "o": ["It was changed without a reason being recorded.", "It was out of specification.", "It was entered in the wrong batch."], "a": 0, "e": "The correction was right, but the justification was missing."},
+   {"q": "How far apart are the SCADA and LIMS clocks?", "o": ["About six minutes.", "About ten minutes.", "About two minutes."], "a": 0, "e": "The clocks are about six minutes apart."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "If you look at the trend, you can see that…", "example": "If you look at the trend, you can see that agitation has been increasing since October."},
+  {"phrase": "Every value is within range, but…", "example": "Every value is within range, but the pattern isn't normal."},
+  {"phrase": "It's worth + -ing…", "example": "It's worth checking the sparger during the next shutdown."},
+  {"phrase": "I'd recommend + -ing…", "example": "I'd recommend raising a minor deviation."},
+  {"phrase": "Let's add it to the action list.", "example": "Good catch. Let's add it to the action list and review it next month."}
+ ],
+ "grammar": {
+  "title": "gerunds and infinitives",
+  "blocks": [
+   {"h": "A. Verb + -ing (gerund)", "p": "After some verbs, the next verb takes <strong>-ing</strong>: <em>avoid, consider, finish, keep, suggest, recommend, involve, risk, delay</em>. The -ing form can also be the subject of a sentence: <em>Reviewing audit trails takes time.</em>", "wrong": "We should avoid to export the data by hand.", "right": "We should avoid exporting the data by hand.", "examples": ["I'd recommend raising a minor deviation.", "The controller kept adding base to reach the set point.", "Trending the data every month involves exporting it from two systems."]},
+   {"h": "B. Verb + to + infinitive", "p": "Other verbs take <strong>to + infinitive</strong>: <em>decide, agree, plan, need, fail, manage, refuse, expect, tend</em>.", "wrong": "The historian failed recording the temperature for two hours.", "right": "The historian failed to record the temperature for two hours.", "examples": ["Orla decided to compare twenty consecutive batches.", "IT needs to synchronise the SCADA and LIMS clocks.", "We managed to find the cause of the drift."]},
+   {"h": "C. After a preposition: -ing. For purpose: to + infinitive", "p": "After prepositions (<em>before, after, by, instead of, without, for</em>) and expressions like <em>it's worth, be responsible for, look forward to</em>, use <strong>-ing</strong>. But to say <strong>why</strong> we do something, use <strong>to + infinitive</strong>, never <em>for + infinitive</em>.", "wrong": "QA checks the audit trail before approve the batch, and the results are exported for compare them.", "right": "QA checks the audit trail before approving the batch, and the results are exported to compare them.", "examples": ["After investigating, the team replaced the probe.", "Mark is responsible for reviewing the SCADA trends.", "The data is plotted on a control chart to detect slow changes."]},
+   {"h": "D. Verbs that change meaning: remember, forget, stop", "p": "<strong>remember / forget + to</strong> = an action you have to do (future). <strong>remember / forget + -ing</strong> = a memory of a past action. <strong>stop + -ing</strong> = finish an activity; <strong>stop + to</strong> = stop in order to do something else.", "wrong": "Please remember entering a reason every time you change a result.", "right": "Please remember to enter a reason every time you change a result.", "examples": ["He forgot to add the reason in the LIMS.", "I remember calibrating that probe in October.", "We stopped exporting the data manually when the new interface was installed."]}
+  ],
+  "quiz": [
+   {"q": "We should avoid ___ the data by hand.", "o": ["exporting", "to export", "export"], "a": 0, "e": "avoid + -ing."},
+   {"q": "The historian failed ___ the temperature for two hours.", "o": ["to record", "recording", "record"], "a": 0, "e": "fail + to + infinitive."},
+   {"q": "QA reviews the audit trail before ___ the batch.", "o": ["approving", "approve", "to approve"], "a": 0, "e": "After a preposition (before), use -ing."},
+   {"q": "The results are plotted on a control chart ___ slow changes.", "o": ["to detect", "for detect", "for to detect"], "a": 0, "e": "Purpose: to + infinitive, never for + infinitive."},
+   {"q": "Please remember ___ a reason every time you change a result.", "o": ["to enter", "entering", "enter"], "a": 0, "e": "remember + to = something you must do."},
+   {"q": "I clearly remember ___ that probe in October, but I can't find the record.", "o": ["calibrating", "to calibrate", "calibrate"], "a": 0, "e": "remember + -ing = a memory of a past action."}
+  ]
+ },
+ "writing": {
+  "situation": "A new process engineer is joining your area. QA has asked you to explain how process and laboratory data are reviewed every month, before problems become batch failures.",
+  "task": "Write 100–150 words: an email to the new engineer explaining your monthly data-review procedure: which systems the data come from, what is checked, and what happens if an unusual trend is found. Use at least four gerunds or infinitives correctly (e.g. avoid -ing, need to, before -ing, to + infinitive for purpose) and four words from today's vocabulary.",
+  "checklist": ["A greeting and a short introduction", "Where the data come from (SCADA, historian, LIMS)", "What is checked and who takes part", "What happens if an unusual trend is found", "At least four gerunds or infinitives used correctly", "At least four words from the vocabulary", "A friendly closing"],
+  "placeholder": "Hi Aisling, welcome to the team! I'd like to explain how we review our process data every month. First, …",
+  "model": ["Hi Aisling,", "Welcome to the team! I'd like to explain how we review our process data every month.", "First, we export the key parameters, such as pH, DO and agitation, from the process historian, and the IPC results from the LIMS. Then we plot them on control charts to compare the last twenty batches. Production, QC and QA review the charts together, and we try to avoid looking at each batch on its own.", "Before signing off the review, QA also checks the LIMS audit trail to make sure that no result has been changed without a reason.", "If we find an unusual trend or a drift, even within limits, we decide whether we need to open an investigation or raise a work order. It's worth discussing every pattern, because slow changes rarely trigger alarms.", "I look forward to working with you.", "Best regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Explain to a visitor from head office why monthly trending is more useful than only checking that each batch is within limits. Speak for about one minute.",
+  "tips": ["Start with the main idea: limits catch big problems, trends catch slow ones.", "Give a real example: a drifting probe or a sparger that is slowly blocking.", "Use at least three gerunds or infinitives (<em>avoid -ing, it's worth -ing, to detect</em>).", "Finish with a conclusion: <em>That's why…</em>"],
+  "model": ["Checking limits tells us whether a batch passed, but it doesn't tell us where the process is going.", "For example, a pH probe can drift slowly for weeks without triggering any alarm.", "By plotting the same parameters across many batches, we manage to detect these changes before they cause a failure.", "That's why it's worth spending a few hours every month reviewing the trends together with QC and QA."]
+ },
+ "key_lesson": "Use -ing after prepositions and verbs like avoid, recommend and keep; use to + infinitive after decide, need and fail, and to explain purpose (never for + infinitive)."
+}
