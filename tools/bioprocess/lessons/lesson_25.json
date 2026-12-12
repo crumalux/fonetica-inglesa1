@@ -1,0 +1,117 @@
+{
+ "num": 25,
+ "date": "12 December 2026",
+ "area": "Laboratory · Calibration",
+ "title": "Calibrating Sensors and Instruments: pH and DO Probes, Balances and Pipettes",
+ "subtitle": "Learn to talk about calibration, tolerances and out-of-tolerance results, and to describe work that other people do for you with have something done and the passive with get.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use the key vocabulary of calibration: buffer, slope, offset, traceable, tolerance, as-found and as-left results.",
+  "Use <strong>have something done</strong> and <strong>get something done</strong>: <em>We have the balances calibrated every year.</em> <em>Can you get the probe replaced?</em>",
+  "Use the <strong>passive with get</strong> for unplanned events, and know when to use <em>be</em> instead in formal records.",
+  "Write a clear comment in a calibration record after an out-of-tolerance result."
+ ],
+ "vocab": [
+  {"term": "calibration", "ipa": "ˌkælɪˈbreɪʃn", "meaning": "Comparing an instrument's readings with a known reference and, if necessary, adjusting it so that it reads correctly.", "example": "The pH probe needs a calibration before every batch."},
+  {"term": "buffer solution", "ipa": "ˈbʌfə səˈluːʃn", "meaning": "A solution with a known, stable pH, used to calibrate pH probes.", "example": "We calibrate the probe with pH 4.01 and pH 7.00 buffer solutions."},
+  {"term": "slope", "ipa": "sləʊp", "meaning": "How much a pH probe's signal (in mV) changes for each pH unit; it shows if the probe is still sensitive enough.", "example": "An old probe usually has a lower slope than a new one."},
+  {"term": "offset", "ipa": "ˈɒfset", "meaning": "The difference between the probe's signal and the ideal value at the zero point; for many pH probes, this is measured in the pH 7 buffer.", "example": "The offset was too high, so the probe was cleaned and calibrated again."},
+  {"term": "two-point calibration", "ipa": "ˌtuː pɔɪnt ˌkælɪˈbreɪʃn", "meaning": "A calibration that uses two reference values, for example two buffers, or zero and 100 % air saturation for a DO probe.", "example": "The DO probe gets a two-point calibration: zero and 100 % air saturation."},
+  {"term": "traceable", "ipa": "ˈtreɪsəbl", "meaning": "Linked, through an unbroken chain of calibrations, to a national or international measurement standard.", "example": "Our reference weights are traceable to national standards."},
+  {"term": "reference weight", "ipa": "ˈrefrəns weɪt", "meaning": "A certified mass used to check or calibrate a balance.", "example": "Every morning the analyst checks the balance with a 100 g reference weight."},
+  {"term": "tolerance", "ipa": "ˈtɒlərəns", "meaning": "The maximum difference from the reference value that is acceptable.", "example": "The tolerance for this balance is defined in the calibration SOP."},
+  {"term": "out of tolerance (OOT)", "ipa": "ˌaʊt əv ˈtɒlərəns", "meaning": "Outside the acceptable range during a calibration or a check; it usually needs an impact assessment.", "example": "The pipette was out of tolerance, so we raised a deviation."},
+  {"term": "as-found / as-left", "ipa": "æz ˈfaʊnd æz ˈleft", "meaning": "The readings recorded before any adjustment (as-found) and after the adjustment (as-left).", "example": "The as-found reading was 7.15; the as-left reading was 7.01."},
+  {"term": "gravimetric check", "ipa": "ˌɡrævɪˈmetrɪk tʃek", "meaning": "Checking a pipette's volume by weighing the water it delivers on a balance.", "example": "The gravimetric check showed that the pipette delivered too little."},
+  {"term": "polarise", "ipa": "ˈpəʊləraɪz", "meaning": "Keep a polarographic DO probe connected to its voltage for some time before calibration so that its signal becomes stable.", "example": "The new DO probe must polarise for several hours before it is calibrated."}
+ ],
+ "vocab_quiz": [
+  {"q": "The readings recorded before anybody adjusts the instrument are the ___ results.", "o": ["as-found", "as-left", "traceable"], "a": 0, "e": "as-found = before adjustment; as-left = after adjustment."},
+  {"q": "A pipette's volume is checked by weighing the water it delivers. This is a…", "o": ["gravimetric check", "two-point calibration", "buffer solution"], "a": 0, "e": "Gravimetric = by weight."},
+  {"q": "A solution with a known, stable pH, used to calibrate a pH probe, is a…", "o": ["buffer solution", "reference weight", "tolerance"], "a": 0, "e": "Buffers (e.g. pH 4.01, 7.00) are the references for pH."},
+  {"q": "The result is outside the acceptable range. The instrument is…", "o": ["out of tolerance", "polarised", "traceable"], "a": 0, "e": "Out of tolerance (OOT) usually needs an impact assessment."},
+  {"q": "Our certificates show an unbroken chain of calibrations to national standards. Our weights are…", "o": ["traceable", "as-left", "offset"], "a": 0, "e": "Traceability = an unbroken chain to a recognised standard."},
+  {"q": "A new polarographic DO probe needs time to ___ before calibration.", "o": ["polarise", "trace", "offset"], "a": 0, "e": "It needs to be connected for some time so that the signal stabilises."}
+ ],
+ "reading": {
+  "title": "Calibration Day at Shannon",
+  "words": 355,
+  "paras": [
+   "At a fermentation plant near Shannon that produces industrial enzymes, the first week of December is known as \"calibration week\". Niamh Daly, the metrology coordinator, plans it months in advance, because almost every measurement in the plant depends on an instrument that has to be checked.",
+   "Some instruments are calibrated by the plant's own technicians. The pH probes of the fermenters, for example, get a two-point calibration with pH 4.01 and pH 7.00 buffers before every batch. The technician records the slope and the offset, and compares them with the acceptance criteria in the SOP. An ideal probe would have a slope of 59.16 mV per pH unit at 25 °C; a probe with a low slope is getting old and will soon need to be replaced.",
+   "Other instruments are too critical, or too specialised, to calibrate in-house. \"We have the analytical balances calibrated by an accredited company every year,\" Niamh explains. \"Their reference weights are traceable to national standards, and their certificate tells us the uncertainty of each result.\" Between external calibrations, QC analysts check each balance daily with a reference weight.",
+   "Pipettes are treated in a similar way. Every three months, each pipette gets a gravimetric check: an analyst weighs the water it delivers and converts the mass into volume.",
+   "This year, the week did not go perfectly. One 1,000 µl pipette delivered too little in the gravimetric check, and its as-found result was out of tolerance. It turned out that its tip cone had got damaged when it was dropped. The pipette was taken out of use, and Niamh had it repaired and recalibrated by the supplier.",
+   "However, the repair was only half of the job. An out-of-tolerance result raises an uncomfortable question: what has been measured with this instrument since its last good calibration? QC reviewed every test performed with the pipette in the previous three months and assessed whether any result could have been affected.",
+   "Niamh believes that this impact assessment is the real purpose of calibration. <strong>A calibration label on an instrument only tells you that it was correct on one day.</strong> The records tell you how much you can trust the results in between."
+  ],
+  "quote": "Fixing the instrument is easy. Knowing what it measured while it was wrong is the hard part.",
+  "questions": [
+   {"q": "How often are the fermenters' pH probes calibrated?", "o": ["Before every batch.", "Once a year, by an external company.", "Every three months."], "a": 0, "e": "They get a two-point calibration before every batch."},
+   {"q": "Who calibrates the analytical balances?", "o": ["An accredited external company.", "The plant's own technicians.", "The QC analysts, every day."], "a": 0, "e": "\"We have the analytical balances calibrated by an accredited company.\" Analysts only do a daily check."},
+   {"q": "Why was the 1,000 µl pipette out of tolerance?", "o": ["Its tip cone had been damaged when it was dropped.", "It had not been checked for a year.", "The balance used for the check was wrong."], "a": 0, "e": "The tip cone had got damaged when it was dropped."},
+   {"q": "According to Niamh, what is the real purpose of calibration?", "o": ["Knowing how much you can trust the results between calibrations.", "Putting a valid label on every instrument.", "Reducing the cost of external services."], "a": 0, "e": "The impact assessment shows if past results can be trusted."}
+  ]
+ },
+ "listening": {
+  "title": "A probe, a pipette and a contractor",
+  "intro": "Aoife, the QC laboratory supervisor, Tomás, a calibration technician, and Darren, a production shift leader, meet briefly on Monday morning. Listen to their conversation.",
+  "lines": [
+   {"spk": "Aoife", "voice": "bf_emma", "text": "Morning, both. Darren, you said there was a problem with a probe on F-302?"},
+   {"spk": "Darren", "voice": "bm_george", "text": "Yes, the DO probe. During the weekend its response got really slow, and after the batch we found that the membrane had got damaged."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "I had a look at it this morning. The membrane is torn, so we can't just recalibrate it. We'll have it replaced with the spare probe."},
+   {"spk": "Darren", "voice": "bm_george", "text": "The next batch starts on Wednesday morning. Can you get it done by then?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "I think so. I'll install it today and leave it to polarise overnight. The manufacturer recommends at least six hours. Then I'll calibrate it in the vessel after sterilisation."},
+   {"spk": "Darren", "voice": "bm_george", "text": "Great. Can you also have the old probe sent back to the supplier? It's still under warranty."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "No problem. Aoife, what about the lab?"},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "Two things. First, the external contractor is coming on Thursday, not Tuesday, to calibrate the analytical balances. They've had to change the date."},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Thursday's fine. Are the balances still within their calibration date?"},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "Yes, they're due on Friday, so we're OK. Second, pipette P-14 failed its gravimetric check on Friday. It was delivering about three per cent less than it should."},
+   {"spk": "Darren", "voice": "bm_george", "text": "Was it used for any of our in-process tests?"},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "That's what I need to find out. I've taken it out of use and labelled it. Today I'll list every test it was used for since its last good check, and then we'll assess the impact."}
+  ],
+  "questions": [
+   {"q": "What was wrong with the DO probe on F-302?", "o": ["Its membrane was damaged.", "It had not been polarised.", "It was out of its calibration date."], "a": 0, "e": "The membrane got damaged, so the probe will be replaced."},
+   {"q": "According to Tomás, how long should the new probe polarise?", "o": ["At least six hours.", "About thirty minutes.", "Two days."], "a": 0, "e": "\"The manufacturer recommends at least six hours.\""},
+   {"q": "When is the contractor coming to calibrate the balances?", "o": ["On Thursday.", "On Tuesday.", "On Friday."], "a": 0, "e": "The date was changed from Tuesday to Thursday; the balances are due on Friday."},
+   {"q": "What will Aoife do today about pipette P-14?", "o": ["List every test it was used for since its last good check.", "Send it to the supplier for repair.", "Check it again with a different balance."], "a": 0, "e": "She will list the tests and then assess the impact."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "The as-found result was out of tolerance.", "example": "The as-found result was out of tolerance, so we raised a deviation."},
+  {"phrase": "We'll have it + past participle…", "example": "The membrane is torn, so we'll have the probe replaced."},
+  {"phrase": "Can you get it done by…?", "example": "The batch starts on Wednesday. Can you get it done by then?"},
+  {"phrase": "It's due for calibration on…", "example": "The balance is due for calibration on Friday."},
+  {"phrase": "We need to assess the impact on…", "example": "We need to assess the impact on every test performed since the last good check."}
+ ],
+ "grammar": {
+  "title": "have something done; passive with get",
+  "blocks": [
+   {"h": "A. have + object + past participle", "p": "Use <strong>have something done</strong> when <strong>another person or company</strong> does a job for you, often a service you arrange or pay for. The order is: <em>have</em> + <strong>object</strong> + <strong>past participle</strong>. Add <em>by</em> + agent only if it is important.", "wrong": "We calibrate the balances by an accredited company every year.", "right": "We have the balances calibrated by an accredited company every year.", "examples": ["We have the analytical balances calibrated once a year.", "The site has its reference weights certified by an accredited laboratory.", "Niamh had the pipette repaired by the supplier."]},
+   {"h": "B. have something done in different tenses", "p": "Only <strong>have</strong> changes with the tense; the past participle stays the same: <em>had it checked, are having it repaired, will have it replaced, need to have it recalibrated</em>. A common mistake is to use the base form instead of the participle.", "wrong": "Last month we had all the pipettes check by the supplier.", "right": "Last month we had all the pipettes checked by the supplier.", "examples": ["We're having the DO probe repaired this week.", "We'll have the old probe sent back to the supplier.", "You need to have the balance recalibrated after it is moved."]},
+   {"h": "C. get + object + past participle", "p": "<strong>get something done</strong> means the same as <em>have something done</em>, but it is more informal and common in speech. It can also suggest effort or urgency: <em>finally getting something done</em>. Keep the object <strong>before</strong> the participle.", "wrong": "Can you get replaced the probe before Wednesday?", "right": "Can you get the probe replaced before Wednesday?", "examples": ["We must get the balance fixed before the audit.", "Did you get the certificate sent to QA?", "I finally got the calibration schedule approved."]},
+   {"h": "D. The passive with get", "p": "<strong>get + past participle</strong> is an informal passive, typical for <strong>unplanned events</strong> and changes: <em>get damaged, get broken, get contaminated, get blocked</em>. Don't combine it with <em>be</em>. In formal records (calibration records, deviations, reports), use the normal passive with <strong>be</strong>.", "wrong": "The membrane was got damaged during the batch.", "right": "The membrane got damaged during the batch. (In the record: The membrane was damaged during the batch.)", "examples": ["The pipette got dropped, and its tip cone got damaged.", "The DO probe gets calibrated after every sterilisation.", "Formal: The pipette was removed from use and labelled."]}
+  ],
+  "quiz": [
+   {"q": "We ___ the analytical balances calibrated by an accredited company every year.", "o": ["have", "make", "are"], "a": 0, "e": "have + object + past participle = another company does the job."},
+   {"q": "Last month we had all the pipettes ___ by the supplier.", "o": ["checked", "check", "to check"], "a": 0, "e": "After the object, use the past participle."},
+   {"q": "Can you get ___ before Wednesday?", "o": ["the probe replaced", "replaced the probe", "the probe replace"], "a": 0, "e": "get + object + past participle: the object comes first."},
+   {"q": "The membrane ___ damaged during the batch, so we couldn't recalibrate the probe.", "o": ["got", "had", "was got"], "a": 0, "e": "The passive with get: got + past participle. Never combine be + got."},
+   {"q": "Which sentence means that the plant's own technicians do NOT calibrate the probe?", "o": ["We're having the probe calibrated by the manufacturer.", "We're calibrating the probe in the workshop.", "We calibrated the probe ourselves."], "a": 0, "e": "have something done = someone else does it."},
+   {"q": "Which sentence is best for a formal calibration record?", "o": ["The pipette was removed from use and labelled.", "The pipette got removed from use and labelled.", "We got the pipette removed from use and labelled."], "a": 0, "e": "In formal records, use the passive with be, not get."}
+  ]
+ },
+ "writing": {
+  "situation": "Before a batch, the pH probe of fermenter F-302 was checked in pH 7.00 buffer. The as-found reading was outside the tolerance in the SOP. The probe was cleaned and recalibrated, and the as-left results were acceptable. You must add a comment to the calibration record.",
+  "task": "Write 100–150 words: a comment for the calibration record. Describe the as-found result, the action taken, the as-left result, the possible impact on the previous batch, and any follow-up. Use the formal passive with be, and use have something done or get something done at least twice (for example in the follow-up). Use four words from today's vocabulary.",
+  "checklist": ["The instrument, the date and the as-found result", "What was done (cleaning, recalibration)", "The as-left result (slope, offset, reading)", "The possible impact on the previous batch", "A follow-up action using have / get something done", "Formal passive with be (no get-passive in the record)", "At least four words from the vocabulary"],
+  "placeholder": "Instrument: pH probe, F-302. Date: … As-found: the reading in pH 7.00 buffer was …",
+  "model": ["Calibration record comment: pH probe, fermenter F-302, 12/12/2026", "As-found: in pH 7.00 buffer, the probe read 7.15, which is outside the tolerance in the SOP.", "Action: the probe was cleaned and a two-point calibration was performed with pH 4.01 and 7.00 buffers.", "As-left: the slope and offset were within the acceptance criteria, and the reading in pH 7.00 buffer was 7.01.", "Impact: during the previous batch, the probe was compared with offline samples and no significant difference was observed. However, QA has been informed and a deviation has been raised to assess the impact formally.", "Follow-up: we will have the probe replaced at the next shutdown, because its slope is decreasing. I have also asked Maintenance to get the spare probe checked before Wednesday.", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A new operator asks you why the pH probe, which was calibrated before sterilisation, must be checked again against an offline sample after SIP. Explain it in about one minute.",
+  "tips": ["Start with the main idea: sterilisation can change the probe's signal.", "Explain what you do: take a sample, measure it on a calibrated lab pH meter, compare, adjust if necessary.", "Use have something done or get something done at least once.", "Finish with a conclusion: <em>That's why…</em>"],
+  "model": ["The probe gets calibrated in buffers before sterilisation, but the high temperature during SIP can shift its signal slightly.", "So after sterilisation, we take a sample and have it measured in the lab with a calibrated pH meter.", "If the two values are different, we adjust the probe to the lab value and record it.", "That's why we never trust the first reading after SIP without checking it."]
+ },
+ "key_lesson": "Use have or get + object + past participle when someone else does a job for you (We have the balances calibrated); use get + past participle for unplanned events in speech (it got damaged), but the passive with be in formal records."
+}
