@@ -1,0 +1,118 @@
+{
+ "num": 26,
+ "date": "13 December 2026",
+ "area": "Leadership · Communication",
+ "title": "Leading a Shift Huddle: Clear Tasks, Polite Words",
+ "subtitle": "Learn to run a short start-of-shift meeting, give instructions that sound respectful but precise, and write a meeting agenda and summary with owners and deadlines.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use the vocabulary of shift meetings: agenda items, action owners, near misses, bottlenecks and escalation.",
+  "Give instructions politely with <strong>Could you…? Would you mind…-ing? I'd like you to…</strong> and indirect questions.",
+  "Follow a real shift huddle and understand who does what, and when.",
+  "Write a shift meeting agenda and summary with clear actions, owners and deadlines."
+ ],
+ "vocab": [
+  {"term": "shift huddle", "ipa": "ʃɪft ˈhʌdl", "meaning": "A short, standing meeting at the start of a shift to share safety, quality and production information.", "example": "The shift huddle starts at seven sharp and lasts ten minutes."},
+  {"term": "agenda item", "ipa": "əˈdʒendə ˈaɪtəm", "meaning": "One of the topics that will be discussed in a meeting.", "example": "The first agenda item is always safety."},
+  {"term": "action owner", "ipa": "ˈækʃn ˈəʊnə", "meaning": "The person responsible for completing a specific task.", "example": "Every action on the board needs an action owner and a deadline."},
+  {"term": "visual management board", "ipa": "ˈvɪʒuəl ˈmænɪdʒmənt bɔːd", "meaning": "A board on the shop floor that shows the status of safety, quality, production and actions at a glance.", "example": "The visual management board is updated before every huddle."},
+  {"term": "near miss", "ipa": "nɪə mɪs", "meaning": "An event that could have caused an injury or damage, but didn't.", "example": "A hose left across the walkway was reported as a near miss."},
+  {"term": "escalate", "ipa": "ˈeskəleɪt", "meaning": "Pass a problem to a higher level of management when you can't solve it yourself.", "example": "If the probe isn't ready by noon, please escalate it to me."},
+  {"term": "follow up (on)", "ipa": "ˈfɒləʊ ʌp", "meaning": "Check later on the progress of something.", "example": "I'll follow up on the deviation with QA this afternoon."},
+  {"term": "allocate", "ipa": "ˈæləkeɪt", "meaning": "Give a task or resource to a person for a specific purpose.", "example": "The supervisor allocates the CIP cycles at the start of the shift."},
+  {"term": "bottleneck", "ipa": "ˈbɒtlnek", "meaning": "The step that slows down the whole process.", "example": "On harvest days the CIP station is usually the bottleneck."},
+  {"term": "workload", "ipa": "ˈwɜːkləʊd", "meaning": "The amount of work a person has to do.", "example": "Before allocating a task, check the person's workload."},
+  {"term": "take something offline", "ipa": "teɪk ˈsʌmθɪŋ ˌɒfˈlaɪn", "meaning": "Discuss a topic later, outside the meeting, with only the people involved.", "example": "That's a long discussion, so let's take it offline."},
+  {"term": "recap", "ipa": "ˈriːkæp", "meaning": "A short summary of the main points at the end of a meeting.", "example": "Let's finish with a quick recap of the actions."}
+ ],
+ "vocab_quiz": [
+  {"q": "An event that could have caused an injury, but didn't, is a…", "o": ["near miss", "bottleneck", "recap"], "a": 0, "e": "Near misses are reported so that the team can learn from them."},
+  {"q": "The person responsible for completing a task is the…", "o": ["action owner", "agenda item", "workload"], "a": 0, "e": "Every action needs an owner and a deadline."},
+  {"q": "This discussion will take too long. Let's ___.", "o": ["take it offline", "escalate the huddle", "allocate it"], "a": 0, "e": "take something offline = discuss it later, outside the meeting."},
+  {"q": "On harvest days, the CIP station is often the ___ that slows everything down.", "o": ["bottleneck", "near miss", "recap"], "a": 0, "e": "A bottleneck limits the speed of the whole process."},
+  {"q": "If you can't solve the problem by noon, please ___ it to the production manager.", "o": ["escalate", "follow", "allocate"], "a": 0, "e": "escalate = pass a problem to a higher level."},
+  {"q": "Before we finish, here is a quick ___ of the actions.", "o": ["recap", "workload", "agenda item"], "a": 0, "e": "A recap is a short summary at the end of a meeting."}
+ ],
+ "reading": {
+  "title": "Ten Minutes at the Board",
+  "words": 365,
+  "paras": [
+   "At seven o'clock every morning, the fermentation team at a probiotics plant near Carlow gathers in front of a whiteboard on the production floor. The meeting is called a shift huddle, and it rarely lasts more than ten minutes. Nobody sits down and there are no slides. Yet many supervisors say it is the most important ten minutes of the day.",
+   "The board is a simple visual management tool. It has four columns: safety, quality, production and actions. Each column is updated by hand before the meeting, so the team can see at a glance what happened on the previous shift and what is planned for the next twelve hours.",
+   "The huddle always starts with safety. If there has been a near miss, such as a hose left across a walkway or a steam line without insulation, it is mentioned first. The aim is not to find someone to blame, but to make sure everyone learns from it before it becomes an accident.",
+   "Next comes quality: open deviations, out-of-trend results and documents that need to be signed off. Then the supervisor goes through production: which fermenters will be inoculated, sampled or harvested, and where the bottlenecks are likely to be — often the CIP station or the QC laboratory.",
+   "The most difficult part, according to Niamh Walsh, the day-shift supervisor, is giving instructions. “My team are experienced professionals,” she explains. “If I just say ‘Do this, do that’, they switch off. If I say ‘Could you take the half-twelve sample from F-301?’ or ‘Would you mind checking the seal on the agitator?’, they take ownership.”",
+   "<strong>Polite does not mean vague, however.</strong> Each task on the board has an action owner, a deadline and, if necessary, a point at which it must be escalated. A request such as “Could someone have a look at the probe at some point?” usually means that nobody does it.",
+   "Long discussions are not allowed. When a problem needs more than a minute, Niamh says “Let's take that offline” and agrees a time to follow up with the people involved. The huddle finishes with a short recap of the actions, and the notes are added to the shift log."
+  ],
+  "quote": "Be polite with people, but precise with tasks.",
+  "questions": [
+   {"q": "Why are near misses mentioned at the start of the huddle?", "o": ["So that everyone learns from them before an accident happens.", "So that the person responsible can be identified.", "Because they are the only item on the safety column."], "a": 0, "e": "The aim is not to find someone to blame, but to learn."},
+   {"q": "According to the text, where are bottlenecks often found?", "o": ["At the CIP station or in the QC laboratory.", "On the visual management board.", "In the shift log."], "a": 0, "e": "Bottlenecks are often the CIP station or the QC lab."},
+   {"q": "Why does Niamh prefer polite requests?", "o": ["Experienced people take more ownership when they are asked politely.", "GMP rules require polite language.", "Her team doesn't understand direct instructions."], "a": 0, "e": "Direct orders make people “switch off”; polite requests create ownership."},
+   {"q": "What is the problem with “Could someone have a look at the probe at some point?”", "o": ["It has no owner and no deadline.", "It is too direct and rude.", "It is grammatically incorrect."], "a": 0, "e": "Polite does not mean vague: every task needs an owner and a deadline."}
+  ]
+ },
+ "listening": {
+  "title": "The seven o'clock huddle",
+  "intro": "Niamh, the day-shift supervisor, is leading the morning huddle with Tomás, a process operator, and Kevin, a maintenance and calibration technician. Listen and find out who is going to do what, and when.",
+  "lines": [
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Morning, everyone. Let's keep it short, we've got a busy day. Safety first: anything from the night shift?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "One near miss. Someone left a hose across the walkway next to F-301. I moved it and logged it at about four."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Thanks, Tomás. Could you mention it at the handover tonight as well, so the night shift know about it?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "Sure, no problem."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Quality. The deviation for the DO probe on F-202 is still open. Kevin, could you tell me whether the replacement probe has been calibrated?"},
+   {"spk": "Kevin", "voice": "bm_george", "text": "Not yet. The calibration is booked for eleven, so it should be ready before lunch."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Great. Would you mind sending me the certificate as soon as it's done? QA need it before they can close the deviation."},
+   {"spk": "Kevin", "voice": "bm_george", "text": "Not at all. I'll email it to you and to Fiona in QA."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Production. F-301 is due to be inoculated at two. Tomás, I'd like you to take the pre-inoculation sample at half twelve. Is that OK with your workload?"},
+   {"spk": "Tomás", "voice": "bm_lewis", "text": "It's a bit tight, because I'm also running the CIP on the harvest tank. Could someone else cover the CIP?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Fair point. Kevin, do you think you could start the CIP at twelve? It's the standard cycle."},
+   {"spk": "Kevin", "voice": "bm_george", "text": "I can, but only if the probe is finished by then. If it isn't, I'll let you know straight away."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Perfect. So, to recap: Kevin, the probe and the CIP. Tomás, the sample and the near miss at handover. We'll meet again at three."}
+  ],
+  "questions": [
+   {"q": "Where was the hose left?", "o": ["Across the walkway next to F-301.", "Next to the CIP station.", "In the QC laboratory."], "a": 0, "e": "Tomás found it on the walkway next to F-301."},
+   {"q": "Why does Niamh need the calibration certificate quickly?", "o": ["QA need it to close the deviation.", "An auditor is visiting in the afternoon.", "F-301 can't be inoculated without it."], "a": 0, "e": "QA need it before they can close the DO probe deviation."},
+   {"q": "When will Tomás take the pre-inoculation sample?", "o": ["At 12:30.", "At 14:00.", "At 11:00."], "a": 0, "e": "“Half twelve” is common in Ireland and the UK: it means 12:30."},
+   {"q": "When will Kevin NOT be able to start the CIP at twelve?", "o": ["If the probe calibration isn't finished.", "If Tomás doesn't help him.", "If the inoculation is delayed."], "a": 0, "e": "He can start the CIP only if the probe is finished by then."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "Let's start with safety. Anything from…?", "example": "Let's start with safety. Anything from the night shift?"},
+  {"phrase": "Could I ask you to…?", "example": "Could I ask you to update the board before the huddle?"},
+  {"phrase": "Is that OK with your workload?", "example": "I'd like you to take the half-twelve sample. Is that OK with your workload?"},
+  {"phrase": "Let's take that offline.", "example": "That needs more time, so let's take that offline and meet at ten."},
+  {"phrase": "So, to recap: …", "example": "So, to recap: Kevin has the probe, and Tomás has the sample."}
+ ],
+ "grammar": {
+  "title": "polite requests and indirect instructions: Could you…? Would you mind…?",
+  "blocks": [
+   {"h": "A. Could you / Can you / Would you + infinitive", "p": "To ask a colleague to do something, use <strong>Could you / Would you + infinitive without to</strong>. <em>Could you</em> is the safest choice at work: polite but not too formal. <em>Can you</em> is more direct and fine with people you know well. Add <em>please</em> to soften it more.", "wrong": "Could you to check the pH probe before the inoculation?", "right": "Could you check the pH probe before the inoculation?", "examples": ["Could you take the pre-inoculation sample at half twelve?", "Would you update the board before the huddle, please?"]},
+   {"h": "B. Would you mind + -ing", "p": "<strong>Would you mind</strong> is very polite and is followed by the <strong>-ing form</strong>. Be careful with the answer: <em>Would you mind…?</em> literally asks “Is it a problem for you?”, so <em>No, not at all</em> means <strong>Yes, I'll do it</strong>.", "wrong": "Would you mind to send me the calibration certificate?", "right": "Would you mind sending me the calibration certificate?", "examples": ["Would you mind covering the CIP at twelve?", "Not at all. I'll start it as soon as the probe is ready."]},
+   {"h": "C. Indirect instructions: I'd like you to… / Can I ask you to…?", "p": "To allocate a task clearly but politely, use <strong>I'd like you to + infinitive</strong> or <strong>Can I ask you to + infinitive</strong>. Don't translate the Spanish <em>quiero que…</em> word for word: English uses <strong>want / would like + person + to + infinitive</strong>, never <em>want that you…</em>.", "wrong": "I want that you review the CIP report today.", "right": "I'd like you to review the CIP report today.", "examples": ["I'd like you to follow up on the deviation with QA.", "Can I ask you to log the near miss before the end of the shift?"]},
+   {"h": "D. Indirect questions and the right level of politeness", "p": "To ask for information politely, use <strong>Could you tell me + wh-word / whether + normal word order</strong> (subject before verb, no <em>do/does/did</em>). Extra-soft forms like <em>Do you think you could…?</em> are useful when you ask for a favour. But in an emergency or a safety-critical step, use the <strong>imperative</strong>: clear and short is safer than polite.", "wrong": "Could you tell me has the probe been calibrated?", "right": "Could you tell me whether the probe has been calibrated?", "examples": ["Do you think you could start the CIP at twelve?", "Stop the agitator now and close the steam valve!"]}
+  ],
+  "quiz": [
+   {"q": "Could you ___ the batch record before two o'clock?", "o": ["check", "to check", "checking"], "a": 0, "e": "Could you + infinitive without to."},
+   {"q": "Would you mind ___ the ten o'clock sample?", "o": ["taking", "to take", "take"], "a": 0, "e": "Would you mind + -ing."},
+   {"q": "I'd like you ___ the CIP report today.", "o": ["to review", "review", "that you review"], "a": 0, "e": "would like + person + to + infinitive."},
+   {"q": "“Would you mind covering the CIP?” — Which answer means “Yes, I'll do it”?", "o": ["Not at all.", "Yes, I would.", "Yes, I mind."], "a": 0, "e": "Would you mind…? = Is it a problem? So “Not at all” means you agree."},
+   {"q": "Could you tell me ___?", "o": ["whether the probe has been calibrated", "has the probe been calibrated", "if has been calibrated the probe"], "a": 0, "e": "Indirect question: whether/if + subject + verb (normal word order)."},
+   {"q": "Steam is leaking from a flange next to an operator. What should the supervisor say?", "o": ["Step back from the flange now!", "Would you mind stepping back from the flange, if possible?", "I was wondering if you could step back from the flange."], "a": 0, "e": "In an emergency, a short imperative is clearer and safer than a polite request."}
+  ]
+ },
+ "writing": {
+  "situation": "You led this morning's 07:00 huddle in the fermentation area. Your manager wants every huddle to be documented, and two colleagues were not present.",
+  "task": "Write 100–150 words: an email with the agenda of today's huddle (3–4 items) and a short summary with the actions, the action owners and the deadlines. Use at least three different polite request forms (Could you…? Would you mind…-ing? I'd like you to…) and four words from today's vocabulary.",
+  "checklist": ["A subject line and a greeting", "The agenda: 3–4 short agenda items", "A summary: what was discussed under each item", "Every action has an owner and a deadline", "At least three different polite request forms", "At least four words from the vocabulary", "A closing line with the next huddle time"],
+  "placeholder": "Subject: Day-shift huddle – 13 December\n\nHi all,\nHere is the agenda and a short summary of this morning's huddle. …",
+  "model": ["Subject: Day-shift huddle – 13 December", "Hi all,", "Here is the agenda and a short summary of this morning's huddle, for those who couldn't attend.", "Agenda: 1. Safety  2. Quality  3. Production plan  4. Actions", "Safety: there was one near miss on the night shift. A hose was left across the walkway next to F-301. Tomás, could you remind the night shift at handover?", "Quality: the DO probe deviation on F-202 is still open. Kevin, would you mind sending the calibration certificate to QA as soon as it's ready?", "Production: F-301 will be inoculated at 14:00. Tomás, I'd like you to take the pre-inoculation sample at 12:30. Kevin will start the CIP of the harvest tank at 12:00. If the probe isn't ready by then, please escalate it to me.", "Next huddle: 15:00 at the board.", "Thanks,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Open a shift huddle and give three tasks to three colleagues, politely but precisely. Speak for about one minute.",
+  "tips": ["Open the meeting and start with safety: <em>Let's start with safety…</em>", "Give each task to a named person, with a time or a deadline.", "Use three different forms: <em>Could you…?</em>, <em>Would you mind…-ing?</em>, <em>I'd like you to…</em>", "Finish with a recap: <em>So, to recap…</em>"],
+  "model": ["Good morning, everyone. Let's start with safety: no incidents and no near misses on the night shift, so well done.", "Aoife, could you take the ten o'clock sample from F-202 and make sure it goes to the lab straight away?", "Dan, would you mind starting the CIP on the harvest line at eleven? And Seán, I'd like you to follow up on the open deviation with QA before lunch.", "So, to recap: Aoife, the sample; Dan, the CIP; Seán, the deviation. We'll meet again at three."]
+ },
+ "key_lesson": "Be polite with people and precise with tasks: Could you + verb, Would you mind + -ing, I'd like you to + verb, and always a name and a deadline. In an emergency, use the imperative."
+}
