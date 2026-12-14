@@ -1,0 +1,490 @@
+{
+ "num": 27,
+ "date": "14 December 2026",
+ "area": "Career · Interviews",
+ "title": "Job Interview: Answering Competency Questions with STAR",
+ "subtitle": "Learn to tell a clear, convincing story about a real process problem you solved, using the STAR method and the three narrative tenses.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Understand how competency-based interviews work in Irish and European biotech companies.",
+  "Structure an answer with the <strong>STAR method</strong>: Situation, Task, Action, Result.",
+  "Use the <strong>past simple, past continuous and past perfect</strong> to make the timeline of a story clear.",
+  "Write and say a short STAR answer about a real problem you solved."
+ ],
+ "vocab": [
+  {
+   "term": "competency-based question",
+   "ipa": "ˈkɒmpɪtənsi beɪst ˈkwestʃən",
+   "meaning": "An interview question that asks what you actually did in a real past situation.",
+   "example": "Most of the panel's questions were competency-based questions."
+  },
+  {
+   "term": "panel interview",
+   "ipa": "ˈpænl ˈɪntəvjuː",
+   "meaning": "An interview with two or more interviewers at the same time.",
+   "example": "The panel interview included someone from HR, QA and manufacturing."
+  },
+  {
+   "term": "STAR method",
+   "ipa": "stɑː ˈmeθəd",
+   "meaning": "A way to structure an answer: Situation, Task, Action, Result.",
+   "example": "She used the STAR method to describe the contamination investigation."
+  },
+  {
+   "term": "track record",
+   "ipa": "ˈtræk ˌrekɔːd",
+   "meaning": "Your past achievements, which show how well you are likely to perform.",
+   "example": "He has a strong track record in fermentation scale-up."
+  },
+  {
+   "term": "take ownership",
+   "ipa": "teɪk ˈəʊnəʃɪp",
+   "meaning": "Accept personal responsibility for a problem or a task until it is solved.",
+   "example": "I took ownership of the deviation and followed it until it was closed."
+  },
+  {
+   "term": "troubleshoot",
+   "ipa": "ˈtrʌblʃuːt",
+   "meaning": "Find and fix the cause of a technical problem.",
+   "example": "We spent two days troubleshooting the foam control system."
+  },
+  {
+   "term": "root cause",
+   "ipa": "ruːt kɔːz",
+   "meaning": "The basic reason why a problem happened, not just its symptom.",
+   "example": "The root cause was a feed profile copied from the pilot scale."
+  },
+  {
+   "term": "stakeholder",
+   "ipa": "ˈsteɪkhəʊldə",
+   "meaning": "A person or group affected by, or interested in, a decision or project.",
+   "example": "I kept all the stakeholders informed, including QA and the customer."
+  },
+  {
+   "term": "escalate",
+   "ipa": "ˈeskəleɪt",
+   "meaning": "Report a problem to a higher level of management so they can decide or help.",
+   "example": "When the second batch failed, I escalated the issue to the site head."
+  },
+  {
+   "term": "quantify",
+   "ipa": "ˈkwɒntɪfaɪ",
+   "meaning": "Express something as a number or an amount.",
+   "example": "Always try to quantify the result: per cent, days, euros or batches."
+  },
+  {
+   "term": "outcome",
+   "ipa": "ˈaʊtkʌm",
+   "meaning": "The final result of an action or a process.",
+   "example": "The outcome was four consecutive batches within specification."
+  },
+  {
+   "term": "lessons learned",
+   "ipa": "ˈlesnz lɜːnd",
+   "meaning": "Knowledge gained from an experience that helps you do better next time.",
+   "example": "We shared the lessons learned with the other production sites."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "An interview with three interviewers at the same time is a…",
+   "o": [
+    "panel interview",
+    "track record",
+    "root cause"
+   ],
+   "a": 0,
+   "e": "A panel = a group of interviewers."
+  },
+  {
+   "q": "“Tell me about a time when you disagreed with QA” is a ___.",
+   "o": [
+    "competency-based question",
+    "lesson learned",
+    "stakeholder"
+   ],
+   "a": 0,
+   "e": "It asks about real past behaviour."
+  },
+  {
+   "q": "When the problem was too big for my level, I ___ it to the site head.",
+   "o": [
+    "escalated",
+    "quantified",
+    "troubleshot"
+   ],
+   "a": 0,
+   "e": "escalate = report to a higher level."
+  },
+  {
+   "q": "“Yield went up by 18%” is a good way to ___ your result.",
+   "o": [
+    "quantify",
+    "escalate",
+    "take ownership of"
+   ],
+   "a": 0,
+   "e": "quantify = express with numbers."
+  },
+  {
+   "q": "The basic reason why a batch failed is the…",
+   "o": [
+    "root cause",
+    "outcome",
+    "track record"
+   ],
+   "a": 0,
+   "e": "Not the symptom: the real cause."
+  },
+  {
+   "q": "QA, production and the customer were all ___ in the project.",
+   "o": [
+    "stakeholders",
+    "outcomes",
+    "panels"
+   ],
+   "a": 0,
+   "e": "stakeholders = people affected by or interested in the project."
+  }
+ ],
+ "reading": {
+  "title": "Tell Me About a Time When…",
+  "words": 339,
+  "paras": [
+   "When Ballymore Biologics, a fermentation company near Shannon, advertised a Senior Process Lead role last spring, more than eighty people applied. Eleven were shortlisted, and each of them met the same panel: an HR partner, the head of manufacturing and a senior QA specialist. Almost every question began with the same words: “Tell me about a time when…”",
+   "This is a competency-based interview. The idea behind it is simple: the best predictor of how a person will behave in the future is how they behaved in the past. So instead of asking candidates what they would do, the panel asks what they actually did, and then asks follow-up questions to test the details.",
+   "Most candidates are advised to use the STAR method. The situation gives the background, the task explains what the candidate was responsible for, the action describes what they personally did, and the result shows what changed, ideally with numbers.",
+   "According to the head of manufacturing, several experienced engineers lost points not because they lacked knowledge, but because they told the story badly. Some spent three minutes on the background and thirty seconds on the action. Others said “we” all the time, so the panel could not tell what they had done themselves.",
+   "The strongest answers were short and concrete. One candidate described a scale-up in which the first two production batches had produced far fewer viable cells than expected. While the team was checking the media, she was reviewing the dissolved oxygen trends, and she noticed a pattern that others had missed. She explained what she changed, who she involved and how she verified the improvement.",
+   "Grammar plays a quiet but important role here. Good storytellers move naturally between what was happening at the time, what had already happened before, and what they did next. This helps the panel follow the timeline without interrupting.",
+   "The panel also listened carefully to the end of each answer. <strong>Candidates who added a short reflection, such as what they would do differently next time, were remembered as mature and self-aware.</strong>"
+  ],
+  "quote": "I don't need a hero story. I need to know what you did, why you did it, and what you learned.",
+  "questions": [
+   {
+    "q": "Why does the panel ask about past behaviour?",
+    "o": [
+     "Because past behaviour is seen as the best predictor of future behaviour.",
+     "Because candidates cannot answer hypothetical questions.",
+     "Because it makes the interview shorter."
+    ],
+    "a": 0,
+    "e": "The idea behind competency-based interviews."
+   },
+   {
+    "q": "Why did some experienced engineers lose points?",
+    "o": [
+     "They told their stories badly, not because they lacked knowledge.",
+     "They didn't know the STAR method at all.",
+     "They gave too many numbers."
+    ],
+    "a": 0,
+    "e": "Too much background, too little action, or always “we”."
+   },
+   {
+    "q": "What was the problem with saying “we” all the time?",
+    "o": [
+     "The panel couldn't tell what the candidate had done personally.",
+     "It sounded too informal.",
+     "It suggested the candidate didn't like teamwork."
+    ],
+    "a": 0,
+    "e": "The panel wants to know YOUR actions."
+   },
+   {
+    "q": "What made the strongest candidate's answer convincing?",
+    "o": [
+     "She explained her own actions and how she verified the improvement.",
+     "She talked mainly about the background of the company.",
+     "She described the problem without mentioning the result."
+    ],
+    "a": 0,
+    "e": "Short, concrete, personal actions and verification."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The competency interview",
+  "intro": "Javier is interviewing for a process engineering role at a biotech plant in Cork. Gráinne from HR and Mark, the head of manufacturing, ask him a competency-based question. Listen to his STAR answer.",
+  "lines": [
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "Thanks for coming in, Javier. Let's start with a competency question. Can you tell us about a time when you solved a difficult process problem?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "Sure. Three years ago I was working as a process engineer at a plant in Valencia. We were transferring a Bacillus fermentation from a 200-litre pilot vessel to a 2,000-litre production fermenter."
+   },
+   {
+    "spk": "Mark",
+    "voice": "bm_george",
+    "text": "And what was the problem?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "The first three production batches had finished with a yield about twenty per cent lower than at pilot scale. Production were getting worried, and QA had already opened a deviation."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "What was your role at that point?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "My manager asked me to lead the investigation and find the root cause before the next campaign, which was starting in six weeks."
+   },
+   {
+    "spk": "Mark",
+    "voice": "bm_george",
+    "text": "So what did you actually do?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "First, I compared the trend data from both scales. While I was reviewing the dissolved oxygen, I noticed that it fell below the setpoint every time the feed rate increased. The feed profile had simply been copied from the pilot process, but the big vessel couldn't transfer oxygen as fast."
+   },
+   {
+    "spk": "Mark",
+    "voice": "bm_george",
+    "text": "Interesting. How did you fix it?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "I worked with the automation team to link the feed rate to the DO signal, so the feed slowed down automatically when oxygen became limiting. We tested it on the pilot vessel first, and then on one production batch."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "And the result?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "The next four batches all met the target, and the yield went up by about eighteen per cent. QA closed the deviation two weeks later."
+   },
+   {
+    "spk": "Mark",
+    "voice": "bm_george",
+    "text": "Looking back, would you do anything differently?"
+   },
+   {
+    "spk": "Javier",
+    "voice": "bm_lewis",
+    "text": "Yes. I'd check the oxygen transfer capacity of the large vessel before the transfer, not after the first failures."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What was the volume of the production fermenter?",
+    "o": [
+     "2,000 litres.",
+     "200 litres.",
+     "2,300 litres."
+    ],
+    "a": 0,
+    "e": "From a 200-litre pilot vessel to a 2,000-litre fermenter."
+   },
+   {
+    "q": "What had already happened when Javier was asked to lead the investigation?",
+    "o": [
+     "QA had opened a deviation.",
+     "The next campaign had been cancelled.",
+     "The automation team had changed the feed profile."
+    ],
+    "a": 0,
+    "e": "“QA had already opened a deviation.”"
+   },
+   {
+    "q": "What did Javier notice in the trend data?",
+    "o": [
+     "DO fell below the setpoint whenever the feed rate increased.",
+     "The temperature rose every time the feed stopped.",
+     "The pH was unstable during the first hours."
+    ],
+    "a": 0,
+    "e": "The vessel couldn't transfer oxygen as fast as the pilot one."
+   },
+   {
+    "q": "What would he do differently next time?",
+    "o": [
+     "Check the oxygen transfer capacity before the transfer.",
+     "Ask QA to open the deviation earlier.",
+     "Test the new feed profile directly at production scale."
+    ],
+    "a": 0,
+    "e": "Before the transfer, not after the first failures."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "Let me give you an example.",
+   "example": "Let me give you an example from my time in contract manufacturing."
+  },
+  {
+   "phrase": "At the time, I was working as…",
+   "example": "At the time, I was working as production supervisor on a 2,300-litre line."
+  },
+  {
+   "phrase": "What I did was…",
+   "example": "What I did was compare the trend data from the pilot and production batches."
+  },
+  {
+   "phrase": "As a result, …",
+   "example": "As a result, the next five batches met the specification."
+  },
+  {
+   "phrase": "Looking back, I would…",
+   "example": "Looking back, I would involve QA from the first day."
+  }
+ ],
+ "grammar": {
+  "title": "narrative tenses: past simple, past continuous, past perfect",
+  "blocks": [
+   {
+    "h": "A. Past simple: the main events of the story",
+    "p": "Use the <strong>past simple</strong> for the completed actions that move the story forward, one after another. In a STAR answer, the <em>Action</em> and the <em>Result</em> are mostly in the past simple. Remember the irregular forms: <em>find → found, lead → led, take → took</em>.",
+    "wrong": "I have joined the scale-up team in 2019 and I have led the investigation.",
+    "right": "I joined the scale-up team in 2019 and led the investigation.",
+    "examples": [
+     "I compared the trend data and found the problem.",
+     "We tested the new profile on one batch, and the yield went up."
+    ]
+   },
+   {
+    "h": "B. Past continuous: the background and interrupted actions",
+    "p": "Use the <strong>past continuous</strong> (was / were + -ing) for an action that was in progress at a moment in the past. It sets the scene in the <em>Situation</em>, and it is often interrupted by a short action in the past simple: <em>while / when</em>.",
+    "wrong": "While I reviewed the DO trend, the alarm was going off.",
+    "right": "While I was reviewing the DO trend, the alarm went off.",
+    "examples": [
+     "At the time, I was working as a process engineer in Valencia.",
+     "We were flushing the harvest line when the pressure suddenly dropped."
+    ]
+   },
+   {
+    "h": "C. Past perfect: what happened before",
+    "p": "Use the <strong>past perfect</strong> (had + past participle) for an event that happened <em>before</em> another past moment. It is very useful in the <em>Situation</em>, to explain what had already gone wrong. Typical words: <em>already, by the time, before, because</em>. In the passive: <em>had been + past participle</em>.",
+    "wrong": "When I arrived, QA already opened a deviation.",
+    "right": "When I arrived, QA had already opened a deviation.",
+    "examples": [
+     "The first two batches had failed before I joined the project.",
+     "The feed profile had been copied from the pilot process."
+    ]
+   },
+   {
+    "h": "D. Putting the three tenses together in STAR",
+    "p": "A clear STAR answer moves between the tenses: <strong>Situation</strong> (past continuous + past perfect), <strong>Task</strong> (past simple), <strong>Action</strong> (past simple, sometimes with <em>while</em> + past continuous), <strong>Result</strong> (past simple + numbers). Don't use the present perfect for a finished story with a past time; keep it for the lesson today: <em>Since then, I have always…</em>",
+    "wrong": "We are scaling up a Bacillus process and the yield has dropped, so I check the data.",
+    "right": "We were scaling up a Bacillus process. The yield had dropped, so I checked the data.",
+    "examples": [
+     "We were transferring the process to 2,000 litres, and the first batches had failed.",
+     "Since then, I have always checked oxygen transfer before a scale-up."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "When I arrived at the plant, the night shift ___ the batch.",
+    "o": [
+     "had already stopped",
+     "was already stopping",
+     "has already stopped"
+    ],
+    "a": 0,
+    "e": "Past perfect: it happened before I arrived."
+   },
+   {
+    "q": "We ___ the harvest line when the pressure suddenly dropped, so we stopped immediately.",
+    "o": [
+     "were flushing",
+     "flushed",
+     "have flushed"
+    ],
+    "a": 0,
+    "e": "Past continuous: an action in progress, interrupted."
+   },
+   {
+    "q": "In 2019 I ___ the scale-up team.",
+    "o": [
+     "joined",
+     "was joining",
+     "have joined"
+    ],
+    "a": 0,
+    "e": "Finished action with a past time: past simple."
+   },
+   {
+    "q": "The yield was low because the feed profile ___ directly from the pilot process.",
+    "o": [
+     "had been copied",
+     "was copying",
+     "has been copied"
+    ],
+    "a": 0,
+    "e": "Past perfect passive: it happened earlier, and the profile didn't copy itself."
+   },
+   {
+    "q": "While I ___ the trend data, I noticed that DO dropped every time the feed started.",
+    "o": [
+     "was reviewing",
+     "reviewed",
+     "have reviewed"
+    ],
+    "a": 0,
+    "e": "while + past continuous for the background action."
+   },
+   {
+    "q": "Which sentence is best for the Result part of a STAR answer?",
+    "o": [
+     "The next five batches met the specification.",
+     "The next five batches were meeting the specification.",
+     "The next five batches have met the specification last year."
+    ],
+    "a": 0,
+    "e": "Result: completed facts in the past simple."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "You are applying for a Process Lead role at a biotech plant in Limerick. The online application form asks a competency question: “Describe a time when you solved a significant process or quality problem.”",
+  "task": "Write 100–150 words: a STAR answer about a real problem you solved in your career. Use the four STAR headings, at least one past continuous, at least one past perfect, a quantified result and four words from today's vocabulary.",
+  "checklist": [
+   "The four parts: Situation, Task, Action, Result",
+   "Most of the text is about YOUR actions (“I”, not only “we”)",
+   "At least one past continuous (was / were + -ing)",
+   "At least one past perfect (had + past participle)",
+   "A result with a number (%, batches, days, euros)",
+   "At least four words from the vocabulary",
+   "A short final reflection (lessons learned)"
+  ],
+  "placeholder": "Situation: A few years ago, I was working as…\nTask: …\nAction: …\nResult: …",
+  "model": [
+   "Situation: A few years ago, I was leading the scale-up of a microbial inoculant from 100 L to 2,300 L. The first two production batches had reached only half of the expected viable count.",
+   "Task: I took ownership of the investigation. I had to find the root cause and protect the delivery date for our main customer.",
+   "Action: While the team was checking the media, I reviewed the process trends and found that dissolved oxygen was dropping to almost zero during the exponential phase. I adjusted the agitation and aeration ramp, informed all the stakeholders and tested the new profile in one batch with QA approval.",
+   "Result: The next five batches met the specification, and we delivered on time. Lessons learned: since then, I have always checked oxygen transfer before any scale-up.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "The panel asks: “Tell us about a time when you had to manage a deviation under time pressure.” Answer with STAR in about one minute.",
+  "tips": [
+   "Situation in one or two sentences: <em>At the time, I was working as…</em>",
+   "Say clearly what YOU were responsible for: <em>My task was to…</em>",
+   "Spend most of the time on your actions: <em>What I did was…</em>",
+   "Finish with a number and a short reflection: <em>As a result… Looking back, I would…</em>"
+  ],
+  "model": [
+   "At the time, I was working as production supervisor, and we were preparing a batch for an urgent customer order. The night before, the sterility test of a media lot had failed.",
+   "My task was to decide, with QA, whether we could still produce on time without any risk to quality.",
+   "What I did was quarantine the lot, escalate the issue straight away and organise a qualified replacement lot from a second supplier, so the batch started only six hours late.",
+   "As a result, we delivered on time and the deviation was closed in ten days. Looking back, I would keep a second qualified lot in stock for critical media."
+  ]
+ },
+ "key_lesson": "In a competency interview, tell a short STAR story about what YOU did: set the scene with the past continuous, explain what had already gone wrong with the past perfect, and tell your actions and your numbered result in the past simple."
+}
