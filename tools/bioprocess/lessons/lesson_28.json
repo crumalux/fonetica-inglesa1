@@ -1,0 +1,144 @@
+{
+ "num": 28,
+ "date": "15 December 2026",
+ "area": "Communication · Presentations",
+ "title": "Presenting Technical Results to Managers: Conclusion First",
+ "subtitle": "Learn to turn months of process data into a short, clear presentation for non-specialist managers, and guide your audience with signposting and linking words.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use key vocabulary for presenting results to managers: executive summary, bottom line, key takeaway, business case, sign-off.",
+  "Structure a short technical presentation with the conclusion first and a clear request at the end.",
+  "Use <strong>signposting and linking</strong> (firstly, moving on to, as a result, to sum up) to guide a non-specialist audience.",
+  "Write a short presentation script and summarise a project result in thirty seconds."
+ ],
+ "vocab": [
+  {"term": "executive summary", "ipa": "ɪɡˈzekjətɪv ˈsʌməri", "meaning": "A short section at the start of a report or presentation that gives the main results and recommendations.", "example": "The executive summary fits on one slide."},
+  {"term": "bottom line", "ipa": "ˈbɒtəm laɪn", "meaning": "The most important fact or conclusion; what really matters in the end.", "example": "The bottom line is that yield has gone up by eleven per cent."},
+  {"term": "key takeaway", "ipa": "kiː ˈteɪkəweɪ", "meaning": "The main idea you want the audience to remember after the talk.", "example": "The key takeaway is that the change costs very little."},
+  {"term": "headline figure", "ipa": "ˈhedlaɪn ˈfɪɡə", "meaning": "The single most important number in a set of results.", "example": "Give the headline figure before you explain the method."},
+  {"term": "trend chart", "ipa": "trend tʃɑːt", "meaning": "A graph that shows how a value changes over time or over batches.", "example": "The trend chart shows the date of the change clearly."},
+  {"term": "outlier", "ipa": "ˈaʊtlaɪə", "meaning": "A result that is very different from the rest of the data.", "example": "One batch was an outlier because of a raw-material problem."},
+  {"term": "right-first-time rate", "ipa": "raɪt fɜːst taɪm reɪt", "meaning": "The percentage of batches that meet all requirements without rework or deviations.", "example": "Our right-first-time rate rose from 82 to 94 per cent."},
+  {"term": "business case", "ipa": "ˈbɪznəs keɪs", "meaning": "The argument, with costs and benefits, that explains why a project is worth doing.", "example": "The business case shows a payback period of under a year."},
+  {"term": "payback period", "ipa": "ˈpeɪbæk ˈpɪəriəd", "meaning": "The time it takes for the savings of a project to cover its cost.", "example": "The finance manager asked about the payback period."},
+  {"term": "sign-off", "ipa": "ˈsaɪn ɒf", "meaning": "Formal approval from a person with authority.", "example": "We need the director's sign-off before we order the pump."},
+  {"term": "appendix", "ipa": "əˈpendɪks", "meaning": "Extra slides or pages at the end, used only if someone asks for details.", "example": "I've put the statistical tests in the appendix."},
+  {"term": "follow-up action", "ipa": "ˈfɒləʊ ʌp ˈækʃn", "meaning": "A task you promise to do after a meeting, often with a deadline.", "example": "I'll send the conductivity data as a follow-up action by Friday."}
+ ],
+ "vocab_quiz": [
+  {"q": "The single most important number in your results is the…", "o": ["headline figure", "appendix", "outlier"], "a": 0, "e": "Give the headline figure first."},
+  {"q": "A batch result that is very different from all the others is an…", "o": ["outlier", "executive summary", "sign-off"], "a": 0, "e": "Outliers should be explained briefly, not hidden."},
+  {"q": "We can't order the new pump without the director's…", "o": ["sign-off", "trend chart", "takeaway"], "a": 0, "e": "sign-off = formal approval."},
+  {"q": "The time it takes for the savings to cover the cost of a project is the…", "o": ["payback period", "right-first-time rate", "bottom line"], "a": 0, "e": "Finance managers often ask about the payback period."},
+  {"q": "Detailed slides that you show only if someone asks go in the…", "o": ["appendix", "headline", "business case"], "a": 0, "e": "Keep the details in the appendix."},
+  {"q": "The percentage of batches that meet all requirements without rework is the…", "o": ["right-first-time rate", "payback period", "follow-up action"], "a": 0, "e": "Right first time = no rework, no deviation."}
+ ],
+ "reading": {
+  "title": "Twelve Minutes with the Leadership Team",
+  "words": 390,
+  "paras": [
+   "At nine o'clock on a Tuesday morning, Niamh Byrne has twelve minutes. She is a process engineer at a plant near Cork that produces industrial enzymes by fermentation, and she is presenting six months of work to the site leadership team: the site director, the finance manager, the head of quality and the supply chain lead. None of them is a microbiologist.",
+   "Her first draft had twenty-two slides full of growth curves, foam-level data and statistical tests. Her manager, Tomás, looked at it and asked one question: \"What do you want them to decide?\" The answer was simple. She needed approval to buy a second antifoam dosing pump and to extend the trial to the other two fermenters.",
+   "So she started again from the end. The new presentation opens with a one-slide executive summary: the right-first-time rate has increased from 82 to 94 per cent, average yield is up by 11 per cent, and the cost of the change is small. Only then does she explain how the team got there.",
+   "Throughout the talk, she uses clear signposts: \"Firstly, I'll remind you of the problem. Secondly, I'll show you the results. Finally, I'll tell you what we need from you.\" When she changes topic, she says so: \"Moving on to the costs…\" A manager who loses concentration for a moment can always find the way back.",
+   "She also chooses her data carefully. Instead of six graphs, she shows one trend chart of batch yield, with the date of the change clearly marked. One batch is far below the others. In a single sentence, she explains that it was an outlier caused by a raw-material problem, which was investigated separately.",
+   "The questions are harder than the slides. The finance manager wants to know the payback period, and the head of quality asks whether the change went through change control. Niamh has prepared answers to both. When the supply chain lead asks a detailed question she cannot answer, she does not guess; she promises a follow-up action by Friday.",
+   "At the end, she sums up in three sentences and repeats her request. The director gives sign-off for the pump that morning, and the trial extension is approved the following week.",
+   "<strong>\"Managers don't need less science,\" Niamh says afterwards. \"They need the science in the right order: conclusion first, evidence second, details only if they ask.\"</strong>"
+  ],
+  "quote": "Start with the decision you need, not with the data you have.",
+  "questions": [
+   {"q": "Why did Niamh rewrite her first draft?", "o": ["Her manager made her think about the decision she needed.", "The leadership team asked for more statistical tests.", "The meeting was cancelled and moved to another day."], "a": 0, "e": "Tomás asked: \"What do you want them to decide?\""},
+   {"q": "What does the new presentation open with?", "o": ["A one-slide summary of the results and the cost.", "The growth curves from the three fermenters.", "A detailed description of the antifoam pump."], "a": 0, "e": "The executive summary comes first."},
+   {"q": "How does she deal with the low batch on the chart?", "o": ["She explains in one sentence that it was an outlier investigated separately.", "She removes it from the chart.", "She spends several minutes on its root cause."], "a": 0, "e": "Brief, honest explanation; no hiding, no long detour."},
+   {"q": "What does she do when she cannot answer a question?", "o": ["She promises to reply by Friday.", "She gives her best guess.", "She asks Tomás to answer it."], "a": 0, "e": "A follow-up action is better than a guess."}
+  ]
+ },
+ "listening": {
+  "title": "Rehearsing the presentation",
+  "intro": "Sinéad, a process engineer, is rehearsing a ten-minute presentation for the operations director, Paul. Her manager, Mark, is listening and giving feedback.",
+  "lines": [
+   {"spk": "Mark", "voice": "bm_lewis", "text": "Right, Sinéad, you've got ten minutes with Paul on Thursday. Run me through the start."},
+   {"spk": "Sinéad", "voice": "bf_isabella", "text": "OK. Good morning. Today I'd like to talk about the CIP optimisation project. Firstly, I'll show you what we changed. Then I'll give you the results, and finally, I'll tell you what we need from you."},
+   {"spk": "Mark", "voice": "bm_lewis", "text": "Good, that's clear. So what's the headline?"},
+   {"spk": "Sinéad", "voice": "bf_isabella", "text": "We've cut water use on the CIP cycles of the two fermenters by about eighteen per cent, and all the cleaning verification results are still within limits."},
+   {"spk": "Mark", "voice": "bm_lewis", "text": "Then say that first. Paul will want the number before the method."},
+   {"spk": "Sinéad", "voice": "bf_isabella", "text": "Fair enough. After that, I've got four slides on the rinse-time trials."},
+   {"spk": "Mark", "voice": "bm_lewis", "text": "Four is too many for Paul. Could you move them to the appendix and keep one summary chart?"},
+   {"spk": "Sinéad", "voice": "bf_isabella", "text": "I suppose so. Then: moving on to costs. As a result of the shorter rinses, we save about an hour per cycle, as well as the water."},
+   {"spk": "Mark", "voice": "bm_lewis", "text": "Nice. And what will you say if he asks about risk?"},
+   {"spk": "Sinéad", "voice": "bf_isabella", "text": "That the change went through change control with QA, and that we're checking conductivity at the end of every final rinse."},
+   {"spk": "Mark", "voice": "bm_lewis", "text": "Perfect. And how do you finish?"},
+   {"spk": "Sinéad", "voice": "bf_isabella", "text": "To sum up: less water, less time and no change in cleaning performance. We'd like your approval to use the same cycle on the media preparation tank."},
+   {"spk": "Mark", "voice": "bm_lewis", "text": "That's exactly what he needs. Just slow down a little at the end."}
+  ],
+  "questions": [
+   {"q": "What is the main result of Sinéad's project?", "o": ["Water use on the CIP cycles fell by about 18%.", "The cleaning time doubled.", "Two fermenters were replaced."], "a": 0, "e": "\"We've cut water use … by about eighteen per cent.\""},
+   {"q": "What does Mark suggest about the four slides on the trials?", "o": ["Move them to the appendix and show one summary chart.", "Present them at the start of the talk.", "Add more data to each slide."], "a": 0, "e": "Details go in the appendix."},
+   {"q": "How is the risk of the change being controlled?", "o": ["Conductivity is checked at the end of every final rinse.", "The rinse time is checked by Paul every week.", "The fermenters are cleaned twice."], "a": 0, "e": "Change control with QA plus conductivity checks."},
+   {"q": "What will Sinéad ask Paul for at the end?", "o": ["Approval to use the cycle on the media preparation tank.", "A bigger budget for water.", "Another month of rinse-time trials."], "a": 0, "e": "Her request is to extend the cycle to the media prep tank."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "Let me start with the bottom line:", "example": "Let me start with the bottom line: yield is up by eleven per cent."},
+  {"phrase": "The key takeaway is that…", "example": "The key takeaway is that the change costs very little."},
+  {"phrase": "If you look at this chart, you can see…", "example": "If you look at this chart, you can see a clear step up after March."},
+  {"phrase": "That brings me to…", "example": "That brings me to the costs."},
+  {"phrase": "What we need from you today is…", "example": "What we need from you today is sign-off for the second pump."}
+ ],
+ "grammar": {
+  "title": "signposting and linking: firstly, moving on to, as a result, to sum up",
+  "blocks": [
+   {"h": "A. Announcing the structure", "p": "At the start, tell the audience the plan: <strong>Firstly / First, … Secondly / Then, … Finally, …</strong> Don't use <em>at first</em> here: <em>at first</em> means \"at the beginning, before a change\" (<em>At first, the yield was low, but…</em>). And <em>en primer lugar</em> is <strong>firstly</strong>, not <em>in first place</em>.", "wrong": "At first, I'll explain the problem. In second place, I'll show the results.", "right": "Firstly, I'll explain the problem. Secondly, I'll show you the results.", "examples": ["Firstly, I'll remind you of the problem.", "Then I'll show you the results, and finally, I'll tell you what we need from you."]},
+   {"h": "B. Changing topic", "p": "Tell the audience when you move to a new part: <strong>Moving on to</strong> + noun, <strong>Let's now look at</strong> + noun, <strong>That brings me to</strong> + noun, <strong>Turning to</strong> + noun. Don't translate <em>paso a</em> literally.", "wrong": "Now I pass to the costs.", "right": "Moving on to the costs.", "examples": ["That brings me to the business case.", "Let's now look at the trend chart for the last forty batches."]},
+   {"h": "C. Cause and result", "p": "<strong>As a result,</strong> / <strong>Therefore,</strong> + a full sentence (subject + verb). <strong>As a result of / because of / due to</strong> + a noun. <strong>which means that</strong> + clause adds a consequence to the same sentence.", "wrong": "As a result of we shortened the rinse, we save water.", "right": "We shortened the final rinse. As a result, we save water.", "examples": ["As a result of the shorter rinses, we save about an hour per cycle.", "Yield is up by eleven per cent, which means that we need fewer batches."]},
+   {"h": "D. Summing up and closing", "p": "Signal the end clearly: <strong>To sum up, / In conclusion, / Overall, / To recap,</strong> then repeat your request. <em>Resuming</em> is a false friend (<em>to resume</em> = start again), and <em>at the end</em> is a place in time, not a summary word.", "wrong": "Resuming, the trial was a success.", "right": "To sum up, the trial was a success.", "examples": ["To sum up: less water, less time and no change in cleaning performance.", "Overall, the results support extending the trial to all three fermenters."]}
+  ],
+  "quiz": [
+   {"q": "\"___, I'll remind you of the problem. Then I'll show you the results.\"", "o": ["Firstly", "At first", "In first place"], "a": 0, "e": "Firstly announces the first point of a talk."},
+   {"q": "\"___ the costs. The pump itself is relatively cheap.\"", "o": ["Moving on to", "Passing to", "Moving on"], "a": 0, "e": "Moving on to + noun."},
+   {"q": "\"Yield increased by 11%. ___, we need fewer batches to meet demand.\"", "o": ["As a result", "As a result of", "Because of"], "a": 0, "e": "As a result, + full sentence."},
+   {"q": "\"___ the shorter rinses, we save about an hour per cycle.\"", "o": ["Because of", "Therefore", "As a result"], "a": 0, "e": "Because of + noun phrase."},
+   {"q": "\"___, less water, less time and no change in cleaning performance.\"", "o": ["To sum up", "Resuming", "At the end"], "a": 0, "e": "To sum up introduces the summary; resuming is a false friend."},
+   {"q": "\"That ___ to the question of budget.\"", "o": ["brings me", "brings", "brings to me"], "a": 0, "e": "That brings me to + noun."}
+  ]
+ },
+ "writing": {
+  "situation": "You have just finished a three-month trial on fermenter F-301: the seed is now transferred when it reaches a target optical density instead of after a fixed time. Next week you have five minutes with the site leadership team, and none of them is a microbiologist.",
+  "task": "Write 100–150 words: the script of a short presentation to the leadership team about the results of the trial. Start with the bottom line, use at least four signposting or linking expressions (firstly, moving on to, as a result, to sum up…), include one result with a number, and finish with a clear request.",
+  "checklist": [
+   "A short greeting and the purpose of the talk",
+   "The bottom line or headline figure at the start",
+   "The structure announced (firstly / then / finally)",
+   "At least four signposting or linking expressions",
+   "One result with a number and one sentence about risk or quality",
+   "At least three words from the vocabulary",
+   "A summary and a clear request at the end"
+  ],
+  "placeholder": "Good morning, everyone. Today I'd like to give you the results of the F-301 seed transfer trial. Let me start with the bottom line: …",
+  "model": [
+   "Good morning, everyone. Today I'd like to give you the results of the F-301 seed transfer trial, and then ask you for one decision.",
+   "Let me start with the bottom line: average batch time has fallen by about six hours, with no change in final yield or purity.",
+   "Firstly, a quick reminder of the problem. We used to transfer the seed after a fixed time, so the culture was sometimes too young or too old. Now we transfer it when it reaches a target optical density. As a result, the production phase starts more consistently.",
+   "Moving on to quality: the change went through change control, and all twenty trial batches were right first time.",
+   "To sum up, we get shorter batches at almost no cost. What we need from you today is sign-off to apply this method to all three fermenters.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "The site director stops you in the corridor: \"I've got thirty seconds. How did the trial go?\" Give a short, clear answer.",
+  "tips": [
+   "Start with the bottom line and one number.",
+   "Add one sentence about risk or quality.",
+   "Use at least one linking expression (as a result, which means that…).",
+   "Finish with the next step or your request: <em>What I need from you is…</em>"
+  ],
+  "model": [
+   "In short, it went very well: batch time is down by about six hours.",
+   "Yield and purity haven't changed, and all twenty batches were right first time.",
+   "As a result, we can fit roughly one extra batch a month into the same schedule.",
+   "What I need from you is sign-off to extend the method to the other two fermenters."
+  ]
+ },
+ "key_lesson": "Managers need the science in the right order: conclusion first, evidence second, details only if they ask. Guide them with signposts: firstly…, moving on to…, as a result…, to sum up…"
+}
