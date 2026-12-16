@@ -1,0 +1,120 @@
+{
+ "num": 29,
+ "date": "16 December 2026",
+ "area": "Downstream · Drying",
+ "title": "Drying Microbial Products: Spray, Freeze and Fluid-Bed Drying",
+ "subtitle": "Learn to compare drying technologies, discuss viability losses, and explain causes and effects clearly with because of, due to, as a result and therefore.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe how freeze drying, spray drying and fluid-bed drying work, and why each one suits different organisms.",
+  "Use <strong>cause-and-effect language</strong> (because, because of, due to, as a result, therefore, lead to) correctly and formally.",
+  "Understand a team conversation about a batch that lost viability in the freeze-dryer.",
+  "Write a clear explanation of a drop in viability after drying for a QA manager."
+ ],
+ "vocab": [
+  {"term": "lyophilisation (freeze drying)", "ipa": "laɪˌɒfɪlaɪˈzeɪʃn", "meaning": "Drying a frozen product under vacuum, so that the ice turns directly into vapour.", "example": "Lyophilisation is gentle, but a single cycle can take two or three days."},
+  {"term": "sublimation", "ipa": "ˌsʌblɪˈmeɪʃn", "meaning": "The change from solid (ice) to gas (vapour) without becoming liquid.", "example": "During primary drying, the ice is removed by sublimation."},
+  {"term": "primary drying", "ipa": "ˈpraɪməri ˈdraɪɪŋ", "meaning": "The long freeze-drying step in which the frozen water is removed under vacuum.", "example": "The shelves must not be heated before primary drying has finished."},
+  {"term": "cryoprotectant", "ipa": "ˌkraɪəʊprəˈtektənt", "meaning": "A substance, such as trehalose or skim milk, added to protect cells during freezing and drying.", "example": "The cell concentrate is mixed with a cryoprotectant before freezing."},
+  {"term": "cake collapse", "ipa": "keɪk kəˈlæps", "meaning": "When a freeze-dried product partly melts and loses its structure, becoming shrunk and sticky.", "example": "Cake collapse usually leads to high residual moisture."},
+  {"term": "spray dryer", "ipa": "spreɪ ˈdraɪə", "meaning": "Equipment that dries a liquid by spraying it as fine droplets into hot air.", "example": "A spray dryer turns the concentrate into powder in a few seconds."},
+  {"term": "atomiser", "ipa": "ˈætəmaɪzə", "meaning": "The nozzle or spinning disc that breaks the liquid into very small droplets.", "example": "A blocked atomiser reduced the feed rate for forty minutes."},
+  {"term": "outlet temperature", "ipa": "ˈaʊtlet ˈtemprətʃə", "meaning": "The temperature of the air leaving the dryer; it shows roughly how hot the particles get.", "example": "The outlet temperature was raised by ten degrees to increase throughput."},
+  {"term": "fluid-bed dryer", "ipa": "ˈfluːɪd bed ˈdraɪə", "meaning": "A dryer in which warm air flows up through particles and keeps them moving like a liquid.", "example": "Spore granules are dried in a fluid-bed dryer."},
+  {"term": "water activity (aw)", "ipa": "ˈwɔːtər ækˈtɪvəti", "meaning": "A measure of how much water in a product is available to microorganisms and reactions.", "example": "A powder with a high water activity loses viability faster in storage."},
+  {"term": "residual moisture", "ipa": "rɪˈzɪdjuəl ˈmɔɪstʃə", "meaning": "The water that is still in the product after drying.", "example": "Residual moisture on the top shelf was nearly double the value on the bottom shelf."},
+  {"term": "survival rate", "ipa": "səˈvaɪvl reɪt", "meaning": "The percentage of cells that are still alive after a process step.", "example": "The survival rate after spray drying was lower than after freeze drying."}
+ ],
+ "vocab_quiz": [
+  {"q": "In freeze drying, ice turns directly into vapour. This is called…", "o": ["sublimation", "atomisation", "residual moisture"], "a": 0, "e": "Sublimation: solid → gas, without a liquid phase."},
+  {"q": "We add trehalose before freezing. It acts as a…", "o": ["cryoprotectant", "atomiser", "fluid bed"], "a": 0, "e": "Cryoprotectants protect cells during freezing and drying."},
+  {"q": "The part of a spray dryer that breaks the liquid into droplets is the…", "o": ["atomiser", "shelf", "condenser"], "a": 0, "e": "The atomiser (nozzle or rotary disc) creates the droplets."},
+  {"q": "The freeze-dried product was shrunk and sticky. This is a sign of…", "o": ["cake collapse", "a high survival rate", "low water activity"], "a": 0, "e": "Collapse happens when the product gets too warm while it still contains ice."},
+  {"q": "The water that is still in the powder after drying is the…", "o": ["residual moisture", "outlet temperature", "primary drying"], "a": 0, "e": "Residual moisture is measured on the final product."},
+  {"q": "Which temperature shows roughly how hot the particles get in a spray dryer?", "o": ["the outlet temperature", "the shelf temperature", "the freezing point"], "a": 0, "e": "The outlet air temperature is the key parameter for heat stress on the cells."}
+ ],
+ "reading": {
+  "title": "Selling Survivors",
+  "words": 360,
+  "paras": [
+   "At a biotech plant in County Kildare, the drying hall is where months of upstream work can be saved or lost. The site produces a lactic acid bacterium for dairy starter cultures, and the customer pays for live cells, not just for a powder. If the cells die during drying, the batch is worth very little, however good the fermentation was.",
+   "For years the plant has relied on lyophilisation. The cell concentrate is mixed with a cryoprotectant, such as trehalose or skim milk, frozen and then dried under vacuum. During primary drying, the ice is removed by sublimation; during secondary drying, most of the remaining bound water is removed. The process is gentle, but a single cycle can take two or three days, and the freeze-dryers have become a bottleneck.",
+   "Last spring, therefore, the team ran trials on a pilot spray dryer. Here, the concentrate is broken into fine droplets by an atomiser and dried by hot air in a few seconds. Because the process is continuous and fast, the cost per kilogram is much lower. However, the cells are exposed to heat and very rapid dehydration at the same time.",
+   "The first trials looked promising. The survival rate was lower than with freeze drying, but still acceptable. Then, to increase throughput, the outlet temperature was raised by ten degrees. As a result, the viable count of the powder fell by almost one log.",
+   "The investigation, led by the process microbiologist Niamh Duffy, concluded that the loss was mainly due to heat damage to cell membranes and proteins. The higher outlet temperature had saved time, but the extra heat had cost far more in live cells.",
+   "Residual moisture matters too. A powder that is not dry enough has a higher water activity, and because of this, the cells continue to lose viability during storage. Both the drying conditions and the final moisture must therefore be controlled.",
+   "Interestingly, a sister site that makes a Bacillus product uses a fluid-bed dryer for its granules. Bacterial spores are far more resistant to heat than vegetative cells, so they survive conditions that would kill a lactic acid bacterium.",
+   "For the Kildare team, the conclusion was clear: <strong>the right dryer depends on the organism, and every gain in speed must be checked against the loss in viability.</strong>"
+  ],
+  "quote": "In drying, you are not selling a powder; you are selling survivors.",
+  "questions": [
+   {"q": "Why did the plant start testing spray drying?", "o": ["Because the long freeze-drying cycles had become a bottleneck.", "Because freeze drying killed too many cells.", "Because the customer asked for a cheaper powder."], "a": 0, "e": "A cycle takes two or three days, so the freeze-dryers limit capacity."},
+   {"q": "What happened after the outlet temperature was raised?", "o": ["The viable count fell by almost one log.", "The residual moisture increased.", "The survival rate improved slightly."], "a": 0, "e": "More heat → more damage to membranes and proteins."},
+   {"q": "Why is high residual moisture a problem, according to the text?", "o": ["The cells keep losing viability during storage.", "The powder cannot be packed.", "The spray dryer becomes blocked."], "a": 0, "e": "Higher water activity → faster loss of viability in storage."},
+   {"q": "Why can the sister site use a fluid-bed dryer for its Bacillus product?", "o": ["Spores are much more resistant to heat than vegetative cells.", "Fluid-bed dryers work without heat.", "Bacillus cells are dried under vacuum."], "a": 0, "e": "Spores survive conditions that would kill lactic acid bacteria."}
+  ]
+ },
+ "listening": {
+  "title": "What happened to lot FD-114?",
+  "intro": "Tom, the production manager, Niamh, the process microbiologist, and Grace, a QC analyst, are discussing a freeze-dried lot with a low viable count. Listen to their conversation.",
+  "lines": [
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Niamh, have you seen the results for lot FD-114? The count after drying is well below the other lots."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "I have. The count before drying was completely normal, so the problem isn't the fermentation. It happened in the freeze-dryer."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Did anything unusual happen during the cycle?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Yes. The cycle record shows that the shelf temperature was raised about four hours early, before primary drying had finished."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "So there was still ice in the product when the shelves warmed up?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Exactly. As a result, part of the product melted and collapsed. The trays on the top shelf look shrunk and sticky."},
+   {"spk": "Grace", "voice": "bf_emma", "text": "I can confirm that. The residual moisture on the top-shelf trays was nearly double the value on the bottom shelf."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "And why was the step started early? Was it an operator error?"},
+   {"spk": "Grace", "voice": "bf_emma", "text": "No, it wasn't. The recipe was edited last week after the maintenance work, and the primary drying time was shortened by mistake."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "So the root cause is a recipe change that wasn't properly checked, not the operator."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "OK. Can we still release the material from the bottom shelf?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Not yet. We'll test samples from every shelf first, and then QA will decide what happens to the lot."},
+   {"spk": "Grace", "voice": "bf_emma", "text": "I'll also open a change control to add a second check for every recipe edit."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Good. Let's review the shelf results on Friday."}
+  ],
+  "questions": [
+   {"q": "Why does Niamh say that the problem isn't the fermentation?", "o": ["The count before drying was normal.", "The fermentation was repeated.", "The top shelf was empty."], "a": 0, "e": "Normal count before drying → the loss happened in the freeze-dryer."},
+   {"q": "What went wrong during the cycle?", "o": ["The shelves were heated before primary drying had finished.", "The vacuum pump stopped for four hours.", "The product was frozen too slowly."], "a": 0, "e": "The shelf temperature was raised about four hours early."},
+   {"q": "What did Grace find on the top-shelf trays?", "o": ["Residual moisture nearly double the bottom-shelf value.", "A contamination with spore-formers.", "Normal moisture but a low count."], "a": 0, "e": "Collapse → more water left in the product."},
+   {"q": "What is the root cause, according to the team?", "o": ["A recipe edit that wasn't properly checked.", "An operator who started the step early.", "A faulty temperature probe."], "a": 0, "e": "The primary drying time was shortened by mistake after maintenance."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "…was mainly due to…", "example": "The loss of viability was mainly due to heat damage."},
+  {"phrase": "As a result, …", "example": "The shelves were heated too early. As a result, part of the cake collapsed."},
+  {"phrase": "This led to… / This resulted in…", "example": "The blocked nozzle reduced the feed rate, and this led to a higher outlet temperature."},
+  {"phrase": "…, which is why…", "example": "Spores are very resistant to heat, which is why they can be dried in a fluid bed."},
+  {"phrase": "The most likely cause is…", "example": "The most likely cause is a recipe change that wasn't properly checked."}
+ ],
+ "grammar": {
+  "title": "cause and effect: because of, due to, as a result, therefore",
+  "blocks": [
+   {"h": "A. because + clause / because of + noun", "p": "Use <strong>because</strong> before a clause (subject + verb). Use <strong>because of</strong> before a noun or noun phrase. Think of Spanish: <em>porque</em> = because, <em>a causa de</em> = because of.", "wrong": "The count dropped because of the outlet temperature was too high.", "right": "The count dropped because the outlet temperature was too high.", "examples": ["The count dropped because of the high outlet temperature.", "The cake collapsed because the shelves were heated too early."]},
+   {"h": "B. due to + noun (formal)", "p": "<strong>Due to</strong> works like <em>because of</em>: it needs a noun, not a clause. It is very common after <strong>be</strong> in reports: <em>The loss was due to…</em> Never put a subject and verb straight after it.", "wrong": "Due to the cycle was too short, the residual moisture was high.", "right": "Due to the short cycle, the residual moisture was high.", "examples": ["The low survival rate was mainly due to heat damage.", "The lot was rejected due to high residual moisture."]},
+   {"h": "C. As a result / Therefore: the effect in a new sentence", "p": "<strong>As a result</strong> and <strong>therefore</strong> introduce the effect. In formal writing, start a new sentence (or use a semicolon) and put a comma after them. Don't join two full sentences with only a comma + therefore. <em>Therefore</em> can also go inside the sentence: <em>The moisture must therefore be controlled.</em>", "wrong": "The outlet temperature was raised, therefore the count fell.", "right": "The outlet temperature was raised. As a result, the count fell.", "examples": ["The cycle was too short; therefore, the residual moisture was high.", "Freeze drying is slow. Therefore, the team tested a spray dryer."]},
+   {"h": "D. Verbs: lead to, result in, cause / result from", "p": "<strong>Cause → effect:</strong> <em>lead to, result in, cause</em>. <strong>Effect ← cause:</strong> <em>result from</em>. After <em>lead to</em> and <em>result in</em>, use a noun or an -ing form, not an infinitive.", "wrong": "High residual moisture can lead to lose viability in storage.", "right": "High residual moisture can lead to a loss of viability in storage.", "examples": ["The blocked atomiser resulted in a higher outlet temperature.", "The collapse resulted from heating the shelves too early."]}
+  ],
+  "quiz": [
+   {"q": "The viable count fell ___ the high outlet temperature.", "o": ["because of", "because", "therefore"], "a": 0, "e": "because of + noun phrase."},
+   {"q": "The cake collapsed ___ the shelves were heated too early.", "o": ["because", "because of", "due to"], "a": 0, "e": "because + clause (subject + verb)."},
+   {"q": "The outlet temperature was increased. ___, the survival rate dropped.", "o": ["As a result", "Because of", "Due to"], "a": 0, "e": "As a result + comma introduces the effect in a new sentence."},
+   {"q": "The low survival rate was mainly ___ heat damage.", "o": ["due to", "because", "therefore"], "a": 0, "e": "be due to + noun is typical in reports."},
+   {"q": "Too much residual moisture can ___ a shorter shelf life.", "o": ["result in", "result from", "result of"], "a": 0, "e": "Cause → effect: result in. 'Result from' goes the other way."},
+   {"q": "Which sentence is correct for a formal report?", "o": ["The cycle was too short; therefore, the residual moisture was high.", "The cycle was too short, therefore the residual moisture was high.", "The cycle was too short, because of the residual moisture was high."], "a": 0, "e": "Use a semicolon or a full stop before 'therefore' when it joins two full sentences."}
+  ]
+ },
+ "writing": {
+  "situation": "Lot SD-0412 was spray-dried yesterday. The viable count of the concentrate before drying was normal, but the count of the final powder is below the specification. The QA manager, Orla, has asked you for a short explanation.",
+  "task": "Write 100–150 words: an email to Orla explaining the drop in viability after drying. Say what was observed, what the most likely cause is, and what you propose. Use at least four cause-and-effect expressions (because, because of, due to, as a result, therefore, led to…) and four words from today's vocabulary.",
+  "checklist": ["A greeting and the lot number", "What was observed (before and after drying)", "The most likely cause, clearly explained", "At least four cause-and-effect expressions", "At least four words from the vocabulary", "A proposal and a polite closing"],
+  "placeholder": "Dear Orla, thank you for your email about lot SD-0412. Before drying, …",
+  "model": ["Dear Orla,", "Thank you for your email about lot SD-0412. Before drying, the viable count of the concentrate was normal. After spray drying, however, it was about one log lower, and therefore the powder is out of specification.", "The most likely cause is heat damage. Because of a partly blocked atomiser, the feed rate dropped for about forty minutes. As a result, the outlet temperature rose above the validated range, and the higher temperature led to a lower survival rate. The residual moisture was within the limits, so the loss was not due to poor drying.", "I propose that we add an alarm on the outlet temperature and inspect the atomiser before every batch. I have already opened a deviation.", "Best regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A new colleague asks you why your lactic acid bacteria are freeze-dried while a Bacillus product can go into a fluid-bed dryer. Explain the reason in about one minute.",
+  "tips": ["Start with the main idea: the organism decides the drying method.", "Explain the difference between vegetative cells and spores.", "Use at least three cause-and-effect expressions (because, due to, as a result, which is why…).", "Finish with the trade-off: speed and cost versus survival."],
+  "model": ["The drying method depends mainly on how resistant the organism is.", "Our lactic acid bacteria are vegetative cells, so they are easily damaged by heat, which is why we freeze-dry them with a cryoprotectant.", "Bacillus spores, on the other hand, are very resistant to heat, and as a result they survive the warm air of a fluid-bed dryer.", "Freeze drying is slow and expensive; however, for sensitive cells the higher survival rate is worth it."]
+ },
+ "key_lesson": "Because + clause; because of / due to + noun. Use As a result, / Therefore, to start the effect in a new sentence, and lead to / result in + noun for cause → effect."
+}
