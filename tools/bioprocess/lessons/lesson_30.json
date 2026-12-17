@@ -1,0 +1,117 @@
+{
+ "num": 30,
+ "date": "17 December 2026",
+ "area": "Quality · Regulatory",
+ "title": "Batch Release and the Regulators: Lessons from a Late Certification",
+ "subtitle": "Understand how a batch is released in the EU and the US, talk about the roles of the QP, the HPRA, the EMA and the FDA, and write a lessons-learned summary using the third conditional and wish.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe the batch release process and the role of the Qualified Person (QP) with accurate regulatory vocabulary.",
+  "Explain the different roles of the HPRA, the EMA and the FDA in simple, correct English.",
+  "Use the <strong>third conditional</strong> and <strong>wish + past perfect</strong> to talk about what went wrong and what we learned.",
+  "Write a short, factual lessons-learned summary that focuses on the process, not on blaming people."
+ ],
+ "vocab": [
+  {"term": "Qualified Person (QP)", "ipa": "ˈkwɒlɪfaɪd ˈpɜːsn", "meaning": "In the EU, the person legally responsible for certifying that each batch of a medicine meets GMP and its authorisation before release.", "example": "The QP will not certify the batch until every deviation has been assessed."},
+  {"term": "certify (a batch)", "ipa": "ˈsɜːtɪfaɪ", "meaning": "Formally confirm, with a signature, that a batch can be released.", "example": "The batch was certified on Thursday morning."},
+  {"term": "batch record review", "ipa": "bætʃ ˈrekɔːd rɪˈvjuː", "meaning": "The check of all production and QC documents of a batch before release.", "example": "The batch record review found two missing verifications."},
+  {"term": "quarantine", "ipa": "ˈkwɒrəntiːn", "meaning": "The status of material that is physically or electronically blocked until a release decision is made.", "example": "The vials stayed in quarantine for nine extra days."},
+  {"term": "competent authority", "ipa": "ˈkɒmpɪtənt ɔːˈθɒrəti", "meaning": "The national body that regulates medicines in a country, for example the HPRA in Ireland.", "example": "The competent authority inspects the site and issues the manufacturing licence."},
+  {"term": "marketing authorisation", "ipa": "ˈmɑːkɪtɪŋ ˌɔːθəraɪˈzeɪʃn", "meaning": "The official permission to sell a medicine, which also defines how it must be made and tested.", "example": "The process must follow the conditions of the marketing authorisation."},
+  {"term": "inspection observation", "ipa": "ɪnˈspekʃn ˌɒbzəˈveɪʃn", "meaning": "A problem that an inspector writes down during a GMP inspection.", "example": "Late entries in batch records are a common inspection observation."},
+  {"term": "right first time (RFT)", "ipa": "raɪt fɜːst taɪm", "meaning": "Done correctly the first time, with no corrections or rework.", "example": "Our batch record right-first-time rate has dropped this quarter."},
+  {"term": "review by exception", "ipa": "rɪˈvjuː baɪ ɪkˈsepʃn", "meaning": "A review approach that focuses on alarms, deviations and values outside the normal range.", "example": "With review by exception, QA only looks closely at the flagged entries."},
+  {"term": "backlog", "ipa": "ˈbæklɒɡ", "meaning": "An amount of work that has not been done yet and is waiting.", "example": "There is a backlog of six batch records waiting for QA review."},
+  {"term": "lead time", "ipa": "ˈliːd taɪm", "meaning": "The time between the end of a process step and the next result, for example from end of production to release.", "example": "Our release lead time is about three weeks."},
+  {"term": "lessons learned", "ipa": "ˈlesnz lɜːnd", "meaning": "What a team records after an event so that it does not happen again.", "example": "The lessons learned were shared with all three shifts."}
+ ],
+ "vocab_quiz": [
+  {"q": "In the EU, the person who legally certifies each batch before release is the…", "o": ["Qualified Person", "competent authority", "production manager"], "a": 0, "e": "The QP certifies each batch; the authority licenses and inspects the site."},
+  {"q": "Material waiting for a release decision is kept in…", "o": ["quarantine", "backlog", "lead time"], "a": 0, "e": "Quarantine status blocks the material until the decision is made."},
+  {"q": "In Ireland, the HPRA is the national…", "o": ["competent authority", "Qualified Person", "marketing authorisation"], "a": 0, "e": "The HPRA is the Irish regulator for medicines."},
+  {"q": "A batch record with no corrections and no missing entries is…", "o": ["right first time", "under review by exception", "in quarantine"], "a": 0, "e": "Right first time = correct with no rework."},
+  {"q": "Six batch records are still waiting for QA. There is a…", "o": ["backlog", "lead time", "certification"], "a": 0, "e": "A backlog is work waiting to be done."},
+  {"q": "The time from the end of production to release is the release…", "o": ["lead time", "backlog", "observation"], "a": 0, "e": "Lead time measures how long something takes."}
+ ],
+ "reading": {
+  "title": "Nine Days in Quarantine",
+  "words": 360,
+  "paras": [
+   "At Shannonvale Biologics, a small plant near Limerick, batch SV-0412 finished filling on a Monday. The vials, which contain a recombinant protein produced by microbial fermentation, were urgently needed by customers in Europe and the United States. Everyone expected the batch to be released within a week. In the end, it spent nine extra days in quarantine.",
+   "To understand why, it helps to remember who decides what. In the European Union, every batch of a medicinal product must be certified by a Qualified Person before it is released for sale. The QP must be satisfied that the batch was made according to GMP and to the marketing authorisation. In Ireland, the HPRA licenses the site and inspects it. The EMA coordinates the evaluation of medicines authorised through the centralised procedure, but national inspectors carry out most EU inspections.",
+   "Batches for the US market follow FDA rules. There is no QP; instead, the quality unit is responsible for approving or rejecting each batch. When FDA investigators find problems during an inspection, they record them as observations on a Form 483.",
+   "During the batch record review of SV-0412, QA found a note in the margin: the cold room holding the purified intermediate had been above its range for a short period during the night shift. The operator had written it down but had not raised a deviation. Two pages also had missing second-person verifications.",
+   "Because the deviation was opened only at the review stage, the investigation started late. Data loggers had to be checked, and stability data had to be assessed to show that the excursion had no impact on the product. Only then could the QP certify the batch.",
+   "The batch was finally released, and the product was not affected. However, the delay cost the site a delivery slot and a difficult conversation with a key customer.",
+   "At the lessons-learned meeting, the QP, Niamh Walsh, said: <strong>\"I can only certify what I can trust, and I can only trust what is written down at the time.\"</strong> The team agreed on three actions: raise deviations on the same shift, review batch records by exception while the batch is still running, and invite the QP to the weekly release planning meeting."
+  ],
+  "quote": "I can only certify what I can trust, and I can only trust what is written down at the time.",
+  "questions": [
+   {"q": "Why did batch SV-0412 stay in quarantine for nine extra days?", "o": ["A deviation was opened late and had to be investigated before certification.", "The HPRA refused to inspect the site.", "The product failed its stability test."], "a": 0, "e": "The excursion was found only at the review stage, so the investigation started late."},
+   {"q": "According to the text, who carries out most EU inspections?", "o": ["National inspectors from competent authorities.", "The EMA's own inspectors.", "The Qualified Person."], "a": 0, "e": "The EMA coordinates, but national inspectors carry out most inspections."},
+   {"q": "Who approves batches for the US market?", "o": ["The quality unit.", "A Qualified Person.", "The FDA investigator."], "a": 0, "e": "There is no QP in the US system; the quality unit approves or rejects batches."},
+   {"q": "What was the real consequence of the delay?", "o": ["A lost delivery slot and a difficult talk with a customer.", "The batch was rejected.", "The site received a Form 483."], "a": 0, "e": "The product was not affected, but the delivery was."}
+  ]
+ },
+ "listening": {
+  "title": "A lessons-learned meeting",
+  "intro": "Niamh, the QP, Tom, the production manager, and Sarah from QA meet to discuss the late release of batch SV-0412. Listen to their conversation.",
+  "lines": [
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Thanks for coming, both of you. Let's keep this about the process, not about people. Tom, can you start with the timeline?"},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Sure. Filling finished on the eighth. The cold-room excursion happened on the night of the third, but nobody raised a deviation until the review on the eleventh."},
+   {"spk": "Sarah", "voice": "bf_emma", "text": "So we lost eight days before the investigation even started. If it had been raised on the same shift, we could have checked the data loggers that morning."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "And I would have had the stability assessment before filling finished. Honestly, I wish I had been told on the day."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "The operator thought it was too short to matter. He wrote it in the margin because the alarm had already cleared."},
+   {"spk": "Sarah", "voice": "bf_emma", "text": "That's a training gap, not a bad operator. I wish our SOP had been clearer about short excursions."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Agreed. I'll update the SOP so that any excursion outside the range is reported, however short. Draft by the fifteenth of January."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Good. What about the missing verifications?"},
+   {"spk": "Sarah", "voice": "bf_emma", "text": "If we had reviewed the record while the batch was running, we would have caught them in a day. From January, QA will review by exception at the end of each process step."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "That means more QA time on the floor. Can we have it?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "I'll raise it with the site director. And please invite me to the Tuesday release planning meeting. If I had known about this batch's urgency, I would have prioritised it."},
+   {"spk": "Sarah", "voice": "bf_emma", "text": "I'll send the invitation today and circulate the lessons-learned summary by Friday."}
+  ],
+  "questions": [
+   {"q": "When was the deviation finally raised?", "o": ["At the review on the eleventh.", "On the night of the third.", "When filling finished on the eighth."], "a": 0, "e": "Tom says nobody raised it until the review on the eleventh."},
+   {"q": "Why did the operator not raise a deviation?", "o": ["He thought the excursion was too short to matter.", "He did not see the alarm.", "His supervisor told him not to."], "a": 0, "e": "He wrote it in the margin because the alarm had already cleared."},
+   {"q": "What will Tom do by the fifteenth of January?", "o": ["Draft an updated SOP on excursions.", "Train all the operators.", "Send the lessons-learned summary."], "a": 0, "e": "Tom will update the SOP; Sarah sends the summary by Friday."},
+   {"q": "What does Niamh ask for at the end?", "o": ["An invitation to the Tuesday release planning meeting.", "A new data logger in the cold room.", "A Form 483 response."], "a": 0, "e": "She wants to know earlier which batches are urgent."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "Let's keep this about the process, not about people.", "example": "Before we start, let's keep this about the process, not about people."},
+  {"phrase": "If we had…, we would have…", "example": "If we had raised the deviation on the same shift, we would have saved a week."},
+  {"phrase": "I wish we had…", "example": "I wish we had involved the QP at the planning stage."},
+  {"phrase": "That's a … gap, not a … problem.", "example": "That's a training gap, not a people problem."},
+  {"phrase": "Going forward, we will…", "example": "Going forward, we will review batch records at the end of each step."}
+ ],
+ "grammar": {
+  "title": "third conditional and wish for lessons learned",
+  "blocks": [
+   {"h": "A. The third conditional: an imaginary past", "p": "Use it for a past situation that did <strong>not</strong> happen and its imaginary result. Form: <strong>If + had + past participle, … would have + past participle</strong>. Never use <em>would</em> in the <em>if</em> part.", "wrong": "If we would have raised the deviation, the QP would have certified the batch earlier.", "right": "If we had raised the deviation, the QP would have certified the batch earlier.", "examples": ["If the excursion had been reported at once, the investigation would have started the same day.", "We would have shipped on time if the record had been right first time."]},
+   {"h": "B. Could have / might have in the result", "p": "Use <strong>could have</strong> for a possible ability and <strong>might have</strong> for a possible result. After these modals, always use <strong>have + past participle</strong>.", "wrong": "If QA had reviewed the record earlier, the batch could shipped on Friday.", "right": "If QA had reviewed the record earlier, the batch could have been shipped on Friday.", "examples": ["If we had checked the data loggers that morning, we might have closed the deviation in two days.", "If the QP had known about the urgency, she could have prioritised the batch."]},
+   {"h": "C. Wish + past perfect: regret about the past", "p": "To express regret about the past, use <strong>I wish / If only + had + past participle</strong>. Don't use <em>would have</em> after <em>wish</em>.", "wrong": "I wish we would have involved the QP earlier.", "right": "I wish we had involved the QP earlier.", "examples": ["I wish our SOP had been clearer about short excursions.", "If only the operator had raised a deviation on the night shift."]},
+   {"h": "D. Lessons learned without blame", "p": "In a GMP lessons-learned report, describe the <strong>process</strong>, not the person. A <strong>passive</strong> third conditional is factual and neutral. Then turn the regret into an action with <strong>going forward / from now on</strong>.", "wrong": "If you had done your job properly, we wouldn't have lost a week.", "right": "If the deviation had been raised on the same shift, a week would not have been lost.", "examples": ["If the record had been reviewed during the batch, the missing signatures would have been found in a day.", "Going forward, excursions will be reported on the same shift, however short they are."]}
+  ],
+  "quiz": [
+   {"q": "If the operator ___ a deviation, the investigation would have started earlier.", "o": ["had raised", "would have raised", "raised"], "a": 0, "e": "If-clause of the third conditional: had + past participle."},
+   {"q": "If we had invited the QP to the planning meeting, she ___ the batch.", "o": ["would have prioritised", "would prioritise", "had prioritised"], "a": 0, "e": "Result clause: would have + past participle."},
+   {"q": "I wish the SOP ___ clearer about short excursions.", "o": ["had been", "would have been", "was being"], "a": 0, "e": "Regret about the past: wish + past perfect."},
+   {"q": "If QA had reviewed the record earlier, the missing verifications ___ in one day.", "o": ["could have been found", "could be found", "could have found"], "a": 0, "e": "Passive result: could have been + past participle (the verifications were found by someone)."},
+   {"q": "Which sentence is best for a lessons-learned report?", "o": ["If the excursion had been reported at once, nine days would not have been lost.", "If you had reported the excursion, we wouldn't have lost nine days.", "If the excursion would have been reported, we didn't lose nine days."], "a": 0, "e": "Passive, correct form and no blame."},
+   {"q": "The batch was released late. Choose the correct sentence.", "o": ["If the deviation had been closed earlier, the batch would have been released on time.", "If the deviation was closed earlier, the batch would be released on time.", "If the deviation had been closed earlier, the batch will be released on time."], "a": 0, "e": "A past situation that did not happen needs the third conditional in both clauses."}
+  ]
+ },
+ "writing": {
+  "situation": "Batch SV-0412 was released nine days late because a short cold-room excursion was recorded in the margin but not raised as a deviation, and two verifications were missing. The product was not affected. The site quality council has asked you for a short summary.",
+  "task": "Write 100–150 words: a lessons-learned summary for the site quality council. Say what happened and what the impact was, give two lessons using the third conditional or wish (without blaming anyone), and list two actions with owners and dates.",
+  "checklist": ["A clear subject line or title", "What happened and the impact, in two or three sentences", "Two lessons with the third conditional or wish + past perfect", "Neutral, process-focused language (passive where useful)", "Two actions with an owner and a date", "At least four words from today's vocabulary"],
+  "placeholder": "Subject: Lessons learned – late release of batch SV-0412\n\nBatch SV-0412 was certified nine days later than planned because…",
+  "model": ["Subject: Lessons learned – late release of batch SV-0412", "Batch SV-0412 was certified nine days later than planned. A short cold-room excursion was recorded in the batch record but not raised as a deviation, and two second-person verifications were missing. The stability assessment showed no impact on the product, but the batch stayed in quarantine and a delivery slot was lost.", "Two lessons were identified. First, if the excursion had been raised on the same shift, the investigation would have started eight days earlier. Second, if the record had been reviewed by exception during the batch, the missing verifications would have been found in a day. We also wish the QP had been involved in release planning from the start.", "Actions: the excursion SOP will be updated by Tom Byrne (15 January), and QA will start real-time review by exception (Sarah Kelly, from 1 February).", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "A new colleague from the US asks you: 'What does a QP do, and why did our last batch take so long to be released?' Answer in about one minute.",
+  "tips": ["Explain the QP's role in one or two simple sentences.", "Compare it briefly with the US system (the quality unit).", "Use at least one third conditional and one sentence with <em>I wish</em>.", "Finish with what the team will do differently."],
+  "model": ["In the EU, every batch has to be certified by a Qualified Person, who confirms that it was made according to GMP and the marketing authorisation; in the US, the quality unit approves the batch instead.", "Our last batch waited nine days because a short temperature excursion was written in the margin but not raised as a deviation.", "If it had been raised on the same shift, the investigation would have finished before filling ended, and I wish we had invited the QP to release planning earlier.", "Going forward, we will report every excursion on the same shift and review batch records while the batch is still running."]
+ },
+ "key_lesson": "To learn from the past, use If + had + past participle, would/could have + past participle, and I wish + had + past participle — never 'would' in the if-clause or after wish. Keep it about the process, not the person."
+}
