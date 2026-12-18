@@ -1,0 +1,481 @@
+{
+ "num": 31,
+ "date": "18 December 2026",
+ "area": "Environment · Sustainability",
+ "title": "Waste, Water and Energy: Setting Sustainability Targets for a Fermentation Plant",
+ "subtitle": "Learn to talk about effluent, spent biomass and energy recovery, and to set clear targets with the future perfect and the future continuous.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe the main waste streams of a fermentation plant (effluent, spent biomass, CIP chemicals, single-use plastics) with accurate vocabulary.",
+  "Explain how biological waste is inactivated and how effluent can be turned into biogas by anaerobic digestion.",
+  "Use the <strong>future perfect</strong> (will have + past participle) and the <strong>future continuous</strong> (will be + -ing) to set targets and describe plans.",
+  "Write a short sustainability goals statement with measurable targets, owners and dates."
+ ],
+ "vocab": [
+  {
+   "term": "effluent",
+   "ipa": "ˈefluənt",
+   "meaning": "Liquid waste that a plant discharges, for example to a treatment works.",
+   "example": "The effluent is neutralised before it leaves the site."
+  },
+  {
+   "term": "chemical oxygen demand (COD)",
+   "ipa": "ˈkemɪkl ˈɒksɪdʒən dɪˈmɑːnd",
+   "meaning": "A measure of the organic load in wastewater: the oxygen needed to oxidise it chemically.",
+   "example": "Spent broth has a very high chemical oxygen demand."
+  },
+  {
+   "term": "kill tank",
+   "ipa": "kɪl tæŋk",
+   "meaning": "A vessel where liquid biological waste is inactivated, usually by heat, before discharge.",
+   "example": "All broth from the fermenters goes through the kill tank."
+  },
+  {
+   "term": "inactivate",
+   "ipa": "ɪnˈæktɪveɪt",
+   "meaning": "Treat microorganisms so that they can no longer grow or cause harm.",
+   "example": "The cells are inactivated before the broth is sent to drain."
+  },
+  {
+   "term": "spent biomass",
+   "ipa": "spent ˈbaɪəʊmæs",
+   "meaning": "The cells that remain after fermentation and harvest, once the product has been removed.",
+   "example": "Several tonnes of spent biomass are produced every week."
+  },
+  {
+   "term": "anaerobic digestion",
+   "ipa": "ˌænəˈrəʊbɪk daɪˈdʒestʃən",
+   "meaning": "The breakdown of organic matter by microorganisms without oxygen, which produces biogas.",
+   "example": "Anaerobic digestion turns high-strength effluent into energy."
+  },
+  {
+   "term": "biogas",
+   "ipa": "ˈbaɪəʊɡæs",
+   "meaning": "A gas made mainly of methane and carbon dioxide, produced by anaerobic digestion.",
+   "example": "The biogas will be burned in the site boiler."
+  },
+  {
+   "term": "neutralise",
+   "ipa": "ˈnjuːtrəlaɪz",
+   "meaning": "Bring an acid or alkaline liquid close to a neutral pH.",
+   "example": "Spent CIP caustic is neutralised in a balancing tank."
+  },
+  {
+   "term": "carbon footprint",
+   "ipa": "ˈkɑːbən ˈfʊtprɪnt",
+   "meaning": "The total greenhouse gas emissions caused by a product, process or organisation.",
+   "example": "We compared the carbon footprint of single-use and stainless-steel equipment."
+  },
+  {
+   "term": "divert from landfill",
+   "ipa": "daɪˈvɜːt frəm ˈlændfɪl",
+   "meaning": "Send waste to recycling, composting or energy recovery instead of burying it.",
+   "example": "Our goal is to divert all spent biomass from landfill."
+  },
+  {
+   "term": "heat recovery",
+   "ipa": "hiːt rɪˈkʌvəri",
+   "meaning": "Capturing heat that would be lost and using it again in the process.",
+   "example": "Heat recovery from the kill tank will reduce our steam demand."
+  },
+  {
+   "term": "baseline",
+   "ipa": "ˈbeɪslaɪn",
+   "meaning": "The starting value that you measure before you set a target and compare progress.",
+   "example": "Water use in 2026 is the baseline for our new targets."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "Liquid waste that a plant discharges is called…",
+   "o": [
+    "effluent",
+    "biogas",
+    "spent biomass"
+   ],
+   "a": 0,
+   "e": "Effluent is the liquid waste stream that leaves the site."
+  },
+  {
+   "q": "Before broth containing live cells is discharged, it is treated in the…",
+   "o": [
+    "kill tank",
+    "balancing tank",
+    "boiler"
+   ],
+   "a": 0,
+   "e": "The kill tank inactivates biological waste, usually by heat."
+  },
+  {
+   "q": "Breaking down organic matter without oxygen to produce biogas is…",
+   "o": [
+    "anaerobic digestion",
+    "heat recovery",
+    "neutralisation"
+   ],
+   "a": 0,
+   "e": "Anaerobic microorganisms produce a gas rich in methane and CO₂."
+  },
+  {
+   "q": "Spent CIP caustic must be ___ before it goes to drain.",
+   "o": [
+    "neutralised",
+    "inactivated",
+    "diverted"
+   ],
+   "a": 0,
+   "e": "You neutralise an alkaline or acid solution; you inactivate microorganisms."
+  },
+  {
+   "q": "You can't measure progress if you don't have a…",
+   "o": [
+    "baseline",
+    "kill tank",
+    "carbon footprint"
+   ],
+   "a": 0,
+   "e": "The baseline is the starting value for comparison."
+  },
+  {
+   "q": "Sending waste to composting instead of burying it means ___ it from landfill.",
+   "o": [
+    "diverting",
+    "discharging",
+    "inactivating"
+   ],
+   "a": 0,
+   "e": "divert from landfill = send it somewhere better."
+  }
+ ],
+ "reading": {
+  "title": "From Kill Tank to Boiler",
+  "words": 382,
+  "paras": [
+   "Every Friday afternoon, Aoife Brennan walks past the kill tank at Carrowmore Bio, a fermentation plant in County Clare that makes enzymes and microbial inoculants. For years, it was just a biosafety requirement; today, it is the starting point of the site's new sustainability plan.",
+   "The logic is simple. Before any broth leaves a production area, the living cells in it must be inactivated, usually by heating it in the kill tank. Until now, that heat has been lost with the cooling water. Next spring, a heat exchanger will be installed so that the hot, inactivated broth preheats the water for the next cycle. \"By the end of 2027, we will have cut the steam demand of the kill tank by about a third,\" Aoife explains.",
+   "The second target is the effluent. Spent broth and cleaning solutions are rich in organic matter, which gives the wastewater a high chemical oxygen demand. At present, the plant neutralises spent CIP caustic and acid in a balancing tank and sends its effluent to a municipal treatment works, as its discharge licence allows. From 2029, the team will be sending the high-strength streams to an on-site anaerobic digester instead.",
+   "For a microbiologist, the process is familiar: a mixed community of bacteria and archaea breaks down organic matter without oxygen and produces biogas, mainly methane and carbon dioxide. The biogas will be burned in the boiler, so the plant will be producing part of its own steam from its own waste.",
+   "Spent biomass is the third stream. Several tonnes of inactivated cells leave the site every week, and some still end up in landfill. The plan is to divert all of it from landfill: by 2029, every tonne will have been sent to anaerobic digestion or to a licensed composting partner.",
+   "Not every target is technical. Single-use bags and filters have reduced cleaning and the risk of cross-contamination, but they create a lot of plastic waste. Instead of promising to stop using them, the team will compare the carbon footprint of single-use and stainless-steel equipment before deciding.",
+   "Aoife is careful about promises. Each target has an owner, a 2026 baseline and a monthly indicator, and progress is reviewed at every management review. \"In three years,\" she says, \"I want people to be talking about results, not intentions.\""
+  ],
+  "quote": "A target is only useful if we can measure it every month.",
+  "questions": [
+   {
+    "q": "What is the purpose of the new heat exchanger?",
+    "o": [
+     "To use the heat of the inactivated broth to preheat water for the next cycle.",
+     "To replace the kill tank completely.",
+     "To heat the anaerobic digester."
+    ],
+    "a": 0,
+    "e": "The hot, inactivated broth will preheat the water for the next cycle."
+   },
+   {
+    "q": "Why does the plant's wastewater have a high chemical oxygen demand?",
+    "o": [
+     "Because spent broth and cleaning solutions are rich in organic matter.",
+     "Because it contains live microorganisms.",
+     "Because the CIP acid is not neutralised."
+    ],
+    "a": 0,
+    "e": "COD measures organic load, and spent broth and cleaning solutions add a lot of it."
+   },
+   {
+    "q": "What will the biogas be used for?",
+    "o": [
+     "To produce steam in the site boiler.",
+     "To power the company's vehicles.",
+     "To neutralise the CIP chemicals."
+    ],
+    "a": 0,
+    "e": "It will be burned in the boiler, so the plant produces part of its own steam."
+   },
+   {
+    "q": "What is the team's approach to single-use equipment?",
+    "o": [
+     "Compare the carbon footprints of both options before deciding.",
+     "Stop using it completely by 2027.",
+     "Replace it with stainless steel next year."
+    ],
+    "a": 0,
+    "e": "The text says they will compare first instead of promising to stop."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Agreeing realistic dates",
+  "intro": "Aoife, the sustainability lead, Declan, the engineering manager, and Priya from QA are agreeing the dates for the site's sustainability goals statement. Listen to their conversation.",
+  "lines": [
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Right, let's agree on the dates for the goals statement. Declan, where will we be with the heat exchanger by the summer?"
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_george",
+    "text": "The installation is planned for April, so by the end of June we'll have finished commissioning. During July and August we'll be collecting energy data to confirm the savings."
+   },
+   {
+    "spk": "Priya",
+    "voice": "bf_emma",
+    "text": "Before you connect anything to the kill tank, QA needs to see a change control. The inactivation cycle is validated, and we can't change it without an assessment."
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_george",
+    "text": "Understood. The broth will still reach the same temperature for the same time. The exchanger only takes heat from it afterwards, on the way out."
+   },
+   {
+    "spk": "Priya",
+    "voice": "bf_emma",
+    "text": "Good. Then I'd still like a short verification. We'll be testing samples after inactivation for the first three batches."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Fine. What about the digester? I've written that it'll be running by January 2028."
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_george",
+    "text": "That's optimistic. Planning permission alone could take a year. I'd say we'll have built it by the end of 2028, and we'll be feeding it with high-strength effluent from early 2029."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "OK, I'll change it. I'd rather promise less and deliver more."
+   },
+   {
+    "spk": "Priya",
+    "voice": "bf_emma",
+    "text": "And the spent biomass? Will we have stopped sending it to landfill by 2029?"
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "That's the target. We've already found a composting partner with the right licence, so we'll be running a trial with them next spring."
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_george",
+    "text": "And single-use plastics? Are we putting a number on that?"
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Not yet. By September we'll have compared the carbon footprints, and then we'll decide. Let's not commit to a date we can't meet."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When will commissioning of the heat exchanger be finished?",
+    "o": [
+     "By the end of June.",
+     "In April.",
+     "At the end of August."
+    ],
+    "a": 0,
+    "e": "Declan: installation in April, commissioning finished by the end of June."
+   },
+   {
+    "q": "Why does Priya ask for a change control?",
+    "o": [
+     "The inactivation cycle is validated, so any change must be assessed.",
+     "The heat exchanger is too expensive.",
+     "The digester needs planning permission."
+    ],
+    "a": 0,
+    "e": "A validated cycle cannot be changed without an assessment."
+   },
+   {
+    "q": "Why does Aoife change the date for the digester?",
+    "o": [
+     "Declan thinks January 2028 is too optimistic because of planning permission.",
+     "Priya says QA can't approve it.",
+     "The composting partner isn't ready."
+    ],
+    "a": 0,
+    "e": "Declan says planning permission alone could take a year."
+   },
+   {
+    "q": "What will happen next spring with the spent biomass?",
+    "o": [
+     "A trial with a licensed composting partner.",
+     "It will go to the new digester.",
+     "It will be sent to landfill for the last time."
+    ],
+    "a": 0,
+    "e": "Aoife: \"we'll be running a trial with them next spring\"."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "Where will we be with … by …?",
+   "example": "Where will we be with the water project by the end of the year?"
+  },
+  {
+   "phrase": "That's (a bit) optimistic.",
+   "example": "Twelve months for a new digester? That's a bit optimistic."
+  },
+  {
+   "phrase": "I'd rather promise less and deliver more.",
+   "example": "Let's say thirty per cent, not fifty. I'd rather promise less and deliver more."
+  },
+  {
+   "phrase": "We need a baseline before we set a target.",
+   "example": "We need a baseline before we set a target for water use per batch."
+  },
+  {
+   "phrase": "Let's not commit to a date we can't meet.",
+   "example": "The supplier hasn't confirmed delivery, so let's not commit to a date we can't meet."
+  }
+ ],
+ "grammar": {
+  "title": "future perfect and future continuous for targets",
+  "blocks": [
+   {
+    "h": "A. Future perfect: a result completed before a deadline",
+    "p": "Use <strong>will have + past participle</strong> for something that will be <strong>finished</strong> before a point in the future. It usually goes with <strong>by</strong> + a time (by 2028, by the end of June). Don't use the present perfect for the future.",
+    "wrong": "By the end of 2027, we have reduced steam use by fifteen per cent.",
+    "right": "By the end of 2027, we will have reduced steam use by fifteen per cent.",
+    "examples": [
+     "By the end of June, we will have finished commissioning the heat exchanger.",
+     "By September, the team will have compared the carbon footprints of both options."
+    ]
+   },
+   {
+    "h": "B. Future continuous: an activity in progress in the future",
+    "p": "Use <strong>will be + -ing</strong> for an activity that will be <strong>in progress</strong> at a future time or during a future period. It describes how things will be working, not a finished result. Never drop <em>be</em>.",
+    "wrong": "From 2029, we will feeding the digester with high-strength effluent.",
+    "right": "From 2029, we will be feeding the digester with high-strength effluent.",
+    "examples": [
+     "During July and August, we'll be collecting energy data.",
+     "This time next year, we'll be running a trial with a composting partner."
+    ]
+   },
+   {
+    "h": "C. By, by the time and until",
+    "p": "<strong>By</strong> means <em>no later than</em> (antes de / a más tardar). <strong>Until</strong> means an action continues up to that moment (hasta). After <strong>by the time</strong>, use the <strong>present simple</strong>, not <em>will</em>.",
+    "wrong": "By the time the auditors will arrive, we will have completed the energy baseline.",
+    "right": "By the time the auditors arrive, we will have completed the energy baseline.",
+    "examples": [
+     "We will have built the digester by the end of 2028.",
+     "We will be sending effluent to the municipal works until the digester is ready."
+    ]
+   },
+   {
+    "h": "D. Passive future perfect in targets",
+    "p": "In goals statements, the result is often more important than the person. Use <strong>will have been + past participle</strong>. Make each target measurable: what, how much, by when.",
+    "wrong": "By 2029, all spent biomass will have diverted from landfill.",
+    "right": "By 2029, all spent biomass will have been diverted from landfill.",
+    "examples": [
+     "By 2028, a heat recovery system will have been installed on the kill tank.",
+     "By the end of the year, every waste stream will have been measured against the 2026 baseline."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "By the end of 2027, we ___ steam use by 15%.",
+    "o": [
+     "will have reduced",
+     "will have reduce",
+     "have reduced"
+    ],
+    "a": 0,
+    "e": "Future perfect: will have + past participle for a result before a deadline."
+   },
+   {
+    "q": "This time next year, we ___ the first trial with the composting partner.",
+    "o": [
+     "will be running",
+     "will running",
+     "will be run"
+    ],
+    "a": 0,
+    "e": "Future continuous: will be + -ing for an activity in progress at a future time."
+   },
+   {
+    "q": "We will have built the digester ___ the end of 2028.",
+    "o": [
+     "by",
+     "until",
+     "since"
+    ],
+    "a": 0,
+    "e": "by = no later than; it goes with the future perfect."
+   },
+   {
+    "q": "By the time the auditors ___, we will have completed the energy baseline.",
+    "o": [
+     "arrive",
+     "will arrive",
+     "will have arrived"
+    ],
+    "a": 0,
+    "e": "After 'by the time', use the present simple to talk about the future."
+   },
+   {
+    "q": "By 2029, all spent biomass ___ from landfill.",
+    "o": [
+     "will have been diverted",
+     "will have diverted",
+     "will be diverting"
+    ],
+    "a": 0,
+    "e": "Biomass doesn't divert itself: use the passive, will have been + past participle."
+   },
+   {
+    "q": "Which sentence describes an activity in progress during a future period?",
+    "o": [
+     "During July, we'll be collecting energy data.",
+     "By July, we'll have collected the energy data.",
+     "We collected the energy data in July."
+    ],
+    "a": 0,
+    "e": "will be + -ing = in progress; will have + past participle = finished before July."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "Your production team has agreed three sustainability goals for 2027–2029: less steam per batch, no spent biomass to landfill, and treating high-strength effluent on site. The site manager wants a short goals statement for the next management review.",
+  "task": "Write 100–150 words: a sustainability goals statement for the management review. Present three measurable targets with dates, explain briefly how each one will be achieved, and say how progress will be measured. Use the future perfect and the future continuous.",
+  "checklist": [
+   "A clear subject line or title",
+   "One sentence on the baseline and how progress will be measured",
+   "Three targets with numbers and dates (by + time)",
+   "At least two sentences with the future perfect (will have + past participle), one of them passive",
+   "At least one sentence with the future continuous (will be + -ing)",
+   "At least four words from today's vocabulary"
+  ],
+  "placeholder": "Subject: Production sustainability goals 2027–2029\n\nOur production team has agreed three goals for the next three years. By the end of 2027, we will have…",
+  "model": [
+   "Subject: Production sustainability goals 2027–2029",
+   "Our production team has agreed three sustainability goals for the next three years. Each goal has an owner, a 2026 baseline and a monthly indicator.",
+   "First, by the end of 2027 we will have reduced steam use per batch by 15%. A heat exchanger on the kill tank will recover heat from the inactivated broth; the validated inactivation cycle will not change.",
+   "Second, by 2029 all spent biomass will have been diverted from landfill. From next spring, we will be running a trial with a licensed composting partner.",
+   "Third, from 2029 we will be treating our high-strength effluent in an on-site anaerobic digester, and the biogas will be used in the boiler.",
+   "Progress will be reviewed at every management review.",
+   "Best regards,\nCristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "At a meeting, a manager from head office asks you: 'What is the biggest environmental impact of a fermentation plant like ours, and what will be different in three years?' Answer in about one minute.",
+  "tips": [
+   "Name one or two waste streams with precise vocabulary (effluent, spent biomass, steam).",
+   "Explain one solution in simple technical terms.",
+   "Use at least one <em>will have + past participle</em> and one <em>will be + -ing</em>.",
+   "Mention how you will measure progress."
+  ],
+  "model": [
+   "In my experience, the biggest impacts are energy for sterilisation and the organic load of our effluent, because spent broth has a very high chemical oxygen demand.",
+   "By the end of next year, we will have installed heat recovery on the kill tank, so the hot inactivated broth will preheat water for the next cycle.",
+   "In three years, we will be treating our high-strength effluent in an anaerobic digester and producing part of our own steam from the biogas.",
+   "Every target has a 2026 baseline and a monthly indicator, so we will be able to show results, not just intentions."
+  ]
+ },
+ "key_lesson": "For targets, use 'by + time' with will have + past participle (finished result) and will be + -ing for activities in progress in the future. Use the passive (will have been + past participle) when the result matters more than the person, and the present simple after 'by the time'."
+}
