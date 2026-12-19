@@ -1,0 +1,118 @@
+{
+ "num": 32,
+ "date": "19 December 2026",
+ "area": "Tech transfer · Lab to plant",
+ "title": "From Bench to Plant: Checking Every Detail in a Tech Transfer",
+ "subtitle": "Learn the language of technology transfer from R&D to production, find the hidden gaps between lab and plant, and check information politely with question tags.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use key tech-transfer vocabulary: transfer package, gap analysis, CPPs, engineering batch, comparability.",
+  "Form <strong>question tags</strong> correctly (…, isn't it? / …, did they? / …, shall we?) and use the right intonation.",
+  "Understand a call between a plant team and an R&D scientist who are checking transfer details.",
+  "Write a clear follow-up email after a tech-transfer meeting, with actions, owners, dates and a polite check."
+ ],
+ "vocab": [
+  {"term": "tech transfer (technology transfer)", "ipa": "tek ˈtrænsfɜː", "meaning": "Moving a process and its knowledge from one site or team (often R&D) to another (often production).", "example": "The tech transfer from Ghent to Limerick took four months."},
+  {"term": "transfer package", "ipa": "ˈtrænsfɜː ˈpækɪdʒ", "meaning": "The set of documents and data that the sending team gives to the receiving team.", "example": "The transfer package included the media recipe and twelve bench-scale runs."},
+  {"term": "critical process parameter (CPP)", "ipa": "ˈkrɪtɪkl ˈprəʊses pəˈræmɪtə", "meaning": "A process setting whose variation affects product quality, so it must be controlled.", "example": "Temperature and dissolved oxygen were defined as critical process parameters."},
+  {"term": "critical quality attribute (CQA)", "ipa": "ˈkrɪtɪkl ˈkwɒləti ˈætrɪbjuːt", "meaning": "A property of the product that must stay within limits, for example viable count or purity.", "example": "Spore count is the main critical quality attribute of this product."},
+  {"term": "gap analysis", "ipa": "ɡæp əˈnæləsɪs", "meaning": "A systematic comparison between how something is done now and how it must be done, to find differences.", "example": "The gap analysis compared every lab step with the plant's equipment."},
+  {"term": "proven acceptable range (PAR)", "ipa": "ˈpruːvn əkˈseptəbl reɪndʒ", "meaning": "The range of a parameter or result that has been shown by data to give acceptable product.", "example": "The spore count was lower than in the lab but within the proven acceptable range."},
+  {"term": "engineering batch", "ipa": "ˌendʒɪˈnɪərɪŋ bætʃ", "meaning": "A trial batch run at full scale to test equipment and process, not for sale.", "example": "An engineering batch was run before the first commercial batch."},
+  {"term": "scale-down model", "ipa": "ˈskeɪl daʊn ˈmɒdl", "meaning": "A small-scale system designed to imitate the conditions of the large plant equipment.", "example": "We tested a lower feed rate in the scale-down model."},
+  {"term": "comparability", "ipa": "ˌkɒmpərəˈbɪləti", "meaning": "Evidence that the product made at the new site or scale is equivalent to the original.", "example": "The comparability report was signed by R&D, Production and Quality."},
+  {"term": "bench scale", "ipa": "bentʃ skeɪl", "meaning": "Small laboratory scale, usually a few litres.", "example": "At bench scale the strain reached a high spore count in thirty-six hours."},
+  {"term": "oxygen enrichment", "ipa": "ˈɒksɪdʒən ɪnˈrɪtʃmənt", "meaning": "Adding pure oxygen to the air supply to increase oxygen transfer.", "example": "The lab used oxygen enrichment to keep DO above thirty per cent."},
+  {"term": "action item", "ipa": "ˈækʃn ˈaɪtəm", "meaning": "A task agreed in a meeting, with an owner and a due date.", "example": "Each action item in the minutes has an owner and a deadline."}
+ ],
+ "vocab_quiz": [
+  {"q": "A systematic comparison of lab steps with what the plant can actually do is a…", "o": ["gap analysis", "transfer package", "comparability report"], "a": 0, "e": "The gap analysis finds the differences between sending and receiving sites."},
+  {"q": "A full-scale trial batch that is not for sale is an…", "o": ["engineering batch", "action item", "bench scale"], "a": 0, "e": "Engineering batches test equipment and process before commercial production."},
+  {"q": "A small system designed to imitate the large fermenter is a…", "o": ["scale-down model", "transfer package", "proven acceptable range"], "a": 0, "e": "Scale-down models let you test changes cheaply."},
+  {"q": "Spore count is a property of the product that must stay within limits, so it is a…", "o": ["critical quality attribute", "critical process parameter", "action item"], "a": 0, "e": "CQA = product property; CPP = process setting."},
+  {"q": "The lab added pure oxygen to the air. This is called…", "o": ["oxygen enrichment", "comparability", "back pressure"], "a": 0, "e": "Oxygen enrichment increases the oxygen transfer rate."},
+  {"q": "\"Pádraig to check the back pressure limit by Friday\" is an…", "o": ["action item", "engineering batch", "gap analysis"], "a": 0, "e": "An action item has an owner and a due date."}
+ ],
+ "reading": {
+  "title": "It Worked in the Lab, Didn't It?",
+  "words": 373,
+  "paras": [
+   "When the R&D team in Ghent sent their new <em>Bacillus subtilis</em> process to the plant in Limerick, everybody was optimistic. At bench scale, the strain had produced a high spore count in thirty-six hours, batch after batch. The plan seemed simple: repeat the process in the 2,300-litre fermenter and start commercial production of a biostimulant before the spring season.",
+   "The transfer package arrived as a thick folder: a process description, the media recipe, the list of critical process parameters, the analytical methods and the data from twelve bench-scale runs. Orla Brennan, the plant's process engineer, read it twice. Then she organised a gap analysis, comparing every step in the lab with what the plant could actually do.",
+   "Most of the gaps were small. The lab weighed its media components on a laboratory balance; the plant used load cells and bulk bags. The lab added antifoam by hand; the plant had an automatic foam probe. These differences were listed, assessed and closed with simple actions.",
+   "One gap, however, was not small at all. To keep dissolved oxygen above thirty per cent during the growth phase, the lab fermenters had been supplied with oxygen enrichment. Nobody had written this in the process description, because in the lab it was routine. The plant fermenter had no oxygen supply, only compressed air.",
+   "\"We spent three weeks discussing the medium and three minutes discussing the gas,\" Orla said later. \"It should have been the other way round.\"",
+   "The team did not change the strain or the target. Instead, R&D used a scale-down model to test a lower feed rate, which reduces oxygen demand, and a higher back pressure, which increases the oxygen that dissolves from air. An engineering batch was then run in the plant before any commercial batch. The spore count was slightly lower than in the lab, but within the proven acceptable range, and the comparability report was signed off by R&D, Production and Quality.",
+   "The lesson is not that the lab was careless. It is that every lab has habits that nobody writes down. <strong>A good tech transfer is not a delivery of documents; it is a conversation in which both sides keep asking \"We do this, don't we?\" until there are no surprises left.</strong>"
+  ],
+  "quote": "We spent three weeks discussing the medium and three minutes discussing the gas.",
+  "questions": [
+   {"q": "Why didn't the process description mention the oxygen enrichment?", "o": ["Because it was routine in the lab, so nobody thought of writing it.", "Because it was confidential information.", "Because the plant already had an oxygen supply."], "a": 0, "e": "\"Nobody had written this… because in the lab it was routine.\""},
+   {"q": "How were most of the small gaps handled?", "o": ["They were listed, assessed and closed with simple actions.", "They were ignored because they were small.", "The strain was changed to avoid them."], "a": 0, "e": "Small gaps such as weighing and antifoam addition were closed with simple actions."},
+   {"q": "What did R&D test with the scale-down model?", "o": ["A lower feed rate and a higher back pressure.", "A new strain and a new medium.", "A different antifoam and foam probe."], "a": 0, "e": "Lower feed rate reduces oxygen demand; higher back pressure increases dissolved oxygen from air."},
+   {"q": "What is the main message of the text?", "o": ["Labs have unwritten habits, so both sides must keep checking details.", "Lab data cannot be trusted at plant scale.", "Every plant fermenter needs an oxygen supply."], "a": 0, "e": "Tech transfer is a conversation, not just a delivery of documents."}
+  ]
+ },
+ "listening": {
+  "title": "Checking the transfer details",
+  "intro": "Orla, the plant's process engineer, and Pádraig, the production supervisor, are on a video call with Marco, an R&D scientist in Ghent. Listen to how they check the details of the new process.",
+  "lines": [
+   {"spk": "Orla", "voice": "bf_isabella", "text": "Thanks for joining, Marco. Let's go through the seed train first, shall we? You thaw a working cell bank vial and go straight into a shake flask, don't you?"},
+   {"spk": "Marco", "voice": "bm_lewis", "text": "That's right. One vial into a two-litre baffled flask, about twelve hours at thirty-seven degrees, and then into the ten-litre fermenter."},
+   {"spk": "Pádraig", "voice": "bm_george", "text": "And the transfer criterion is optical density, isn't it? Not time?"},
+   {"spk": "Marco", "voice": "bm_lewis", "text": "Yes, an OD between three and five. If it's below three, we wait. We never transfer on time alone."},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "OK. Now, dissolved oxygen. The process description says above thirty per cent, but it doesn't say how you keep it there, does it?"},
+   {"spk": "Marco", "voice": "bm_lewis", "text": "No, it doesn't, sorry. We use oxygen enrichment from about hour eight. I should have written that down."},
+   {"spk": "Pádraig", "voice": "bm_george", "text": "Hang on. We've only got compressed air on that fermenter. So that's going to be our main gap, isn't it?"},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "It is. Marco, you haven't run the process without oxygen enrichment, have you?"},
+   {"spk": "Marco", "voice": "bm_lewis", "text": "Not at ten litres. But we can run the scale-down model with air only and a lower feed rate."},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "Great. Just to confirm, you'll send us the data by the eighth of January?"},
+   {"spk": "Marco", "voice": "bm_lewis", "text": "The eighth is a bit tight, with the Christmas break. Let's say the fifteenth, if that's OK."},
+   {"spk": "Pádraig", "voice": "bm_george", "text": "Fine. The engineering batch isn't until the end of January anyway, is it?"},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "No, it's on the twenty-sixth. I'll put all of this in a follow-up email, so nobody forgets."}
+  ],
+  "questions": [
+   {"q": "What is the criterion for transferring the culture from the flask to the fermenter?", "o": ["An OD between three and five.", "Exactly twelve hours of growth.", "Dissolved oxygen above thirty per cent."], "a": 0, "e": "\"We never transfer on time alone.\""},
+   {"q": "When does the lab start oxygen enrichment?", "o": ["From about hour eight.", "From the start of the batch.", "Only in the shake flask."], "a": 0, "e": "Marco says enrichment starts at about hour eight."},
+   {"q": "When will Marco send the scale-down data?", "o": ["By the fifteenth of January.", "By the eighth of January.", "On the twenty-sixth of January."], "a": 0, "e": "The eighth was too tight because of the Christmas break."},
+   {"q": "Why is oxygen the main gap for the plant?", "o": ["The plant fermenter only has compressed air.", "The lab never measured dissolved oxygen.", "The plant's DO probe is not calibrated."], "a": 0, "e": "\"We've only got compressed air on that fermenter.\""}
+  ]
+ },
+ "expressions": [
+  {"phrase": "Just to confirm, …", "example": "Just to confirm, the transfer is based on optical density, not on time."},
+  {"phrase": "If I've understood correctly, …", "example": "If I've understood correctly, oxygen enrichment starts at about hour eight."},
+  {"phrase": "Could you clarify how…?", "example": "Could you clarify how dissolved oxygen is controlled after hour eight?"},
+  {"phrase": "Let's go through…, shall we?", "example": "Let's go through the seed train first, shall we?"},
+  {"phrase": "Can we agree on…?", "example": "Can we agree on the fifteenth of January as the new deadline?"}
+ ],
+ "grammar": {
+  "title": "question tags and checking information",
+  "blocks": [
+   {"h": "A. The basic form", "p": "A question tag is a short question at the end of a statement. <strong>Positive statement → negative tag</strong>; <strong>negative statement → positive tag</strong>. In the tag, use a <strong>pronoun</strong> (it, they, you), never the noun again.", "wrong": "The transfer package is complete, isn't the package?", "right": "The transfer package is complete, isn't it?", "examples": ["The strain was tested at ten litres, wasn't it?", "The plant fermenter doesn't have an oxygen supply, does it?"]},
+   {"h": "B. Choosing the auxiliary", "p": "Repeat the auxiliary or modal of the statement (<strong>be, have, can, will, should…</strong>). If the statement has no auxiliary (present or past simple), use <strong>do / does / did</strong>.", "wrong": "The lab added antifoam by hand, wasn't it?", "right": "The lab added antifoam by hand, didn't it?", "examples": ["You've seen the gap analysis, haven't you?", "We can run the scale-down model next week, can't we?", "The medium contains yeast extract, doesn't it?"]},
+   {"h": "C. Special cases", "p": "<strong>I'm…, aren't I?</strong> · <strong>Let's…, shall we?</strong> · <strong>There is…, isn't there?</strong> · Words like <strong>never, no, nobody, nothing</strong> make the statement negative, so the tag is <strong>positive</strong>.", "wrong": "Nobody changed the set points, didn't they?", "right": "Nobody changed the set points, did they?", "examples": ["I'm on the distribution list, aren't I?", "Let's start with the seed train, shall we?", "There's a deviation open on that batch, isn't there?"]},
+   {"h": "D. Intonation and other ways of checking", "p": "<strong>Falling</strong> intonation on the tag = \"I'm almost sure; please agree.\" <strong>Rising</strong> intonation = a real question. In emails and formal meetings, many tags can sound too casual or pushy, so also use <strong>Just to confirm…</strong>, <strong>If I've understood correctly…</strong>, <strong>Could you confirm whether…?</strong> Answer tags with a short answer: <em>Yes, it is. / No, we didn't.</em>", "examples": ["Just to confirm, the engineering batch is on the twenty-sixth of January.", "Could you confirm whether the lab used oxygen enrichment in all twelve runs?", "You haven't changed the medium supplier, have you? — No, we haven't."]}
+  ],
+  "quiz": [
+   {"q": "The seed was thawed at thirty-seven degrees, ___?", "o": ["wasn't it", "didn't it", "isn't it"], "a": 0, "e": "Past passive with was → tag with wasn't."},
+   {"q": "You haven't changed the medium supplier, ___?", "o": ["have you", "haven't you", "did you"], "a": 0, "e": "Negative statement with have → positive tag have you."},
+   {"q": "The strain grows faster at bench scale, ___?", "o": ["doesn't it", "isn't it", "don't it"], "a": 0, "e": "Present simple, no auxiliary, third person → doesn't it."},
+   {"q": "Let's check the feed profile again, ___?", "o": ["shall we", "don't we", "will we"], "a": 0, "e": "Let's… always takes shall we."},
+   {"q": "There's no oxygen supply on that fermenter, ___?", "o": ["is there", "isn't there", "is it"], "a": 0, "e": "\"No\" makes the statement negative → positive tag; there is → is there."},
+   {"q": "You are almost sure the date is correct and you want your colleague to agree. Your voice on the tag goes…", "o": ["down (falling intonation)", "up (rising intonation)", "up and then down on every word"], "a": 0, "e": "Falling intonation = checking something you believe is true."}
+  ]
+ },
+ "writing": {
+  "situation": "You have just finished a call with Marco, an R&D scientist in Ghent, about transferring his Bacillus process to your plant in Limerick. Orla (process engineer) and Pádraig (production supervisor) were also on the call.",
+  "task": "Write 100–150 words: a follow-up email to Marco. Summarise three agreed action items (owner + date), check one detail with a question tag and another with \"Just to confirm…\" or \"Could you confirm…?\", and mention the date of the engineering batch.",
+  "checklist": ["A greeting and a thank-you for the call", "Three action items, each with an owner and a date", "One correct question tag (…, don't you? / …, isn't it?)", "One polite checking phrase (Just to confirm… / Could you confirm…?)", "At least four words from today's vocabulary", "A friendly closing"],
+  "placeholder": "Hi Marco, thank you for your time on today's call. Here is a short summary of what we agreed. First, …",
+  "model": ["Hi Marco,", "Thank you for your time on today's call. Here is a short summary of what we agreed.", "First, your team will run the scale-down model with air only and a lower feed rate, and you will send us the results by 15 January. Second, Orla will update the gap analysis and add the oxygen supply as a high-risk gap. Third, Pádraig will check the maximum back pressure of the fermenter with Engineering by the end of next week.", "Just to confirm, the transfer from the shake flask to the seed fermenter is based on an OD between three and five, not on a fixed time. Could you also add this to the transfer package? You use the same yeast extract grade as we do, don't you?", "The engineering batch is still planned for 26 January.", "Best regards,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Your manager asks you about the new process coming from R&D. Explain the main risk in this tech transfer and how you are checking the information. Speak for about one minute.",
+  "tips": ["Start with the situation: which process, from where, to which fermenter.", "Name the main gap clearly (for example, oxygen supply).", "Use at least two question tags or checking phrases, as if you were talking to R&D.", "Finish with the next step and a date: <em>The engineering batch is planned for…</em>"],
+  "model": ["We're receiving a Bacillus process from our R&D team in Ghent, and it worked very well at bench scale.", "The main risk is oxygen: the lab used oxygen enrichment, but our 2,300-litre fermenter only has compressed air.", "So we're checking every detail with R&D. We keep asking things like \"You haven't run it without oxygen, have you?\" and \"Just to confirm, the transfer is based on OD?\"", "R&D will test a lower feed rate in the scale-down model, and the engineering batch is planned for the end of January."]
+ },
+ "key_lesson": "In a tech transfer, never assume: check details with question tags in conversation (…, isn't it? / …, did they? / Let's…, shall we?) and with \"Just to confirm…\" or \"Could you confirm…?\" in emails."
+}
