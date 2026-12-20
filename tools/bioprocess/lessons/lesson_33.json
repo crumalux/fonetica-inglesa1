@@ -1,0 +1,117 @@
+{
+ "num": 33,
+ "date": "20 December 2026",
+ "area": "Upstream · Medium sterilisation",
+ "title": "Sterilising 2,000 Litres of Medium in Place",
+ "subtitle": "Describe an in-situ sterilisation cycle in the right order, talk about heat-up, hold and cool-down, explain why some ingredients are sterilised separately, and write clear pre-inoculation steps.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Name the phases of an in-situ medium sterilisation cycle and explain what can go wrong in each one.",
+  "Use <strong>sequencing language</strong> (first, next, once, as soon as, until, before / after -ing, while, during) accurately in a procedure.",
+  "Follow a conversation about a temperature drop during the hold phase and the decision that follows.",
+  "Write a short SOP section with numbered steps for preparing a production fermenter for inoculation."
+ ],
+ "vocab": [
+  {"term": "in-situ sterilisation", "ipa": "ɪn ˈsɪtjuː ˌsterəlaɪˈzeɪʃn", "meaning": "Sterilising the medium inside the production vessel itself, with steam, instead of in an autoclave.", "example": "At 2,000 litres, the medium is sterilised in situ in the fermenter."},
+  {"term": "charge (a vessel)", "ipa": "tʃɑːdʒ", "meaning": "Fill a vessel with the water and ingredients for a batch.", "example": "The fermenter was charged with 1,800 litres of medium at seven o'clock."},
+  {"term": "heat-up phase", "ipa": "ˈhiːt ʌp feɪz", "meaning": "The part of the cycle when the temperature rises to the sterilisation setpoint.", "example": "The heat-up phase takes almost an hour in the large vessel."},
+  {"term": "hold time", "ipa": "ˈhəʊld taɪm", "meaning": "The period when the medium is kept at the sterilisation temperature.", "example": "The hold time starts only when every probe is above the setpoint."},
+  {"term": "cool-down phase", "ipa": "ˈkuːl daʊn feɪz", "meaning": "The part of the cycle when the medium is cooled to the process temperature.", "example": "During the cool-down phase, cold water runs through the jacket."},
+  {"term": "lethality", "ipa": "liːˈθæləti", "meaning": "How much killing effect a heat treatment has on microorganisms.", "example": "Part of the lethality is delivered during heat-up and cool-down."},
+  {"term": "cold spot", "ipa": "ˈkəʊld spɒt", "meaning": "The place in a vessel or load that heats most slowly.", "example": "The bottom outlet valve is the cold spot of this fermenter."},
+  {"term": "Maillard reaction", "ipa": "ˈmaɪjɑː riˈækʃn", "meaning": "A browning reaction between sugars and amino acids when they are heated together.", "example": "The medium turned dark brown because of the Maillard reaction."},
+  {"term": "sterilise separately", "ipa": "ˈsterəlaɪz ˈseprətli", "meaning": "Treat one ingredient in a different vessel or filter and add it later.", "example": "The glucose is sterilised separately and added after cooling."},
+  {"term": "antifoam", "ipa": "ˈæntifəʊm", "meaning": "A substance that stops foam from forming or breaks it down.", "example": "Add a small amount of antifoam before you start the heat-up."},
+  {"term": "positive pressure", "ipa": "ˈpɒzətɪv ˈpreʃə", "meaning": "A pressure inside the vessel that is higher than outside, so air cannot be drawn in.", "example": "Keep the vessel under positive pressure while it cools."},
+  {"term": "sterility hold", "ipa": "stəˈrɪləti həʊld", "meaning": "A period when the sterile medium is kept in the vessel before inoculation to show that nothing is growing.", "example": "After a twelve-hour sterility hold, the DO and pH were completely stable."}
+ ],
+ "vocab_quiz": [
+  {"q": "The place in the vessel that heats most slowly is the…", "o": ["cold spot", "hold time", "antifoam"], "a": 0, "e": "The cold spot decides when the hold time can start."},
+  {"q": "The medium turned brown because sugars and amino acids were heated together. This is the…", "o": ["Maillard reaction", "cool-down phase", "sterility hold"], "a": 0, "e": "That's why glucose is often sterilised separately."},
+  {"q": "As the steam condenses during cooling, the vessel must stay under ___ so that non-sterile air isn't drawn in.", "o": ["positive pressure", "lethality", "heat-up"], "a": 0, "e": "Condensing steam can create a vacuum; sterile air keeps the pressure positive."},
+  {"q": "We ___ the fermenter with water and the dry ingredients at seven.", "o": ["charged", "held", "cooled down"], "a": 0, "e": "charge a vessel = fill it for a batch."},
+  {"q": "Before inoculation, the sterile medium is kept in the vessel for twelve hours to show that nothing grows. This is a…", "o": ["sterility hold", "heat-up phase", "cold spot"], "a": 0, "e": "Stable DO, pH and off-gas show that the medium is sterile."},
+  {"q": "The killing effect of the whole heat treatment is its…", "o": ["lethality", "hold time", "antifoam"], "a": 0, "e": "Lethality is usually expressed as an F0 value."}
+ ],
+ "reading": {
+  "title": "One Vessel, One Chance",
+  "words": 335,
+  "paras": [
+   "At a dairy cultures plant outside Limerick, the night before a production run is always busy. The 2,300-litre fermenter has to be cleaned, charged with medium and sterilised before the seed culture arrives from the lab. At this scale, there is no autoclave big enough: the medium is sterilised in situ, inside the vessel, with steam.",
+   "The cycle has three phases. During the heat-up phase, steam is injected into the jacket and, later, directly into the medium, while the agitator runs slowly to spread the heat. Once every temperature probe has reached the setpoint, usually 121 °C, the hold time begins. Finally, cold water is sent through the jacket until the medium reaches the process temperature.",
+   "Experienced engineers know that the hold is not the whole story. In a large vessel, heat-up and cool-down are slow, so a significant part of the lethality is delivered before and after the hold. This is why the control system calculates an F0 value: the equivalent number of minutes at 121.1 °C, based on the temperature measured at the cold spot.",
+   "However, more heat is not always better. If glucose is heated together with the peptones and yeast extract, the Maillard reaction turns the medium brown and destroys some of the nutrients. For this reason, the glucose solution is sterilised separately and pumped in aseptically after cooling. Some salts are also added later, because they can precipitate at high temperature.",
+   "The cool-down phase hides another risk. As the steam condenses, the pressure inside the vessel falls, and the fermenter could suck in non-sterile air. Sterile air is therefore added through the inlet filter to keep the vessel under positive pressure.",
+   "Before inoculating, the team runs a sterility hold. The medium stays at process temperature, with aeration and agitation, for twelve hours. If the dissolved oxygen falls or the pH drifts, something is growing that should not be there.",
+   "<strong>As the production manager likes to say, a contaminated medium costs one night; a contaminated batch costs a week.</strong>"
+  ],
+  "quote": "The hold time is what you see on the screen. The lethality is what really happens in the vessel.",
+  "questions": [
+   {"q": "Why is the medium sterilised inside the fermenter?", "o": ["Because the volume is too large for an autoclave.", "Because steam is cheaper than electricity.", "Because the seed culture is added before sterilisation."], "a": 0, "e": "At 2,300 litres, no autoclave is big enough."},
+   {"q": "When does the hold time begin?", "o": ["When every temperature probe has reached the setpoint.", "When steam is first injected into the jacket.", "When the agitator starts."], "a": 0, "e": "Once every probe has reached the setpoint, the hold begins."},
+   {"q": "Why is the glucose sterilised separately?", "o": ["To avoid the Maillard reaction with the other ingredients.", "Because glucose cannot be heated at all.", "To make the heat-up phase faster."], "a": 0, "e": "Heated with peptones, glucose browns the medium and destroys nutrients."},
+   {"q": "What is the purpose of the sterility hold?", "o": ["To show that nothing is growing in the medium before inoculation.", "To cool the medium to the process temperature.", "To increase the F0 value."], "a": 0, "e": "Falling DO or drifting pH would show unwanted growth."}
+  ]
+ },
+ "listening": {
+  "title": "A drop during the hold",
+  "intro": "It is 2 a.m. Kevin, an operator, calls Gráinne, the on-call process engineer, about the sterilisation of fermenter F-301. Later, Siobhán from QA joins the call. Listen to their conversation.",
+  "lines": [
+   {"spk": "Kevin", "voice": "bm_lewis", "text": "Hi Gráinne, sorry to ring so late. We had a problem during the hold on F-301."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "No problem, Kevin. What happened exactly?"},
+   {"spk": "Kevin", "voice": "bm_lewis", "text": "About twenty minutes into the hold, the steam pressure dropped and the bottom probe went down to 120.4 degrees for roughly three minutes."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "Only the bottom probe? What about the top one?"},
+   {"spk": "Kevin", "voice": "bm_lewis", "text": "The top one stayed above 121 the whole time. The boiler house says the other line was switched on at the same moment."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "OK. The bottom valve is our cold spot, so that's the probe that counts. What did you do?"},
+   {"spk": "Kevin", "voice": "bm_lewis", "text": "I followed the SOP. As soon as the temperature was back above 121, I restarted the hold timer from zero, and the cycle finished at ten past one."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "Good. So the full hold was completed after the drop. Let me bring Siobhán in, because QA will need to know."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Hi both. Kevin, has it been written in the batch record yet?"},
+   {"spk": "Kevin", "voice": "bm_lewis", "text": "Yes, with the trend printout attached. The final F0 was well above the validated minimum."},
+   {"spk": "Siobhán", "voice": "bf_emma", "text": "Then I'll open a minor deviation in the morning, and we'll investigate the steam supply. Don't inoculate until the sterility hold is finished, though."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "Agreed. Kevin, while the medium is cooling, keep an eye on the vessel pressure, and call me if anything else looks strange."}
+  ],
+  "questions": [
+   {"q": "What caused the temperature drop?", "o": ["The steam pressure fell when another line was switched on.", "The agitator stopped during the hold.", "The bottom probe was badly calibrated."], "a": 0, "e": "The boiler house said the other line was switched on at the same moment."},
+   {"q": "Why is the bottom probe the important one?", "o": ["Because the bottom valve is the cold spot.", "Because it is the newest probe.", "Because the top probe was not working."], "a": 0, "e": "The cold spot decides whether the whole vessel was hot enough."},
+   {"q": "What did Kevin do when the temperature recovered?", "o": ["He restarted the hold timer from zero.", "He stopped the cycle and called QA.", "He added ten minutes to the hold."], "a": 0, "e": "As soon as it was back above 121 °C, he restarted the timer."},
+   {"q": "What will Siobhán do?", "o": ["Open a minor deviation in the morning.", "Reject the batch of medium.", "Inoculate the fermenter immediately."], "a": 0, "e": "A minor deviation will be opened and the steam supply investigated."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "About … into the hold / the cycle, …", "example": "About twenty minutes into the hold, the steam pressure dropped."},
+  {"phrase": "That's the one that counts.", "example": "The bottom valve is our cold spot, so that's the probe that counts."},
+  {"phrase": "As soon as …, I …", "example": "As soon as the temperature was back above 121, I restarted the timer."},
+  {"phrase": "Don't … until …", "example": "Don't inoculate until the sterility hold is finished."},
+  {"phrase": "Keep an eye on …", "example": "Keep an eye on the vessel pressure while the medium is cooling."}
+ ],
+ "grammar": {
+  "title": "sequencing a procedure: first / then / after -ing / before -ing / once",
+  "blocks": [
+   {"h": "A. Opening, continuing and closing a sequence", "p": "Use <strong>first</strong> (or <em>first of all</em>) for the first step, <strong>then / next / after that</strong> for the middle steps and <strong>finally</strong> for the last step. <em>At the end</em> means at the final point of a period; <em>in the end</em> means 'after a long process or problem'. Neither of them introduces the last step of a list.", "wrong": "First, charge the vessel. Then, heat it up. At the end, cool it to 37 °C.", "right": "First, charge the vessel. Then heat it up. Finally, cool it to 37 °C.", "examples": ["First, the fermenter is charged with water and the dry ingredients.", "After that, antifoam is added and the agitator is started.", "Finally, the medium is cooled to the process temperature."]},
+   {"h": "B. before / after + -ing or + a full clause", "p": "After <strong>before</strong> and <strong>after</strong> you can use a verb in <strong>-ing</strong> (when the subject is the same) or a <strong>full clause</strong> with a subject and verb. Never use the infinitive with <em>to</em>.", "wrong": "Before to inoculate, check the sterility hold results.", "right": "Before inoculating, check the sterility hold results.", "examples": ["After cooling the medium, add the glucose aseptically.", "After the medium has cooled, the glucose is added aseptically.", "Before starting the heat-up, check that the inlet filter is in place."]},
+   {"h": "C. once / as soon as / until / when + present tense", "p": "In time clauses about the future or about a routine, use the <strong>present simple</strong> or <strong>present perfect</strong>, not <em>will</em>. <strong>Once</strong> and <strong>as soon as</strong> mean 'immediately after'; <strong>until</strong> means 'up to the moment when'.", "wrong": "The hold time starts once every probe will reach 121 °C.", "right": "The hold time starts once every probe has reached 121 °C.", "examples": ["As soon as the temperature drops below the setpoint, the hold timer restarts.", "Keep the cold water running until the medium reaches 37 °C.", "Once the sterility hold is finished, QA releases the vessel for inoculation."]},
+   {"h": "D. while vs during", "p": "<strong>While</strong> is followed by a clause (subject + verb) or by an -ing form. <strong>During</strong> is followed by a noun. Both describe something happening at the same time as another step.", "wrong": "During the medium is cooling, keep the vessel under positive pressure.", "right": "While the medium is cooling, keep the vessel under positive pressure.", "examples": ["During the cool-down phase, sterile air keeps the pressure positive.", "While heating up, the agitator runs at low speed.", "The steam pressure dropped during the hold."]}
+  ],
+  "quiz": [
+   {"q": "Which word best introduces the last step of an SOP list?", "o": ["Finally", "At the end", "In the end"], "a": 0, "e": "Finally introduces the last step; in the end means 'after a long process or problem'."},
+   {"q": "___ the medium, add the glucose solution aseptically.", "o": ["After cooling", "After to cool", "After cool"], "a": 0, "e": "after + -ing form."},
+   {"q": "The hold time starts once every probe ___ the setpoint.", "o": ["has reached", "will reach", "will have reached"], "a": 0, "e": "No will after once in a time clause: present perfect or present simple."},
+   {"q": "Keep the cold water running ___ the medium reaches 37 °C.", "o": ["until", "by", "while"], "a": 0, "e": "until = up to the moment when."},
+   {"q": "___ the cool-down phase, the vessel must stay under positive pressure.", "o": ["During", "While", "Once"], "a": 0, "e": "during + noun (the cool-down phase)."},
+   {"q": "Which sentence is correct?", "o": ["Before starting the heat-up, check the inlet filter.", "Before to start the heat-up, check the inlet filter.", "Before start the heat-up, check the inlet filter."], "a": 0, "e": "before + -ing form, never before + to-infinitive."}
+  ]
+ },
+ "writing": {
+  "situation": "A new night-shift operator will prepare fermenter F-301 for inoculation for the first time. The medium has already been sterilised in situ, but the steps after the hold are not clearly written in your area's SOP.",
+  "task": "Write 100–150 words: section 6 of the SOP, \"From end of hold to inoculation\", with 6–8 numbered steps. Include the cool-down, positive pressure, the aseptic addition of the separately sterilised glucose, the sterility hold and the decision to inoculate. Use at least four sequencing structures (first, once, as soon as, until, before / after -ing, while, during) and five words from today's vocabulary. Keep one style (imperative or passive) in all the steps.",
+  "checklist": ["A short title and purpose line", "6–8 numbered steps in a logical order", "At least four sequencing structures (once, until, after -ing…)", "No <em>will</em> after once / as soon as / until", "At least five words from the vocabulary", "One style only: imperative or passive", "A clear condition for inoculation (Do not inoculate until…)"],
+  "placeholder": "6. From end of hold to inoculation\nPurpose: … \n6.1 As soon as the hold time is complete, …",
+  "model": ["6. From end of hold to inoculation", "Purpose: to cool the sterile medium and prepare F-301 for inoculation without contamination.", "6.1 As soon as the hold time is complete, close the steam supply and start cold water in the jacket.", "6.2 While the medium is cooling, open the sterile air supply to keep the vessel under positive pressure.", "6.3 Keep cooling until the medium reaches 37 °C.", "6.4 Once the temperature is stable, add the separately sterilised glucose through the aseptic addition line.", "6.5 After adding the glucose, start aeration and agitation at the sterility hold settings.", "6.6 During the twelve-hour sterility hold, check DO, pH and off-gas every two hours.", "6.7 Do not inoculate until the sterility hold is finished and QA has approved the trends.", "Prepared by: Cristian"]
+ },
+ "speaking": {
+  "prompt": "A new graduate engineer asks you why the medium for a 2,300-litre fermenter is not simply sterilised for longer to be safe. Explain in about one minute.",
+  "tips": ["Start with the main idea: more heat is not always better.", "Mention lethality during heat-up and cool-down, not only the hold.", "Give one example of heat damage (the Maillard reaction).", "Use at least three sequencing words: <em>first, once, after -ing, until</em>.", "Finish with a conclusion: <em>So the goal is…</em>"],
+  "model": ["Longer isn't automatically safer, because a big vessel heats up and cools down slowly, so a lot of lethality is delivered before and after the hold.", "If we heated the glucose with the peptones, the Maillard reaction would brown the medium and destroy nutrients, so we sterilise it separately and add it after cooling.", "Once the hold is finished, we keep the vessel under positive pressure until it reaches process temperature, and then we run a sterility hold.", "So the goal is enough lethality at the cold spot, not the maximum possible heat."]
+ },
+ "key_lesson": "In a procedure, put every step in a clear order: first, then, finally; before / after + -ing; and never will after once, as soon as or until."
+}
