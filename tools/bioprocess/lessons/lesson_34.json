@@ -1,0 +1,119 @@
+{
+ "num": 34,
+ "date": "21 December 2026",
+ "area": "Upstream · Inoculum",
+ "title": "A Microbial Seed Train: from One Vial to 2,300 Litres on Time",
+ "subtitle": "Describe how a bacterial culture is revived, grown and transferred, explain transfer criteria and go/no-go decisions, and report a night shift clearly with the present perfect and the past simple.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe the stages of a microbial seed train, from reviving a vial to the transfer into the production fermenter.",
+  "Choose between the <strong>present perfect</strong> and the <strong>past simple</strong> to report status and events in a shift report.",
+  "Understand a handover conversation about a suspected contamination in a seed flask.",
+  "Write a short shift handover note: status first, then the timeline, then the open actions."
+ ],
+ "vocab": [
+  {"term": "revive a culture", "ipa": "rɪˈvaɪv ə ˈkʌltʃə", "meaning": "Bring frozen or dried cells back to active growth in fresh medium.", "example": "The vial from the working cell bank was revived in a baffled flask."},
+  {"term": "baffled flask", "ipa": "ˈbæfld flɑːsk", "meaning": "A shake flask with indentations in the glass that improve mixing and oxygen transfer.", "example": "We use baffled flasks because the strain needs a lot of oxygen."},
+  {"term": "orbital shaker", "ipa": "ˈɔːbɪtl ˈʃeɪkə", "meaning": "A machine that moves flasks in a circle at a controlled speed and temperature.", "example": "The flasks have been on the orbital shaker for ten hours."},
+  {"term": "lag phase", "ipa": "læɡ feɪz", "meaning": "The first period after inoculation, when cells adapt and grow very little.", "example": "The lag phase lasted much longer than usual."},
+  {"term": "exponential phase", "ipa": "ˌekspəˈnenʃl feɪz", "meaning": "The period of fastest growth, when the cell number doubles at a regular rate.", "example": "The seed must be transferred while it is still in the exponential phase."},
+  {"term": "seed fermenter", "ipa": "siːd fəˈmentə", "meaning": "A smaller vessel that produces the inoculum for the production fermenter.", "example": "The seed fermenter was inoculated at half past one."},
+  {"term": "inoculum volume", "ipa": "ɪˈnɒkjələm ˈvɒljuːm", "meaning": "The amount of seed culture added to a vessel, often given as a percentage of its working volume.", "example": "An inoculum volume of a few per cent gives a short lag phase."},
+  {"term": "transfer line", "ipa": "ˈtrænsfɜː laɪn", "meaning": "The sterilised pipe through which the seed is pushed into the next vessel.", "example": "The transfer line must be steamed before every transfer."},
+  {"term": "purity check", "ipa": "ˈpjʊərəti tʃek", "meaning": "A quick test, such as a Gram stain or microscopy, to confirm that only the production strain is present.", "example": "The purity check showed only Gram-positive rods."},
+  {"term": "sporulation", "ipa": "ˌspɒrjʊˈleɪʃn", "meaning": "The process in which some bacteria, such as Bacillus, form resistant spores when conditions get worse.", "example": "If the seed waits too long, sporulation begins."},
+  {"term": "seed age", "ipa": "siːd eɪdʒ", "meaning": "The time since a seed culture was inoculated; procedures usually give a maximum.", "example": "We can extend the seed age only within the limit in the procedure."},
+  {"term": "go/no-go decision", "ipa": "ˌɡəʊ ˌnəʊ ˈɡəʊ dɪˈsɪʒn", "meaning": "A decision to continue or to stop, based on clear criteria.", "example": "The supervisor made the go/no-go decision at three in the morning."}
+ ],
+ "vocab_quiz": [
+  {"q": "The first period after inoculation, when the cells are adapting and growing very little, is the…", "o": ["lag phase", "exponential phase", "sporulation"], "a": 0, "e": "In the lag phase the cells adapt to the new medium."},
+  {"q": "With a Bacillus strain, if the seed is left too long, ___ can begin.", "o": ["sporulation", "the lag phase", "the purity check"], "a": 0, "e": "Bacillus forms spores when nutrients run low."},
+  {"q": "A Gram stain done before a transfer to confirm that only the production strain is present is a…", "o": ["purity check", "go/no-go decision", "transfer line"], "a": 0, "e": "A purity check confirms the culture is not contaminated."},
+  {"q": "The seed is pushed into the production fermenter through the sterilised…", "o": ["transfer line", "orbital shaker", "baffled flask"], "a": 0, "e": "The transfer line connects the two vessels."},
+  {"q": "The vial is taken out of the freezer and the culture is ___ in fresh medium.", "o": ["revived", "transferred", "sporulated"], "a": 0, "e": "revive a culture = bring it back to active growth."},
+  {"q": "The procedure gives a maximum ___, so we can't wait for ever.", "o": ["seed age", "inoculum volume", "baffled flask"], "a": 0, "e": "Seed age = time since inoculation of the seed."}
+ ],
+ "reading": {
+  "title": "The Seed That Took Its Time",
+  "words": 355,
+  "paras": [
+   "At a biostimulant plant near Shannon, every production batch starts with a single cryovial. The product is a <em>Bacillus</em> strain that protects plant roots, and the 2,300-litre production fermenter cannot start until the seed train has delivered a healthy, pure and active inoculum. The plant works to a tight weekly plan, so a late seed affects everything that comes after it.",
+   "The seed train has three steps. A vial from the working cell bank is revived in a baffled flask and grown on an orbital shaker. The flask culture is then transferred to the 100-litre seed fermenter. When the seed meets its transfer criteria, about eighty litres are pushed through a steam-sterilised transfer line into the production vessel.",
+   "The transfer criteria are simple but strict. The optical density must be inside the validated window, the purity check must show only Gram-positive rods, and the culture must still be in the exponential phase. With a spore-former, timing matters: if the seed is left too long, sporulation begins and the production batch starts with cells that are no longer growing actively.",
+   "Last month, the team had a seed that took its time. The flask had grown normally, but in the seed fermenter the lag phase lasted almost four hours longer than usual. At three in the morning, the optical density was still well below the window, and the night supervisor had to make a go/no-go decision.",
+   "She decided not to transfer. Instead, she checked the batch record and found that a new lot of yeast extract had been used in the seed medium. She informed QA, took an extra sample for a purity check and extended the seed age, but only within the limit allowed by the procedure.",
+   "By seven o'clock the culture had reached the window, the dissolved oxygen was falling steadily, and no spores were visible under the microscope. The transfer went ahead, and the production batch finished within specification.",
+   "At the morning meeting, the supervisor summarised her night in two sentences: <strong>\"The seed has reached the window and it has been transferred. The lag phase was longer because we used a new lot of yeast extract, and QA has opened an investigation.\"</strong> Her manager did not need to ask a single question."
+  ],
+  "quote": "A late seed costs you hours; a bad seed costs you the batch.",
+  "questions": [
+   {"q": "Why is a late seed a problem for this plant?", "o": ["It delays everything that comes after it in the weekly plan.", "It always produces a contaminated batch.", "It means a new cryovial must be used."], "a": 0, "e": "The plant works to a tight weekly plan."},
+   {"q": "Why must a Bacillus seed be transferred during the exponential phase?", "o": ["Because if it waits too long, sporulation begins.", "Because the transfer line cools down.", "Because the optical density cannot be measured later."], "a": 0, "e": "Late seeds start to form spores and stop growing actively."},
+   {"q": "What did the supervisor find in the batch record?", "o": ["A new lot of yeast extract had been used in the seed medium.", "The flask had been contaminated.", "The shaker had stopped during the night."], "a": 0, "e": "The new lot is the likely reason for the long lag phase."},
+   {"q": "What did she do at three in the morning?", "o": ["She delayed the transfer and took an extra purity sample.", "She transferred the seed immediately.", "She threw away the seed and started again."], "a": 0, "e": "She made a 'no-go' decision and extended the seed age within the procedure."}
+  ]
+ },
+ "listening": {
+  "title": "Cocci in flask B",
+  "intro": "It is seven in the morning. Ciarán, the night supervisor, is handing over to Niamh, the day supervisor. Paul from the QC lab joins them. Listen to their conversation about the seed train for fermenter F-230.",
+  "lines": [
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Morning, Ciarán. You look tired. How did the night go?"},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "Busy, but we're in a good position now. The main news is that S-100 has been running since half past one, and it's growing well."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Great. Did you use both flasks?"},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "No, only flask A. Flask B had a lower OD, and when I did the Gram stain, I saw a few cocci among the rods."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Cocci? That's not our strain. What did you do with it?"},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "I didn't use it, obviously. I photographed the slide, kept a sample in the fridge for QC, and the rest went to the kill tank."},
+   {"spk": "Paul", "voice": "bm_george", "text": "I've just picked up that sample. We'll streak it this morning and try to identify the organism."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Thanks, Paul. Has anyone opened a deviation yet?"},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "Yes, I opened it at three. The number is in the handover sheet."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Good. And the production fermenter?"},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "F-230 was sterilised yesterday evening, and it's been on sterility hold since ten. The pressure has been stable. One thing, though: maintenance replaced a gasket on the transfer line at five, and the line hasn't been steamed since then."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "So we need to steam it again before the transfer. When do you expect the seed to be ready?"},
+   {"spk": "Ciarán", "voice": "bm_lewis", "text": "If the growth rate stays the same, around one o'clock this afternoon."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "OK. I'll book the steaming for eleven. Now go home and get some sleep."}
+  ],
+  "questions": [
+   {"q": "Why wasn't flask B used?", "o": ["Its Gram stain showed some cocci, so it might be contaminated.", "It had a higher OD than flask A.", "It was broken on the shaker."], "a": 0, "e": "Cocci are not the production strain, which is a rod."},
+   {"q": "When was the seed fermenter S-100 started?", "o": ["At half past one.", "At three o'clock.", "At ten o'clock last night."], "a": 0, "e": "S-100 has been running since half past one."},
+   {"q": "What must be done before the transfer?", "o": ["The transfer line must be steamed again because a gasket was replaced.", "F-230 must be sterilised again.", "QC must identify the organism from flask B."], "a": 0, "e": "The line hasn't been steamed since the gasket was replaced at five."},
+   {"q": "When do they expect the seed to be ready?", "o": ["Around one o'clock in the afternoon.", "At eleven o'clock.", "At five o'clock."], "a": 0, "e": "Eleven is the time for the steaming, not the transfer."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "The main news is that…", "example": "The main news is that the seed has reached the transfer window."},
+  {"phrase": "…has been running / has been on hold since…", "example": "F-230 has been on sterility hold since ten o'clock last night."},
+  {"phrase": "So far, … hasn't … yet.", "example": "So far, the optical density hasn't reached the window yet, but it's rising steadily."},
+  {"phrase": "We're in a good position to…", "example": "We're in a good position to transfer before lunch."},
+  {"phrase": "One thing, though: …", "example": "One thing, though: the transfer line hasn't been steamed since the repair."}
+ ],
+ "grammar": {
+  "title": "present perfect vs past simple in shift reports",
+  "blocks": [
+   {"h": "A. The present perfect: the news and the status now", "p": "Use <strong>have/has + past participle</strong> when the result matters <strong>now</strong> and you don't say when it happened. Typical words: <em>already, yet, just, so far</em>. In Spanish we often say <em>hasta ahora no llega</em>, but in English we need the present perfect.", "wrong": "Until now, the OD doesn't reach the window.", "right": "So far, the OD hasn't reached the window.", "examples": ["The seed has reached the transfer window.", "QC has just picked up the sample from flask B.", "We haven't steamed the transfer line yet."]},
+   {"h": "B. The past simple: the story with a finished time", "p": "Use the <strong>past simple</strong> for actions at a finished time: <em>at 3 a.m., last night, yesterday evening, two hours ago, when…</em>. Never use the present perfect with a finished time expression.", "wrong": "I have opened the deviation at three o'clock.", "right": "I opened the deviation at three o'clock.", "examples": ["Flask B showed a few cocci in the Gram stain.", "F-230 was sterilised yesterday evening.", "Maintenance replaced a gasket two hours ago."]},
+   {"h": "C. since and for: a situation that started and continues", "p": "For a state that began in the past and is still true, use the <strong>present perfect</strong> (or the present perfect continuous for activities) with <strong>since</strong> (a point in time) or <strong>for</strong> (a period). Spanish speakers often use the present simple here: <em>está en espera desde las diez</em>.", "wrong": "F-230 is on sterility hold since ten o'clock.", "right": "F-230 has been on sterility hold since ten o'clock.", "examples": ["The pressure has been stable for nine hours.", "S-100 has been running since half past one."]},
+   {"h": "D. The handover pattern: news, story, next steps", "p": "Start with the <strong>headline in the present perfect</strong>, then give the <strong>details in the past simple</strong> with times, and finish with the <strong>open actions</strong> in the future. The same rule works in the passive: <em>has been transferred</em> (status) vs <em>was transferred at 07:10</em> (event).", "examples": ["Headline: the seed has reached the window and it has been transferred to F-230.", "Details: the lag phase lasted four hours longer because we used a new lot of yeast extract.", "Next steps: QA will review the deviation this afternoon."]}
+  ],
+  "quiz": [
+   {"q": "I ___ the deviation at 3 a.m. The number is in the handover sheet.", "o": ["opened", "have opened", "have been opening"], "a": 0, "e": "'At 3 a.m.' is a finished time: past simple."},
+   {"q": "F-230 ___ on sterility hold since ten o'clock last night.", "o": ["has been", "is", "was being"], "a": 0, "e": "since + a state that continues now: present perfect."},
+   {"q": "The transfer line ___ since the gasket was replaced.", "o": ["hasn't been steamed", "wasn't steamed", "isn't steamed"], "a": 0, "e": "since + still true now: present perfect passive."},
+   {"q": "Two hours ago, maintenance ___ a gasket on the transfer line.", "o": ["replaced", "have replaced", "has been replacing"], "a": 0, "e": "'Two hours ago' is a finished time: past simple."},
+   {"q": "Which sentence is the best headline at the start of a handover?", "o": ["The seed has reached the window and it has been transferred to F-230.", "The seed has reached the window yesterday at 07:10.", "The seed is in F-230 since this morning."], "a": 0, "e": "Headline = present perfect without a finished time. The others mix a finished time with the present perfect, or use the present simple with since."},
+   {"q": "\"When ___ the lag phase finish?\" \"At about six.\"", "o": ["did", "has", "has been"], "a": 0, "e": "A question with 'when' asks about a finished time: past simple."}
+  ]
+ },
+ "writing": {
+  "situation": "You are finishing a night shift. The 100-litre seed fermenter S-100 had a much longer lag phase than usual, and the transfer to the 2,300-litre fermenter F-230 hasn't taken place yet. The day supervisor arrives in ten minutes.",
+  "task": "Write a shift handover note of 100–150 words for the day supervisor. Start with the current status, then explain what happened during the night with times, and finish with the open actions. Use at least three present perfect forms, three past simple forms with a time expression, and four words from today's vocabulary.",
+  "checklist": ["A clear title (vessels, shift, date)", "Status first, in the present perfect (has reached / hasn't been…)", "The timeline in the past simple with times (at 04:00, two hours ago…)", "since or for for a situation that continues", "At least four words from the vocabulary", "Open actions with a time, and your name"],
+  "placeholder": "Handover – S-100 / F-230 – night shift. Status: S-100 hasn't reached the transfer window yet, so …",
+  "model": ["Handover – S-100 / F-230 – night shift, 21 December", "Status: S-100 hasn't reached the transfer window yet, so the transfer to F-230 hasn't taken place. F-230 has been on sterility hold since 22:00, and the pressure has been stable.", "What happened: I inoculated S-100 from flask A at 23:30. The lag phase lasted about three hours longer than usual. At 04:00 I checked the batch record and found that we had used a new lot of yeast extract. I informed QA at 04:30 and took an extra sample for a purity check. The Gram stain showed only Gram-positive rods and no spores.", "Open actions: take the next OD sample at 08:00 and make the go/no-go decision before the seed age limit at 12:00. Steam the transfer line before the transfer.", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Your manager phones you at 8 a.m. and asks: \"Is the seed ready? What happened last night?\" Answer in about one minute.",
+  "tips": ["Start with the status in the <strong>present perfect</strong> (has reached / hasn't reached yet).", "Give two or three facts with times in the <strong>past simple</strong>.", "Use <em>since</em> or <em>for</em> for something that continues now.", "Finish with the next step and a time: <em>We'll… at…</em>"],
+  "model": ["The seed hasn't reached the transfer window yet, but it has been growing steadily since about five o'clock.", "The lag phase was longer than usual because we used a new lot of yeast extract, and I informed QA at half past four.", "The purity check was clean: we saw only Gram-positive rods and no spores.", "We'll take the next sample at eight, and if the OD is inside the window, we'll transfer before midday."]
+ },
+ "key_lesson": "In a handover, give the news first with the present perfect (has reached, hasn't been steamed), then tell the story with the past simple and a time (at 3 a.m., two hours ago)."
+}
