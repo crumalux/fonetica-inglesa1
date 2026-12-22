@@ -1,0 +1,118 @@
+{
+ "num": 35,
+ "date": "22 December 2026",
+ "area": "Upstream · Process monitoring",
+ "title": "Too Many Alarms: Off-Gas, Foam and What Really Matters at Night",
+ "subtitle": "Learn to read off-gas and foam signals, talk through an alarm flood with colleagues, and write an alarm-response guide with zero and first conditionals.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Talk about off-gas data (OUR, CER, RQ), head pressure, foam and alarm priorities with precise vocabulary.",
+  "Use the <strong>zero conditional</strong> for how a process always behaves and the <strong>first conditional</strong> for likely situations and responses.",
+  "Follow a night-shift conversation about a foam event and a flood of alarms.",
+  "Write a short, clear alarm-response guide for operators."
+ ],
+ "vocab": [
+  {"term": "off-gas analyser", "ipa": "ˈɒf ɡæs ˈænəlaɪzə", "meaning": "An instrument that measures oxygen and carbon dioxide in the gas leaving the fermenter.", "example": "The off-gas analyser showed that the culture was breathing faster than expected."},
+  {"term": "oxygen uptake rate (OUR)", "ipa": "ˈɒksɪdʒən ˈʌpteɪk reɪt", "meaning": "How much oxygen the culture consumes per litre per hour.", "example": "The oxygen uptake rate doubled between hour eight and hour twelve."},
+  {"term": "carbon dioxide evolution rate (CER)", "ipa": "ˈkɑːbən daɪˈɒksaɪd ˌiːvəˈluːʃn reɪt", "meaning": "How much carbon dioxide the culture produces per litre per hour.", "example": "If the carbon dioxide evolution rate falls suddenly, check the feed first."},
+  {"term": "respiratory quotient (RQ)", "ipa": "rɪˈspɪrətri ˈkwəʊʃnt", "meaning": "The ratio of CO₂ produced to O₂ consumed (CER divided by OUR).", "example": "A rising respiratory quotient can be an early sign of oxygen limitation."},
+  {"term": "head pressure", "ipa": "hed ˈpreʃə", "meaning": "The gas pressure in the space above the liquid in the vessel.", "example": "We keep a small head pressure so that air from the room cannot get in."},
+  {"term": "foam probe", "ipa": "fəʊm prəʊb", "meaning": "A sensor near the top of the vessel that detects foam when it touches it.", "example": "When the foam probe makes contact, the system adds a shot of antifoam."},
+  {"term": "wetted filter", "ipa": "ˈwetɪd ˈfɪltə", "meaning": "An exhaust filter that has become wet, usually with foam, so gas cannot pass easily.", "example": "A wetted filter can cause the head pressure to rise quickly."},
+  {"term": "alarm priority", "ipa": "əˈlɑːm praɪˈɒrəti", "meaning": "How urgent an alarm is: for example low, medium, high or critical.", "example": "The temperature alarm has a higher alarm priority than the sampling reminder."},
+  {"term": "alarm flood", "ipa": "əˈlɑːm flʌd", "meaning": "A situation where too many alarms appear in a short time for one person to manage.", "example": "During the alarm flood, the important alarm was hidden on page three."},
+  {"term": "interlock", "ipa": "ˈɪntəlɒk", "meaning": "An automatic action that stops or blocks equipment to keep the process safe.", "example": "The interlock stops the feed pump if the temperature reaches the high-high limit."},
+  {"term": "jacket temperature", "ipa": "ˈdʒækɪt ˈtemprətʃə", "meaning": "The temperature of the water in the outer wall of the vessel, used for heating or cooling.", "example": "The jacket temperature dropped because the controller was asking for more cooling."},
+  {"term": "alarm rationalisation", "ipa": "əˈlɑːm ˌræʃnəlaɪˈzeɪʃn", "meaning": "A review that decides which alarms are needed, their limits, priorities and responses.", "example": "After the alarm rationalisation, we removed forty alarms that nobody used."}
+ ],
+ "vocab_quiz": [
+  {"q": "CER divided by OUR gives the…", "o": ["respiratory quotient", "head pressure", "alarm priority"], "a": 0, "e": "RQ = CO₂ produced ÷ O₂ consumed."},
+  {"q": "Fifty alarms in five minutes on one screen is an…", "o": ["alarm flood", "interlock", "alarm rationalisation"], "a": 0, "e": "An alarm flood is too many alarms for one operator to handle."},
+  {"q": "Foam reached the exhaust line and now the gas cannot pass easily. We probably have a…", "o": ["wetted filter", "foam probe", "jacket temperature"], "a": 0, "e": "A wetted filter blocks the gas flow and the head pressure rises."},
+  {"q": "The feed pump stopped automatically when the temperature hit the high-high limit. That was the…", "o": ["interlock", "off-gas analyser", "respiratory quotient"], "a": 0, "e": "An interlock acts automatically to keep the process safe."},
+  {"q": "The instrument that measures O₂ and CO₂ in the exhaust gas is the…", "o": ["off-gas analyser", "foam probe", "jacket"], "a": 0, "e": "The off-gas analyser gives OUR, CER and RQ."},
+  {"q": "A review of which alarms we need, with their limits and responses, is called…", "o": ["alarm rationalisation", "an alarm flood", "a wetted filter"], "a": 0, "e": "Rationalisation decides which alarms stay and why."}
+ ],
+ "reading": {
+  "title": "Three Hundred Alarms and One That Mattered",
+  "words": 360,
+  "paras": [
+   "At a fermentation plant near Shannon, in the west of Ireland, the night shift runs four production vessels with two operators. For years the control system was set up in a simple way: if a value could go wrong, it had an alarm. The result was a screen that was rarely quiet.",
+   "The problem became clear one night in February. A 2,300-litre <em>Bacillus</em> fermentation started to foam heavily after a feed increase. The foam probe triggered antifoam additions, but the foam kept rising and eventually reached the exhaust line. The exhaust filter became wet, the head pressure climbed, and the air flow controller could no longer deliver the setpoint.",
+   "Within ten minutes, the operators saw more than three hundred alarms across the four vessels. Many of them were low-priority messages, such as sampling reminders and small temperature deviations that corrected themselves. The high-pressure alarm on the foaming vessel was there, but it was hidden among the others.",
+   "Fortunately, the pressure interlock worked and closed the air inlet before any damage was done. However, the batch was lost, and the investigation asked an uncomfortable question: if an alarm does not lead to a clear action, why does it exist?",
+   "The site started an alarm rationalisation project. Every alarm was reviewed by a team of operators, engineers and QA. Each one had to have a cause, a consequence, a priority and a written response. About a third of the alarms were removed, and many others were moved to an information list that does not interrupt the operator.",
+   "The team also made more use of the off-gas analyser. When the oxygen uptake rate and the respiratory quotient change suddenly, the culture is usually telling the operators something before pH or dissolved oxygen alarms appear. A small change in RQ is now trended, not alarmed.",
+   "Six months later, the average night shift has fewer than twenty alarms. As one of the operators explained, <strong>\"Now, when something sounds, I know it's real, and I know what to do.\"</strong>",
+   "The lesson is simple but often forgotten: an alarm system is not a list of everything that can go wrong. It is a tool to tell a person what to do next."
+  ],
+  "quote": "If an alarm does not lead to a clear action, why does it exist?",
+  "questions": [
+   {"q": "What started the chain of events on the night in February?", "o": ["Heavy foaming after a feed increase.", "A failure of the off-gas analyser.", "A power cut in the plant."], "a": 0, "e": "The vessel started to foam heavily after the feed was increased."},
+   {"q": "Why did the head pressure rise?", "o": ["The exhaust filter became wet with foam.", "The operators closed the air inlet by mistake.", "The antifoam pump failed completely."], "a": 0, "e": "Foam reached the exhaust line and wetted the filter."},
+   {"q": "Why didn't the operators react quickly to the high-pressure alarm?", "o": ["It was hidden among hundreds of less important alarms.", "It was not configured in the system.", "They were working on another site."], "a": 0, "e": "The important alarm was lost in the alarm flood."},
+   {"q": "What happens now with small changes in RQ?", "o": ["They are trended but do not create an alarm.", "They stop the fermentation automatically.", "They are sent directly to QA."], "a": 0, "e": "\"A small change in RQ is now trended, not alarmed.\""}
+  ]
+ },
+ "listening": {
+  "title": "Foam on F-302",
+  "intro": "It is 2 a.m. Tomasz, an operator, calls Niamh, the shift supervisor, to the control room. Later, Ruth, the process engineer on call, joins them by phone.",
+  "lines": [
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "Niamh, can you have a look? F-302 has had four antifoam shots in the last twenty minutes, and the foam probe is still in contact."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Four? Normally it's one an hour at this stage. What's the head pressure doing?"},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "It's creeping up. It was point five bar, now it's nearly point seven. And I've got about thirty alarms on the other vessels as well."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Leave the low-priority ones for now. If the pressure reaches the high limit, the interlock will close the air, and we'll lose oxygen in the middle of the growth phase. Let's call Ruth."},
+   {"spk": "Ruth", "voice": "bf_emma", "text": "Hi, both. I can see the trends from home. The OUR jumped when the feed rate went up at midnight, and the RQ has gone from one point zero to one point three."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "So the culture is short of oxygen?"},
+   {"spk": "Ruth", "voice": "bf_emma", "text": "Possibly, yes. If the RQ stays above one point two, the cells usually start making by-products, and that makes the foam worse. Can you reduce the feed back to the previous rate?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "We can, but the batch record says any change to the feed profile needs approval."},
+   {"spk": "Ruth", "voice": "bf_emma", "text": "Understood. I'm approving it now as the engineer on call, and I'll email QA so it's documented. If the foam doesn't go down within thirty minutes, ring me again."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "OK. I'm reducing the feed now. The pressure has stopped rising."},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Good. Tomasz, please write the times in the batch record while they're fresh. And tomorrow we should ask why we get so many alarms that nobody acts on."},
+   {"spk": "Ruth", "voice": "bf_emma", "text": "Agreed. Put it on the agenda for the morning meeting. Thanks, both of you."}
+  ],
+  "questions": [
+   {"q": "How many antifoam shots does F-302 normally need at this stage?", "o": ["About one an hour.", "Four every twenty minutes.", "None at all."], "a": 0, "e": "Niamh says it's normally one an hour."},
+   {"q": "What does Niamh fear will happen if the head pressure reaches the high limit?", "o": ["The interlock will close the air supply.", "The antifoam tank will be empty.", "The feed pump will speed up."], "a": 0, "e": "The interlock closes the air and the culture loses oxygen."},
+   {"q": "What change did Ruth see in the RQ?", "o": ["It went from 1.0 to 1.3.", "It went from 1.3 to 1.0.", "It stayed at 0.7."], "a": 0, "e": "Ruth says the RQ has gone from one point zero to one point three."},
+   {"q": "Why can't the operators change the feed rate on their own?", "o": ["The batch record requires approval for changes to the feed profile.", "The pump is controlled by QA.", "The feed tank is locked at night."], "a": 0, "e": "Any change to the feed profile needs approval, so Ruth approves it and informs QA."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "It's creeping up / It's levelling off.", "example": "The head pressure is creeping up, but the temperature is levelling off."},
+  {"phrase": "Leave … for now and focus on …", "example": "Leave the low-priority alarms for now and focus on F-302."},
+  {"phrase": "If it doesn't …, ring me again.", "example": "If the foam doesn't go down within thirty minutes, ring me again."},
+  {"phrase": "…while it's fresh", "example": "Please write the times in the batch record while they're fresh."},
+  {"phrase": "Put it on the agenda for…", "example": "Let's put the nuisance alarms on the agenda for the morning meeting."}
+ ],
+ "grammar": {
+  "title": "zero and first conditionals for alarm responses",
+  "blocks": [
+   {"h": "A. Zero conditional: how the process always works", "p": "Use <strong>if / when + present simple, present simple</strong> for facts and rules that are always true in your process. <em>If</em> and <em>when</em> mean almost the same here.", "wrong": "If the foam touches the probe, the system will always add antifoam.", "right": "If the foam touches the probe, the system adds antifoam.", "examples": ["When the feed rate increases, the oxygen uptake rate rises.", "If the exhaust filter gets wet, the head pressure goes up."]},
+   {"h": "B. First conditional: a likely situation and its result", "p": "Use <strong>if + present simple, will / won't + verb</strong> for a real possibility in the near future. Never use <em>will</em> in the <em>if</em> part.", "wrong": "If the pressure will reach the high limit, the interlock closes the air.", "right": "If the pressure reaches the high limit, the interlock will close the air.", "examples": ["If we don't reduce the feed, the foam will get worse.", "If the RQ stays high, we'll call the engineer on call."]},
+   {"h": "C. Responses: if + imperative, and unless", "p": "In an alarm guide, the result is often an <strong>instruction</strong>: <em>if + present, imperative</em>. <strong>Unless</strong> means <em>if … not</em> (Spanish: <em>a menos que</em>). Don't use a negative after <em>unless</em> to mean 'if not'.", "wrong": "Unless the foam doesn't go down, call the supervisor.", "right": "If the foam doesn't go down, call the supervisor. / Unless the foam goes down, call the supervisor.", "examples": ["If the high-pressure alarm sounds, check the exhaust filter first.", "Don't change the feed rate unless the engineer on call approves it."]},
+   {"h": "D. Other useful links: as soon as, until, provided that", "p": "After <strong>as soon as, until, before, after</strong> and <strong>provided that</strong> (= only if), use the <strong>present simple</strong> for the future, just like after <em>if</em>.", "wrong": "Keep the feed at the lower rate until the RQ will return to normal.", "right": "Keep the feed at the lower rate until the RQ returns to normal.", "examples": ["Call QA as soon as the interlock activates.", "You can acknowledge the alarm provided that you record the action in the batch record."]}
+  ],
+  "quiz": [
+   {"q": "When the culture grows faster, it ___ more oxygen. (always true)", "o": ["consumes", "will consume", "would consume"], "a": 0, "e": "Zero conditional: present simple in both parts for a general fact."},
+   {"q": "If the head pressure ___ the high limit, the interlock will close the air inlet.", "o": ["reaches", "will reach", "reached"], "a": 0, "e": "First conditional: present simple after if, never will."},
+   {"q": "If we don't reduce the feed, the foam ___ worse.", "o": ["will get", "gets", "is getting"], "a": 0, "e": "First conditional: a likely future result uses will."},
+   {"q": "Choose the correct instruction for an alarm guide.", "o": ["If the foam probe stays in contact for ten minutes, call the supervisor.", "If the foam probe will stay in contact for ten minutes, call the supervisor.", "If the foam probe stays in contact for ten minutes, you would call the supervisor."], "a": 0, "e": "if + present simple, then an imperative."},
+   {"q": "Don't acknowledge the alarm ___ you know its cause.", "o": ["unless", "if", "as soon as"], "a": 0, "e": "unless = if … not: don't acknowledge it if you don't know the cause."},
+   {"q": "Keep the vessel on manual control until the engineer ___.", "o": ["arrives", "will arrive", "would arrive"], "a": 0, "e": "After until, use the present simple for the future."}
+  ]
+ },
+ "writing": {
+  "situation": "After a night with heavy foaming on fermenter F-302, your manager asks you to prepare a short guide for operators: what to do when the foam alarm or the high head-pressure alarm appears.",
+  "task": "Write 100–150 words: an alarm-response guide for operators covering the foam alarm and the high head-pressure alarm. Explain what usually causes them, what to check first, what to do, and when to call the supervisor. Use at least two zero conditionals, three first conditionals or 'if + imperative' sentences, one 'unless', and four words from today's vocabulary.",
+  "checklist": ["A short title and one line on the purpose of the guide", "What the alarm means and its usual cause (zero conditional)", "Clear actions in order (if + imperative)", "What will happen if no action is taken (first conditional)", "At least one sentence with unless", "When to call the supervisor or the engineer on call", "At least four words from the vocabulary"],
+  "placeholder": "Alarm-response guide: foam and high head pressure on F-302\nThis guide explains what to do when… If the foam probe…",
+  "model": ["Alarm-response guide: foam and high head pressure (F-302)", "This guide tells operators what to do when the foam or high head-pressure alarm appears.", "Foam alarm: when the foam probe touches the foam, the system adds a shot of antifoam automatically. If the probe stays in contact after two shots, check the feed rate and the off-gas trends. If the respiratory quotient is rising, inform the engineer on call, because the culture may be short of oxygen. Do not add antifoam manually unless the supervisor approves it.", "High head-pressure alarm: if foam reaches the exhaust line, the filter gets wet and the head pressure rises. If the pressure keeps rising, the interlock will close the air inlet and the culture will lose oxygen. Call the supervisor immediately and record every action in the batch record.", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Your plant has too many nuisance alarms. In a meeting, explain the problem and propose an alarm rationalisation. Speak for about one minute.",
+  "tips": ["Start with the problem: too many alarms hide the important ones.", "Give one real example (foam, wetted filter, head pressure).", "Use at least one zero conditional and two first conditionals.", "Finish with a clear proposal: <em>I suggest that we…</em>"],
+  "model": ["At the moment, our operators see hundreds of alarms every night, and most of them don't need any action.", "When there are too many alarms, people stop reading them, and that's exactly what happened during the foam event on F-302.", "If we review every alarm with operators, engineers and QA, we'll remove the ones that nobody uses and we'll give a clear response to the rest.", "I suggest that we start with the four production vessels, and if it works, we'll extend it to the whole plant."]
+ },
+ "key_lesson": "For rules that are always true, use if/when + present, present (If the filter gets wet, the pressure rises). For a likely situation, use if + present, will or an imperative (If the pressure reaches the limit, the interlock will close the air) – and never put will after if, unless, until or as soon as."
+}
