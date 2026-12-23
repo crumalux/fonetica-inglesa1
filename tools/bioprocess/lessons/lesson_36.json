@@ -1,0 +1,143 @@
+{
+ "num": 36,
+ "date": "23 December 2026",
+ "area": "Upstream · Scale-up",
+ "title": "Where You Add the Base: Mixing Time and pH Gradients from 100 L to 2,300 L",
+ "subtitle": "Compare two scales with real data, explain why mixing gets slower in a big vessel, and recommend one option using comparatives and superlatives.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe mixing problems at large scale: tracer studies, addition points, stagnant zones and pH excursions.",
+  "Use <strong>comparatives and superlatives</strong> with numbers: <em>much longer, about 20% lower, twice as much power, the shortest of the options</em>.",
+  "Understand a meeting where three colleagues choose between two technical options.",
+  "Write a short email that compares two scales and recommends one option."
+ ],
+ "vocab": [
+  {"term": "engineering run", "ipa": "ˌendʒɪˈnɪərɪŋ rʌn", "meaning": "A trial batch in new equipment to test the process before GMP production.", "example": "The first engineering run in the new vessel finished on Monday."},
+  {"term": "tracer study", "ipa": "ˈtreɪsə ˈstʌdi", "meaning": "A test where a substance (for example salt) is added and followed to measure how fast a vessel mixes.", "example": "The tracer study showed a mixing time of about forty seconds."},
+  {"term": "conductivity probe", "ipa": "ˌkɒndʌkˈtɪvəti prəʊb", "meaning": "A sensor that measures how well a liquid conducts electricity; it detects a salt tracer.", "example": "Two conductivity probes were placed at the top and the bottom of the vessel."},
+  {"term": "addition point", "ipa": "əˈdɪʃn pɔɪnt", "meaning": "The place where acid, base, feed or antifoam enters the vessel.", "example": "We moved the base addition point closer to the lower impeller."},
+  {"term": "dip pipe", "ipa": "dɪp paɪp", "meaning": "A pipe that goes down into the liquid, so that an addition is made below the surface.", "example": "A longer dip pipe now delivers the base into the broth, not onto the surface."},
+  {"term": "impeller discharge zone", "ipa": "ɪmˈpelə ˈdɪstʃɑːdʒ zəʊn", "meaning": "The area near the impeller where the liquid moves fastest.", "example": "Additions into the impeller discharge zone are dispersed more quickly."},
+  {"term": "hydrofoil impeller", "ipa": "ˈhaɪdrəfɔɪl ɪmˈpelə", "meaning": "An impeller with shaped blades that moves a lot of liquid with relatively little power and shear.", "example": "Two hydrofoil impellers replaced the original turbines."},
+  {"term": "Rushton turbine", "ipa": "ˈrʌʃtən ˈtɜːbaɪn", "meaning": "A classic impeller with flat vertical blades on a disc; it gives high shear and good gas dispersion.", "example": "Rushton turbines are common in aerobic fermenters."},
+  {"term": "pH excursion", "ipa": "ˌpiː ˈeɪtʃ ɪkˈskɜːʃn", "meaning": "A short period when the pH moves outside its normal range.", "example": "Cells near the addition point suffered short pH excursions."},
+  {"term": "stagnant zone", "ipa": "ˈstæɡnənt zəʊn", "meaning": "An area in a vessel where the liquid hardly moves.", "example": "The tracer study revealed a stagnant zone near the top of the vessel."},
+  {"term": "nitrogen overlay", "ipa": "ˈnaɪtrədʒən ˈəʊvəleɪ", "meaning": "A slow flow of nitrogen in the headspace to keep air out of the vessel.", "example": "The anaerobic culture is grown under a light nitrogen overlay."},
+  {"term": "change control board", "ipa": "ˈtʃeɪndʒ kənˈtrəʊl bɔːd", "meaning": "The group that reviews and approves changes to GMP equipment or processes.", "example": "The change control board meets on Friday to approve the new impellers."}
+ ],
+ "vocab_quiz": [
+  {"q": "A test in which salt is added and followed with sensors to measure mixing is a…", "o": ["tracer study", "change control board", "nitrogen overlay"], "a": 0, "e": "A tracer study measures how quickly the vessel becomes uniform."},
+  {"q": "An area of the vessel where the liquid hardly moves is a…", "o": ["stagnant zone", "discharge zone", "dip pipe"], "a": 0, "e": "Stagnant = not moving."},
+  {"q": "Before GMP production, the new vessel was tested with an…", "o": ["engineering run", "addition point", "pH excursion"], "a": 0, "e": "An engineering run tests equipment and process before production."},
+  {"q": "The base is dispersed faster if it enters the vessel in the…", "o": ["impeller discharge zone", "headspace", "stagnant zone"], "a": 0, "e": "The liquid moves fastest near the impeller."},
+  {"q": "A short period when the pH goes outside its normal range is a…", "o": ["pH excursion", "tracer study", "Rushton turbine"], "a": 0, "e": "excursion = a short trip outside the range."},
+  {"q": "The group that must approve the new impellers is the…", "o": ["change control board", "conductivity probe", "engineering run"], "a": 0, "e": "Changes to GMP equipment go through change control."}
+ ],
+ "reading": {
+  "title": "A Perfect pH Trend in an Imperfect Vessel",
+  "words": 365,
+  "paras": [
+   "A dairy-ingredients company in County Cork produces a probiotic culture of <em>Lactobacillus</em> for yoghurt and supplement manufacturers. For three years the process has run in a 100-litre pilot fermenter. This winter, demand has grown so much that the culture must move to a 2,300-litre vessel, and the first engineering run has just finished.",
+   "Unlike an aerobic process, this fermentation needs no air. The vessel is not sparged; it is kept under a light nitrogen overlay, so oxygen transfer is not the problem. The challenge is pH. As the bacteria grow, they produce lactic acid, and the controller adds sodium hydroxide to keep the pH close to its set point.",
+   "In the small fermenter, every drop of base is dispersed almost immediately. A tracer study with conductivity probes showed a mixing time of about eight seconds. In the large vessel, with the original Rushton turbines, the same test gave roughly forty seconds, five times longer. The base was added at the surface, the point furthest from the impellers.",
+   "The result was a pH gradient. Close to the addition point, the culture was briefly exposed to a much higher pH than the rest of the broth. The final viable count was about twenty per cent lower than at pilot scale, although the average pH trend looked perfect on the SCADA screen.",
+   "The team compared two corrections. The first was simply to run the agitator faster. This gave a shorter mixing time, but it needed considerably more power and increased the shear on the cells. The second was to install two hydrofoil impellers and to move the addition point, with a longer dip pipe, into the impeller discharge zone, where the liquid moves fastest.",
+   "A second tracer study with the new configuration gave a mixing time of about twenty-five seconds. It is still not as short as at pilot scale, but it was the shortest of the options tested at the same power, and the stagnant zone near the top of the vessel disappeared. The team chose the second option.",
+   "\"The average pH told us nothing,\" said the process engineer. \"What matters is the pH the cells actually see.\" <strong>At large scale, the important question is not only how fast the vessel mixes, but where you add things.</strong>"
+  ],
+  "quote": "A perfect pH trend can hide an imperfect vessel.",
+  "questions": [
+   {"q": "Why is oxygen transfer not the main problem in this process?", "o": ["The culture needs no air and grows under nitrogen.", "The new vessel has a very powerful agitator.", "The bacteria produce their own oxygen."], "a": 0, "e": "It is an anaerobic process with a nitrogen overlay."},
+   {"q": "How did the mixing time at 2,300 L with the original turbines compare with the pilot scale?", "o": ["It was about five times longer.", "It was about twice as long.", "It was about the same."], "a": 0, "e": "About 40 seconds compared with about 8 seconds."},
+   {"q": "Why did the SCADA screen not show the problem?", "o": ["It showed the average pH, not the local high-pH zones.", "The pH probe was out of calibration.", "The base pump stopped during the run."], "a": 0, "e": "The average looked perfect, but cells near the addition point saw a higher pH."},
+   {"q": "Why did the team not choose the faster agitator?", "o": ["It needed more power and increased shear.", "It made the mixing time longer.", "It required a completely new vessel."], "a": 0, "e": "Faster mixing, but at the cost of power and shear."}
+  ]
+ },
+ "listening": {
+  "title": "Choosing an option before change control",
+  "intro": "Niamh (process engineer), Tom (production manager) and Clara (QC microbiologist) are deciding how to fix the mixing problem in fermenter F-23. Listen to their meeting.",
+  "lines": [
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Right, Niamh, we need a decision on F-23 before the change control board meets on Friday. Where are we?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "We've got the tracer data now. With the two hydrofoils, the mixing time is about twenty-five seconds, compared with forty with the old Rushton turbines."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "And the faster agitator? That would be cheaper, wouldn't it?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Cheaper to install, yes, but not cheaper to run. To get a similar mixing time, we'd need nearly twice as much power, and the shear would be much higher."},
+   {"spk": "Clara", "voice": "bf_emma", "text": "That worries me. This strain is more sensitive to shear than most of the cultures we make here."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Fair enough. Clara, what did the viable counts show?"},
+   {"spk": "Clara", "voice": "bf_emma", "text": "In the first engineering run, the count was about twenty per cent lower than at pilot scale. In the second run, with the base going into the discharge zone, the loss was only around five per cent."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "So the new addition point is the most important change?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "I'd say so. The impellers help, but moving the dip pipe made the biggest difference. And it's the cheapest part of the project."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "Good. Is there any disadvantage?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Only the timing. The hydrofoils take about three weeks to arrive, so the first GMP batch would start a little later than planned."},
+   {"spk": "Tom", "voice": "bm_lewis", "text": "I can live with that. Can you write the recommendation, with both scales side by side?"},
+   {"spk": "Niamh", "voice": "bf_isabella", "text": "Will do. You'll both have it on Wednesday evening."}
+  ],
+  "questions": [
+   {"q": "What is the mixing time with the two hydrofoil impellers?", "o": ["About 25 seconds.", "About 40 seconds.", "About 8 seconds."], "a": 0, "e": "Twenty-five seconds, compared with forty with the old turbines."},
+   {"q": "Why is Clara worried about the faster agitator?", "o": ["The strain is more sensitive to shear than most of their cultures.", "It is too expensive to install.", "It would take three weeks to arrive."], "a": 0, "e": "Higher speed means much higher shear."},
+   {"q": "How much lower was the viable count in the second run?", "o": ["Around 5% lower than at pilot scale.", "Around 20% lower than at pilot scale.", "It was higher than at pilot scale."], "a": 0, "e": "Twenty per cent in the first run, around five per cent in the second."},
+   {"q": "What is the only disadvantage of the chosen option?", "o": ["The first GMP batch will start a little later.", "It needs twice as much power.", "It makes the mixing time longer."], "a": 0, "e": "The hydrofoils take about three weeks to arrive."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "…, compared with …", "example": "The mixing time is about twenty-five seconds, compared with forty with the old turbines."},
+  {"phrase": "… nearly twice as much / many … as …", "example": "The faster agitator needs nearly twice as much power as the current set-up."},
+  {"phrase": "… made the biggest difference.", "example": "Moving the addition point made the biggest difference."},
+  {"phrase": "It isn't as … as …, but …", "example": "It isn't as short as at pilot scale, but it's acceptable for this strain."},
+  {"phrase": "On balance, I'd recommend …", "example": "On balance, I'd recommend the hydrofoils with the new addition point."}
+ ],
+ "grammar": {
+  "title": "comparatives and superlatives with technical data",
+  "blocks": [
+   {"h": "A. Short and long adjectives", "p": "One-syllable adjectives (and two-syllable adjectives ending in <em>-y</em>) take <strong>-er / the -est</strong>: <em>fast → faster → the fastest; easy → easier</em>. Longer adjectives take <strong>more / the most</strong>: <em>more efficient, the most sensitive</em>. Irregular: <em>good → better → best; bad → worse → worst; far → further → furthest</em>. Never use <em>more</em> and <em>-er</em> together.", "wrong": "The hydrofoils give a more shorter mixing time.", "right": "The hydrofoils give a shorter mixing time.", "examples": ["The 2,300-litre vessel is harder to mix than the pilot fermenter.", "The new addition point gave the best result of the three trials."]},
+   {"h": "B. Saying how big the difference is", "p": "With data, say <strong>how much</strong>: <em>much / far / a lot / considerably</em> (big difference), <em>slightly / a little</em> (small difference) + comparative. Use <strong>by</strong> + number for the size of a change, and <strong>twice / three times as … as</strong> or <strong>five times longer</strong> for ratios. Don't use <em>very</em> with a comparative.", "wrong": "The mixing time is very longer at large scale.", "right": "The mixing time is much longer at large scale.", "examples": ["The viable count was about 20% lower than at pilot scale.", "The mixing time fell by fifteen seconds.", "The faster agitator needs nearly twice as much power as the hydrofoils."]},
+   {"h": "C. Equal and not equal: as … as, the same as", "p": "Use <strong>as + adjective + as</strong> for equality and <strong>not as … as</strong> for 'less'. After a comparative we use <strong>than</strong>; after <em>as</em> and <em>the same</em> we use <strong>as</strong> (Spanish: <em>tan … como, igual que</em>).", "wrong": "Option B is as efficient than Option A.", "right": "Option B is as efficient as Option A.", "examples": ["The large vessel doesn't mix as quickly as the small one.", "The final pH was the same as in the pilot runs."]},
+   {"h": "D. Less / fewer and superlatives with in / of", "p": "Use <strong>less</strong> with uncountable nouns (<em>less power, less shear</em>) and <strong>fewer</strong> with plural countable nouns (<em>fewer cells, fewer deviations</em>). After a superlative, use <strong>in</strong> + a place or group and <strong>of</strong> + a number or list.", "wrong": "Option B causes less dead cells.", "right": "Option B causes fewer dead cells.", "examples": ["Hydrofoils use less power for the same liquid flow.", "F-23 is the largest vessel in the plant.", "Of the three options, the new addition point is the most practical."]}
+  ],
+  "quiz": [
+   {"q": "The 2,300-litre vessel takes ___ to mix than the 100-litre fermenter.", "o": ["longer", "more long", "longest"], "a": 0, "e": "Short adjective: long → longer, followed by than."},
+   {"q": "Choose the correct sentence.", "o": ["The hydrofoils gave a slightly shorter mixing time than expected.", "The hydrofoils gave a slightly more short mixing time than expected.", "The hydrofoils gave a slight shorter mixing time than expected."], "a": 0, "e": "slightly (adverb) + short comparative with -er."},
+   {"q": "The faster agitator needs nearly twice ___ power as the current set-up.", "o": ["as much", "as many", "more"], "a": 0, "e": "twice as much + uncountable noun (power) + as."},
+   {"q": "The viable count was 20% lower ___ at pilot scale.", "o": ["than", "that", "as"], "a": 0, "e": "After a comparative, use than."},
+   {"q": "Option B produces ___ shear than Option A.", "o": ["less", "fewer", "least"], "a": 0, "e": "Shear is uncountable: less."},
+   {"q": "Moving the addition point was the ___ change of all.", "o": ["most effective", "more effective", "effectivest"], "a": 0, "e": "Long adjective, superlative: the most effective."}
+  ]
+ },
+ "writing": {
+  "situation": "Tom, your production manager, needs a short recommendation for fermenter F-23 before Friday's change control meeting. He wants to see the pilot scale (100 L) and the first 2,300 L engineering run compared, and the two options: a faster agitator, or two hydrofoil impellers with the base addition point moved into the impeller discharge zone.",
+  "task": "Write 120–150 words: an email to Tom that compares the two scales with data and recommends one option. Use at least four comparative or superlative forms and four words from today's vocabulary.",
+  "checklist": [
+   "A greeting and the purpose of the email",
+   "The two scales compared with numbers (mixing time, viable count)",
+   "Both options with one advantage and one disadvantage each",
+   "At least four comparatives or superlatives (much longer, twice as much, the shortest…)",
+   "At least four words from the vocabulary",
+   "A clear recommendation (On balance, I recommend…) and a closing"
+  ],
+  "placeholder": "Hi Tom, as requested, here is my recommendation for F-23. The first engineering run showed that…",
+  "model": [
+   "Hi Tom,",
+   "As requested, here is my recommendation for F-23 before Friday's change control meeting.",
+   "The first engineering run showed that the 2,300-litre vessel mixes much more slowly than the pilot fermenter: the tracer study gave a mixing time of about forty seconds, compared with eight seconds at 100 L. Because the base was added at the surface, a pH gradient formed, and the viable count was about 20% lower than at pilot scale.",
+   "Option A, a faster agitator, would be cheaper to install, but it needs nearly twice as much power and causes more shear. Option B, two hydrofoil impellers with the addition point in the impeller discharge zone, gave a mixing time of about twenty-five seconds and the smallest loss of viability.",
+   "On balance, I recommend Option B, although the impellers will take three weeks to arrive.",
+   "Best regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "Explain to a new engineer why a process that works perfectly at 100 L can lose performance at 2,300 L, even when the average pH looks perfect. Speak for about one minute.",
+  "tips": [
+   "Start with the main idea: big vessels mix more slowly.",
+   "Give one number for each scale (mixing time or viable count).",
+   "Use at least three comparatives or superlatives.",
+   "Finish with a practical lesson: <em>That's why…</em>"
+  ],
+  "model": [
+   "The main problem is that a large vessel mixes much more slowly than a small one: in our case, about forty seconds instead of eight.",
+   "So when base is added at the surface, the cells near the addition point see a far higher pH than the cells at the bottom.",
+   "The average pH on the screen looks perfect, but the viable count was about twenty per cent lower than at pilot scale.",
+   "That's why the most effective change was not more power, but a better addition point in the impeller discharge zone."
+  ]
+ },
+ "key_lesson": "Compare with data, not just adjectives: much longer, about 20% lower, twice as much power, the shortest of the options. And at large scale, ask not only how fast a vessel mixes, but where you add things."
+}
