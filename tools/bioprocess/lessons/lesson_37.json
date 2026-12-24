@@ -1,0 +1,118 @@
+{
+ "num": 37,
+ "date": "24 December 2026",
+ "area": "Upstream · Process strategy",
+ "title": "A Fed-Batch over Christmas: Planning 48 Hours with a Skeleton Crew",
+ "subtitle": "Learn to explain a yeast feeding strategy, plan a holiday shift with few people on site, and talk about the next 48 hours using the right future forms.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Explain why baker's yeast is grown in fed-batch mode and how a feed ramp keeps it glucose-limited.",
+  "Choose between <strong>present continuous, going to, will and future continuous</strong> when you talk about a production plan.",
+  "Follow a handover conversation about feed, load cells and an on-call engineer.",
+  "Write a clear production plan for the next 48 hours."
+ ],
+ "vocab": [
+  {"term": "skeleton crew", "ipa": "ˈskelɪtn kruː", "meaning": "The minimum number of people needed to keep a plant running, for example on a bank holiday.", "example": "Over Christmas the site runs with a skeleton crew of one operator per shift."},
+  {"term": "on call", "ipa": "ɒn kɔːl", "meaning": "Available by phone outside normal hours, ready to help or come in if there is a problem.", "example": "The process engineer is on call from six this evening until Saturday morning."},
+  {"term": "batch phase", "ipa": "bætʃ feɪz", "meaning": "The first part of a fed-batch, when the cells grow on the nutrients in the initial medium, before any feed is added.", "example": "The batch phase ended when the residual glucose fell almost to zero."},
+  {"term": "residual glucose", "ipa": "rɪˈzɪdʒuəl ˈɡluːkəʊz", "meaning": "The glucose that is still in the broth and has not yet been consumed by the cells.", "example": "The residual glucose is measured every four hours during the feed."},
+  {"term": "glucose-limited", "ipa": "ˈɡluːkəʊz ˈlɪmɪtɪd", "meaning": "Describes a culture whose growth rate is controlled by how fast glucose is supplied.", "example": "The culture must stay glucose-limited, or the yeast will start to make ethanol."},
+  {"term": "Crabtree effect", "ipa": "ˈkræbtriː ɪˈfekt", "meaning": "The production of ethanol by yeasts such as Saccharomyces cerevisiae when glucose is in excess, even with plenty of oxygen.", "example": "Because of the Crabtree effect, we never add all the sugar at the start."},
+  {"term": "feed ramp", "ipa": "fiːd ræmp", "meaning": "A programmed increase in the feed rate, step by step or gradually, as the biomass grows.", "example": "The feed ramp moves to the next step every two hours."},
+  {"term": "load cell", "ipa": "ˈləʊd sel", "meaning": "A sensor under a tank or vessel that measures its weight.", "example": "The feed tank sits on three load cells, so we always know how much feed is left."},
+  {"term": "cumulative feed", "ipa": "ˈkjuːmjələtɪv fiːd", "meaning": "The total amount of feed added since the feed started.", "example": "The cumulative feed is compared with the recipe at every reading."},
+  {"term": "prime a pump", "ipa": "praɪm ə pʌmp", "meaning": "Fill a pump and its line with liquid, so that it delivers the correct flow from the first minute.", "example": "The feed pump was primed and checked before the feed started."},
+  {"term": "draw-and-fill", "ipa": "ˌdrɔːr ən ˈfɪl", "meaning": "Harvesting most of the broth, leaving part of it as inoculum, and refilling the vessel with fresh medium for another cycle.", "example": "Draw-and-fill saves a seed train, but each extra cycle adds contamination risk."},
+  {"term": "contingency plan", "ipa": "kənˈtɪndʒənsi plæn", "meaning": "A written plan of what to do if something goes wrong.", "example": "The contingency plan is taped to the control-room door."}
+ ],
+ "vocab_quiz": [
+  {"q": "Only one operator per shift is working over the holiday. The site is running with a…", "o": ["skeleton crew", "contingency plan", "batch phase"], "a": 0, "e": "skeleton crew = the minimum number of people."},
+  {"q": "Yeast produces ethanol when glucose is in excess, even with enough oxygen. This is the…", "o": ["Crabtree effect", "feed ramp", "draw-and-fill"], "a": 0, "e": "The Crabtree effect is why baker's yeast is fed slowly."},
+  {"q": "The total amount of feed added since the feed started is the…", "o": ["cumulative feed", "residual glucose", "load cell"], "a": 0, "e": "cumulative = added up over time."},
+  {"q": "Before the feed starts, the operator must ___ so that the flow is correct from the first minute.", "o": ["prime the pump", "draw and fill the vessel", "go on call"], "a": 0, "e": "prime a pump = fill the pump and line with liquid."},
+  {"q": "We know how much feed is left in the tank because it sits on…", "o": ["load cells", "feed ramps", "batch phases"], "a": 0, "e": "Load cells measure weight."},
+  {"q": "The engineer is at home but will answer the phone at night. She is…", "o": ["on call", "glucose-limited", "a skeleton crew"], "a": 0, "e": "on call = available by phone outside normal hours."}
+ ],
+ "reading": {
+  "title": "Christmas on the Feed Ramp",
+  "words": 378,
+  "paras": [
+   "At a food-ingredients plant on the edge of Limerick, the production calendar does not stop for Christmas. Fermenter F-401 is growing <em>Saccharomyces cerevisiae</em> for a yeast-extract product, and the batch will not be ready until the morning of St Stephen's Day. For the next 48 hours, the site will be running with a skeleton crew: one operator per shift and a process engineer on call at home.",
+   "The process is a classic fed-batch. During the batch phase, the yeast consumes the glucose in the initial medium. When the residual glucose is almost zero, the feed starts and the feed ramp takes over: the feed rate increases step by step, following the recipe, so that the culture stays glucose-limited.",
+   "Why not simply add all the sugar at the start? Because of the Crabtree effect. When glucose is in excess, baker's yeast produces ethanol even when there is plenty of oxygen. Ethanol means a lower biomass yield and, at higher concentrations, stressed cells. A controlled feed keeps the sugar low and the metabolism respiratory.",
+   "With so few people on site, the plan relies on measurements rather than on observation. The feed tank sits on load cells, so the cumulative feed can be compared with the recipe at every reading. The off-gas analyser gives the respiratory quotient; a value that rises clearly above one suggests that the cells are starting to produce ethanol.",
+   "Last week the team also discussed draw-and-fill: harvesting most of the broth on Saturday, leaving the rest as inoculum and refilling the vessel with fresh medium. It would save a full seed train. However, every extra cycle adds generations and contamination risk, and nobody wanted to start a new cycle with only one operator in the building.",
+   "The final plan is simple. The feed pump was primed and checked this morning. The operators will record the load-cell reading every two hours. If the respiratory quotient stays above the alarm level for more than thirty minutes, the operator will reduce the feed rate by one step and phone the engineer.",
+   "A one-page contingency plan is taped to the control-room door. <strong>On a holiday, a good plan is not the one with the most detail, but the one that a single tired operator can follow at four in the morning.</strong>"
+  ],
+  "quote": "At Christmas, the process doesn't need more people. It needs fewer surprises.",
+  "questions": [
+   {"q": "Why is the yeast culture kept glucose-limited?", "o": ["To avoid ethanol production caused by the Crabtree effect.", "Because there is not enough oxygen in the vessel.", "To reduce the cost of the glucose."], "a": 0, "e": "Excess glucose makes baker's yeast produce ethanol, even with oxygen."},
+   {"q": "How can the operators check the feed without people watching the vessel all the time?", "o": ["By comparing the cumulative feed from the load cells with the recipe.", "By taking a Gram stain every hour.", "By checking the foam level through the sight glass."], "a": 0, "e": "The load cells show how much feed has been added."},
+   {"q": "Why did the team decide against draw-and-fill this time?", "o": ["An extra cycle adds risk, and there would be only one operator on site.", "Draw-and-fill takes longer than a full seed train.", "The yeast cannot grow in a refilled vessel."], "a": 0, "e": "More generations and more contamination risk, with a skeleton crew."},
+   {"q": "What will the operator do if the respiratory quotient stays above the alarm level for more than thirty minutes?", "o": ["Reduce the feed rate by one step and phone the engineer.", "Stop the feed and harvest the batch.", "Increase the feed rate to the final step."], "a": 0, "e": "One step down, then a call to the on-call engineer."}
+  ]
+ },
+ "listening": {
+  "title": "Christmas Eve handover",
+  "intro": "It's Christmas Eve, early afternoon. Orla, the upstream supervisor, is going through the plan for fermenter F-401 with Tomasz, the on-call engineer, and Seán, the night-shift operator.",
+  "lines": [
+   {"spk": "Orla", "voice": "bf_isabella", "text": "Thanks for staying, both of you. I'm leaving at six, so I want to go through the plan for F-401 before I go."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "No problem. Where are we now?"},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "The batch phase finished at half past ten this morning. The residual glucose was below the limit, so the feed started at eleven."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "And the ramp is running from the recipe, isn't it?"},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "Yes, it's on step four. At midnight the pump will be running at about two thirds of the final rate."},
+   {"spk": "Seán", "voice": "bm_george", "text": "Sorry to interrupt. The feed tank is going to need a top-up before morning. The load cells show about a hundred and eighty kilos left."},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "OK, then I'll prepare a second container now, so you can connect it at around four."},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "Good. Seán, you're on your own tonight, so please log the cumulative feed every two hours."},
+   {"spk": "Seán", "voice": "bm_george", "text": "Will do. And what happens if the RQ goes up?"},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "If it stays above the alarm level for thirty minutes, reduce the feed by one step and call me. I'll be sleeping, but my phone will be on."},
+   {"spk": "Orla", "voice": "bf_isabella", "text": "And remember, we aren't doing a draw-and-fill this time. We're harvesting the whole batch on Saturday morning."},
+   {"spk": "Seán", "voice": "bm_george", "text": "Understood. Who's coming in on Stephen's Day?"},
+   {"spk": "Tomasz", "voice": "bm_lewis", "text": "I am. I'm starting at seven, and I'll be running the harvest with the day operator."}
+  ],
+  "questions": [
+   {"q": "When did the feed start?", "o": ["At eleven this morning.", "At half past ten this morning.", "At six this evening."], "a": 0, "e": "The batch phase ended at 10:30; the feed started at eleven."},
+   {"q": "What is Tomasz going to prepare?", "o": ["A second feed container, to connect at around four.", "A new seed flask for a draw-and-fill.", "A calibration for the load cells."], "a": 0, "e": "Only about 180 kg of feed is left in the tank."},
+   {"q": "How often will Seán log the cumulative feed?", "o": ["Every two hours.", "Every thirty minutes.", "Once at the end of the shift."], "a": 0, "e": "Orla asks him to log it every two hours."},
+   {"q": "What is happening on Saturday morning?", "o": ["The whole batch is being harvested.", "Part of the broth is left as inoculum for a new cycle.", "Orla is coming in to start the feed."], "a": 0, "e": "No draw-and-fill: the whole batch is harvested, and Tomasz runs it."}
+  ]
+ },
+ "expressions": [
+  {"phrase": "We're due to… at / on…", "example": "We're due to harvest F-401 at seven on Saturday morning."},
+  {"phrase": "The plan is to…", "example": "The plan is to harvest the whole batch and clean the vessel the same day."},
+  {"phrase": "…, so please make sure (that)…", "example": "You're on your own tonight, so please make sure the readings are logged every two hours."},
+  {"phrase": "Don't hesitate to call me if…", "example": "Don't hesitate to call me if the RQ stays high, even at three in the morning."},
+  {"phrase": "As things stand, …", "example": "As things stand, the feed will finish late on Friday night."}
+ ],
+ "grammar": {
+  "title": "future forms: will, going to, present continuous and future continuous",
+  "blocks": [
+   {"h": "A. Present continuous for arrangements, present simple for timetables", "p": "When something is <strong>arranged</strong> with other people (a person, a time, a place), use the <strong>present continuous</strong>. When it is part of a fixed <strong>timetable or recipe</strong> (shift times, programmed steps), the <strong>present simple</strong> is normal.", "wrong": "Tomasz comes in at seven on Saturday; we agreed it yesterday.", "right": "Tomasz is coming in at seven on Saturday; we agreed it yesterday.", "examples": ["We're harvesting F-401 on Saturday morning.", "The night shift starts at ten.", "The feed ramp moves to step five at two in the morning."]},
+   {"h": "B. going to: decisions already taken, and evidence", "p": "Use <strong>going to</strong> for an intention you decided <em>before</em> speaking, and for a prediction based on what you can see now (a trend, a reading). In the negative, <em>not</em> goes with <em>be</em>: <strong>aren't going to</strong>.", "wrong": "We are going to not do a draw-and-fill this time.", "right": "We aren't going to do a draw-and-fill this time.", "examples": ["We aren't going to start a second cycle with one operator.", "Look at the load cells: the tank is going to run out before morning."]},
+   {"h": "C. will: decisions at the moment, offers, promises and conditions", "p": "Use <strong>will</strong> ('ll) for a decision you take while you speak, for offers and promises, and for what will happen if a condition is met. After <strong>if, when, as soon as, until, before</strong>, use the present simple, not <em>will</em>.", "wrong": "When the tank will be empty, Seán will connect the second container.", "right": "When the tank is empty, Seán will connect the second container.", "examples": ["I'll prepare a second container now.", "I'll call you if anything changes.", "If the RQ stays high, the operator will reduce the feed by one step."]},
+   {"h": "D. Future continuous: in progress at a future time, and polite questions", "p": "Use <strong>will be + -ing</strong> for an activity that will already be in progress at a certain moment. It is also a polite, neutral way to ask about someone's plans: <em>Will you be coming in…?</em>", "wrong": "Will you be come in on St Stephen's Day?", "right": "Will you be coming in on St Stephen's Day?", "examples": ["At midnight the pump will be running at two thirds of the final rate.", "I'll be sleeping, but my phone will be on.", "Will you be using the lab on Saturday morning?"]}
+  ],
+  "quiz": [
+   {"q": "We agreed it with QC yesterday: we ___ the whole batch on Saturday morning.", "o": ["'re harvesting", "harvest", "'ll be harvest"], "a": 0, "e": "An arrangement with other people: present continuous."},
+   {"q": "A: Who can check the load cells at midnight? B: Don't worry, I ___ it.", "o": ["'ll check", "check", "am check"], "a": 0, "e": "An offer decided at the moment of speaking: will."},
+   {"q": "Look at the dissolved oxygen: it's dropping fast. It ___ the alarm limit in a few minutes.", "o": ["'s going to reach", "reaches", "has reached"], "a": 0, "e": "A prediction based on evidence you can see now: going to."},
+   {"q": "As soon as the residual glucose ___ below the limit, the feed will start.", "o": ["falls", "will fall", "is going to fall"], "a": 0, "e": "After 'as soon as', use the present simple, not a future form."},
+   {"q": "At three o'clock tomorrow morning the feed pump ___ at its highest step.", "o": ["will be running", "will running", "is run"], "a": 0, "e": "In progress at a future moment: will be + -ing."},
+   {"q": "Which sentence is correct?", "o": ["We aren't going to refill the vessel this time.", "We are going to not refill the vessel this time.", "We don't going to refill the vessel this time."], "a": 0, "e": "Negative of going to: am/is/are + not + going to."}
+  ]
+ },
+ "writing": {
+  "situation": "You are the upstream supervisor. Over Christmas Day and St Stephen's Day the site runs with a skeleton crew. Fermenter F-402 is coming to the end of its batch phase, and the feed will start tomorrow morning. You won't be on site, so the night operator and the on-call engineer need a clear plan.",
+  "task": "Write 100–150 words: an email with the production plan for F-402 for the next 48 hours. Say what is fixed in the schedule, what you have decided, what will be happening at key times, and what the operator will do if something goes wrong. Use at least four different future forms and four words from today's vocabulary.",
+  "checklist": ["A greeting and one sentence that says what the email is about", "Fixed times in the schedule (present continuous or present simple)", "At least one decision already taken (going to / aren't going to)", "At least one future continuous (will be + -ing) for a key time", "What to do if something goes wrong (If + present, … will …)", "At least four words from the vocabulary", "A friendly closing and your name"],
+  "placeholder": "Hi Seán and Tomasz, here is the plan for F-402 for the next 48 hours. The batch phase…",
+  "model": ["Hi Seán and Tomasz,", "Here is the plan for F-402 for the next 48 hours.", "The batch phase is ending tonight, and the feed starts at six tomorrow morning. From then on, the feed ramp follows the recipe, so at midday on Christmas Day the pump will be running at about half of the final rate.", "Seán, you're working with a skeleton crew tonight, so please record the load-cell reading and the cumulative feed every two hours. If the residual glucose is above the limit, reduce the feed by one step and call Tomasz, who will be on call at home.", "We aren't going to do a draw-and-fill this time. We're harvesting the whole batch at eight on Saturday, and I'll come in to review the batch record.", "The contingency plan is on the control-room door.", "Thanks, and happy Christmas,", "Cristian"]
+ },
+ "speaking": {
+  "prompt": "Your manager asks how fermenter F-401 will be run over the Christmas holiday with so few people. Explain the plan in about one minute.",
+  "tips": ["Start with the main point: the batch continues with a skeleton crew and an engineer on call.", "Explain in one sentence why the yeast is fed slowly (the Crabtree effect).", "Use at least three future forms: <em>we're harvesting</em>, <em>we aren't going to</em>, <em>will be running</em>.", "Finish with what happens if something goes wrong."],
+  "model": ["Over Christmas, F-401 is staying in production with a skeleton crew: one operator per shift and Tomasz on call at home.", "The feed ramp is following the recipe, so the culture stays glucose-limited and the yeast doesn't produce ethanol.", "We aren't going to do a draw-and-fill this time; we're harvesting the whole batch on Saturday morning, and Tomasz will be running the harvest.", "If the RQ stays high, the operator will reduce the feed by one step and call him straight away."]
+ },
+ "key_lesson": "In a production plan, match the future form to its meaning: present continuous for what is arranged, going to for what is already decided, will for offers and conditions (with the present after if / when / as soon as), and will be + -ing for what will be in progress at a given time."
+}
