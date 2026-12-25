@@ -1,0 +1,488 @@
+{
+ "num": 38,
+ "date": "25 December 2026",
+ "area": "Microbiology · Investigation",
+ "title": "A Phage in the Starter Culture: What Must Have Happened?",
+ "subtitle": "Follow a bacteriophage investigation in a lactic culture plant, rule out routes one by one, and explain your conclusions with past modals of deduction.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe the typical signs of a phage attack in a pH-controlled lactic fermentation.",
+  "Use <strong>must have, might have, can't have and should have</strong> + past participle to talk about evidence and responsibility.",
+  "Follow an investigation meeting where colleagues exclude routes and agree on actions.",
+  "Write a short, factual investigation summary."
+ ],
+ "vocab": [
+  {
+   "term": "bacteriophage (phage)",
+   "ipa": "bækˈtɪəriəfeɪdʒ (feɪdʒ)",
+   "meaning": "A virus that infects bacteria, multiplies inside them and usually destroys them.",
+   "example": "A bacteriophage can destroy a whole lactic culture in a few hours."
+  },
+  {
+   "term": "starter culture",
+   "ipa": "ˈstɑːtə ˈkʌltʃə",
+   "meaning": "Selected microorganisms added to milk or another raw material to start a controlled fermentation, for example in cheese making.",
+   "example": "The plant sells frozen starter culture to cheese makers all over Europe."
+  },
+  {
+   "term": "mother culture",
+   "ipa": "ˈmʌðə ˈkʌltʃə",
+   "meaning": "The controlled stock of a strain from which every production inoculum is prepared.",
+   "example": "The mother culture is stored at minus eighty degrees in the culture bank."
+  },
+  {
+   "term": "cell lysis",
+   "ipa": "sel ˈlaɪsɪs",
+   "meaning": "The breaking open of cells, so that their contents are released into the broth.",
+   "example": "The fall in optical density was a clear sign of cell lysis."
+  },
+  {
+   "term": "plaque assay",
+   "ipa": "plɑːk ˈæseɪ",
+   "meaning": "A test in which a sample is mixed with host bacteria on agar; each phage makes a small clear zone (a plaque).",
+   "example": "The plaque assay was positive the next morning."
+  },
+  {
+   "term": "bacterial lawn",
+   "ipa": "bækˈtɪəriəl lɔːn",
+   "meaning": "A continuous, even layer of bacterial growth over the whole surface of an agar plate.",
+   "example": "The bacterial lawn was full of small clear plaques."
+  },
+  {
+   "term": "base consumption",
+   "ipa": "beɪs kənˈsʌmpʃn",
+   "meaning": "The amount of alkali added by the pH controller to neutralise the acid the culture produces.",
+   "example": "When the cells stopped growing, the base consumption stopped too."
+  },
+  {
+   "term": "addition vessel",
+   "ipa": "əˈdɪʃn ˈvesl",
+   "meaning": "A small, portable sterile container used to add a liquid, such as antifoam, to a fermenter.",
+   "example": "The antifoam was added from a portable addition vessel at hour two."
+  },
+  {
+   "term": "swab",
+   "ipa": "swɒb",
+   "meaning": "A small sterile stick with cotton or foam, used to collect a sample from a surface; also the verb.",
+   "example": "We swabbed every valve that had touched the batch."
+  },
+  {
+   "term": "heat-resistant",
+   "ipa": "ˈhiːt rɪˈzɪstənt",
+   "meaning": "Able to survive a heat treatment that kills or inactivates most other organisms.",
+   "example": "Some phages of lactic acid bacteria are heat-resistant."
+  },
+  {
+   "term": "segregation",
+   "ipa": "ˌseɡrɪˈɡeɪʃn",
+   "meaning": "Keeping areas, materials or equipment separate so that one cannot contaminate the other.",
+   "example": "Strict segregation between the pilot plant and production is now in place."
+  },
+  {
+   "term": "strain rotation",
+   "ipa": "streɪn rəʊˈteɪʃn",
+   "meaning": "Using different strains in a planned sequence, so that phages that attack one strain cannot build up in the plant.",
+   "example": "Strain rotation is one of the oldest tools against phages in the dairy industry."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "A virus that infects and destroys bacteria is a…",
+   "o": [
+    "bacteriophage",
+    "mother culture",
+    "bacterial lawn"
+   ],
+   "a": 0,
+   "e": "bacteriophage (phage) = a virus of bacteria."
+  },
+  {
+   "q": "The pH controller adds less and less alkali because the culture has stopped making acid. The ___ has stopped.",
+   "o": [
+    "base consumption",
+    "strain rotation",
+    "segregation"
+   ],
+   "a": 0,
+   "e": "base consumption = alkali added to neutralise the acid."
+  },
+  {
+   "q": "Clear zones on a plate covered with host bacteria are the result of a…",
+   "o": [
+    "plaque assay",
+    "swab",
+    "addition vessel"
+   ],
+   "a": 0,
+   "e": "In a plaque assay, each phage makes a clear plaque in the lawn."
+  },
+  {
+   "q": "Every production inoculum is prepared from the controlled stock of the strain, the…",
+   "o": [
+    "mother culture",
+    "starter culture",
+    "bacterial lawn"
+   ],
+   "a": 0,
+   "e": "mother culture = the controlled stock of a strain."
+  },
+  {
+   "q": "Using different strains in a planned order so that phages cannot build up is…",
+   "o": [
+    "strain rotation",
+    "cell lysis",
+    "segregation"
+   ],
+   "a": 0,
+   "e": "strain rotation = changing strains in a planned sequence."
+  },
+  {
+   "q": "The microbiologist rubbed a sterile stick over the valve to collect a sample. She took a…",
+   "o": [
+    "swab",
+    "plaque",
+    "lawn"
+   ],
+   "a": 0,
+   "e": "swab = a sterile stick to sample a surface."
+  }
+ ],
+ "reading": {
+  "title": "Six Hours, Then Silence",
+  "words": 377,
+  "paras": [
+   "At a dairy-cultures plant in County Cork, fermenter F-3 grows <em>Lactococcus lactis</em> to make a frozen starter culture for cheese makers. The run is pH-controlled, so the base consumption follows the growth of the cells. Last Tuesday, at hour six, the base consumption suddenly stopped and the optical density began to fall.",
+   "In a lactic culture, this pattern usually means cell lysis caused by a bacteriophage. The microbiologist ran a plaque assay with broth from F-3. The next morning the bacterial lawn was full of small clear plaques. The batch was rejected and a deviation was opened.",
+   "The team then checked every possible route. The same vial of mother culture had inoculated fermenter F-2 that day, and F-2 finished normally; the mother culture was also negative in a plaque assay. So the phage <strong>can't have come</strong> with the inoculum. The steam-in-place records were normal, and the air filters passed their integrity tests.",
+   "The swabs told a different story. A swab from the valve of a portable addition vessel, used to add antifoam at hour two, was positive. On that day the autoclave was out of service, and the vessel had only been rinsed with hot water at about 80 °C. Some phages of lactic acid bacteria are heat-resistant and can survive that kind of treatment.",
+   "The week before, the vessel had been used in the pilot plant for trials with whey from the cheese factory next door, and whey is a well-known source of phages. A DNA comparison showed that the phage in F-3 was very similar to phages found in those whey samples.",
+   "The conclusion was written carefully. The phage <strong>must have entered</strong> with the addition vessel. It <strong>might have been contaminated</strong> in the pilot plant or in the shared wash area; the evidence could not separate the two. In any case, the vessel <strong>should have been autoclaved</strong>, and it <strong>shouldn't have been released</strong> without a sterilisation record.",
+   "The CAPA plan includes dedicated addition vessels for production, strict segregation from the pilot plant, a batch record check of the autoclave record, and a review of strain rotation.",
+   "Ingrid Larsen, the QA lead, closed the meeting. <strong>In a phage investigation, the question is never whether phages are on site, but which door you left open for them.</strong>"
+  ],
+  "quote": "A phage doesn't need a big door. A few drops on one valve are enough.",
+  "questions": [
+   {
+    "q": "What was the first sign of the problem in F-3?",
+    "o": [
+     "The base consumption stopped and the optical density fell.",
+     "The pH rose quickly above the set point.",
+     "The air filters failed their integrity tests."
+    ],
+    "a": 0,
+    "e": "At hour six the base consumption stopped and the OD began to fall."
+   },
+   {
+    "q": "Why did the team exclude the inoculum?",
+    "o": [
+     "The same vial inoculated F-2, which was normal, and the mother culture was negative.",
+     "The inoculum had been autoclaved before use.",
+     "The inoculum came from a different supplier."
+    ],
+    "a": 0,
+    "e": "F-2 was normal and the mother culture plaque assay was negative."
+   },
+   {
+    "q": "Why was the addition vessel not autoclaved?",
+    "o": [
+     "The autoclave was out of service that day.",
+     "The SOP says addition vessels are only rinsed.",
+     "The vessel had never been used before."
+    ],
+    "a": 0,
+    "e": "The autoclave was out of service, so the vessel was rinsed with hot water."
+   },
+   {
+    "q": "What could the evidence NOT tell the team?",
+    "o": [
+     "Whether the vessel was contaminated in the pilot plant or in the shared wash area.",
+     "Whether the phage came in with the addition vessel.",
+     "Whether the batch had to be rejected."
+    ],
+    "a": 0,
+    "e": "'The evidence could not separate the two' places of contamination."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The morning after the lysis",
+  "intro": "It's Wednesday morning, the day after the problem in F-3. Niamh (microbiologist), Pádraig (production supervisor) and Ingrid (QA lead) meet to look at the first results. Listen for what they exclude, what is still open, and who does what next.",
+  "lines": [
+   {
+    "spk": "Ingrid",
+    "voice": "bf_isabella",
+    "text": "Morning, both. Niamh, have we got the plates from last night?"
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Yes. The plaque assay is clearly positive. There are hundreds of plaques on the lawn, so it must have been a phage."
+   },
+   {
+    "spk": "Pádraig",
+    "voice": "bm_george",
+    "text": "That fits the trend. The base pump stopped at about half past five, and the OD has been falling ever since."
+   },
+   {
+    "spk": "Ingrid",
+    "voice": "bf_isabella",
+    "text": "What about the inoculum? Could it have come from the mother culture?"
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "I don't think so. F-2 was inoculated from the same vial an hour earlier, and it's perfectly normal. So it can't have come from the vial."
+   },
+   {
+    "spk": "Pádraig",
+    "voice": "bm_george",
+    "text": "And the SIP charts are fine. I checked all three probes this morning."
+   },
+   {
+    "spk": "Ingrid",
+    "voice": "bf_isabella",
+    "text": "Good. Was anything connected to F-3 after the SIP?"
+   },
+   {
+    "spk": "Pádraig",
+    "voice": "bm_george",
+    "text": "Only the antifoam. We added it at hour two from one of the small addition vessels, because the foam was quite high."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Then that vessel might have been the route. I'd like to swab its valve and the transfer line before anyone cleans them."
+   },
+   {
+    "spk": "Ingrid",
+    "voice": "bf_isabella",
+    "text": "Agreed. Pádraig, please quarantine the vessel and find the sterilisation record for it."
+   },
+   {
+    "spk": "Pádraig",
+    "voice": "bm_george",
+    "text": "Will do. To be honest, I'm not sure there is one. The autoclave was down on Tuesday."
+   },
+   {
+    "spk": "Ingrid",
+    "voice": "bf_isabella",
+    "text": "Then we should have stopped the additions until it was repaired. Let's meet again at three, when Niamh has the swab plates ready."
+   }
+  ],
+  "questions": [
+   {
+    "q": "At about what time did the base pump stop?",
+    "o": [
+     "Half past five",
+     "Hour two",
+     "Three o'clock"
+    ],
+    "a": 0,
+    "e": "Pádraig: 'The base pump stopped at about half past five.'"
+   },
+   {
+    "q": "When was F-2 inoculated from the same vial?",
+    "o": [
+     "An hour earlier than F-3",
+     "The day before",
+     "At the same time as the antifoam addition"
+    ],
+    "a": 0,
+    "e": "Niamh: 'F-2 was inoculated from the same vial an hour earlier.'"
+   },
+   {
+    "q": "Why was antifoam added at hour two?",
+    "o": [
+     "The foam was quite high.",
+     "The SOP requires it at hour two.",
+     "The base pump had stopped."
+    ],
+    "a": 0,
+    "e": "Pádraig: 'because the foam was quite high.'"
+   },
+   {
+    "q": "What does Ingrid ask Pádraig to do?",
+    "o": [
+     "Quarantine the vessel and find its sterilisation record.",
+     "Swab the valve and the transfer line.",
+     "Repair the autoclave before three o'clock."
+    ],
+    "a": 0,
+    "e": "Niamh will swab; Pádraig must quarantine the vessel and find the record."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "The evidence points to…",
+   "example": "The evidence points to the addition vessel, not to the inoculum."
+  },
+  {
+   "phrase": "We can rule out…, because…",
+   "example": "We can rule out the mother culture, because F-2 was inoculated from the same vial and finished normally."
+  },
+  {
+   "phrase": "That would explain why…",
+   "example": "A phage attack would explain why the base consumption stopped so suddenly."
+  },
+  {
+   "phrase": "We can't say for certain whether… or…",
+   "example": "We can't say for certain whether the vessel was contaminated in the pilot plant or in the wash area."
+  },
+  {
+   "phrase": "Let's not jump to conclusions until…",
+   "example": "Let's not jump to conclusions until the swab plates are ready."
+  }
+ ],
+ "grammar": {
+  "title": "past modals of deduction: must have, might have, can't have, should have",
+  "blocks": [
+   {
+    "h": "A. must have + past participle: you are almost sure",
+    "p": "When the evidence points strongly to one explanation of a past event, use <strong>must have</strong> + past participle. Do not forget <em>have</em>, and use the past participle, not the past simple. For a passive idea, use <strong>must have been</strong> + past participle.",
+    "wrong": "The phage must came in with the addition vessel.",
+    "right": "The phage must have come in with the addition vessel.",
+    "examples": [
+     "The lawn is full of plaques, so it must have been a phage.",
+     "The valve must have been contaminated before the addition.",
+     "The vessel must have carried the phage from the pilot plant."
+    ]
+   },
+   {
+    "h": "B. might have / may have / could have: it is possible",
+    "p": "When there are two or more possible explanations and the evidence cannot decide, use <strong>might have, may have</strong> or <strong>could have</strong> + past participle. They mean almost the same thing. In Spanish you might say <em>puede que…</em> or <em>quizás…</em>",
+    "wrong": "The vessel might be contaminated in the wash area last week.",
+    "right": "The vessel might have been contaminated in the wash area last week.",
+    "examples": [
+     "The phage may have survived the hot-water rinse.",
+     "Someone could have touched the valve with a wet glove.",
+     "It might have happened in the pilot plant or in the wash area."
+    ]
+   },
+   {
+    "h": "C. can't have / couldn't have: it is impossible",
+    "p": "When the evidence shows that something is not possible, use <strong>can't have</strong> or <strong>couldn't have</strong> + past participle. Be careful: for a negative deduction we do not normally use <em>mustn't have</em>.",
+    "wrong": "The phage mustn't have come from the vial, because F-2 was normal.",
+    "right": "The phage can't have come from the vial, because F-2 was normal.",
+    "examples": [
+     "The inoculum can't have been the source; the plaque assay was negative.",
+     "The air couldn't have carried it in; both filters passed their integrity tests."
+    ]
+   },
+   {
+    "h": "D. should have / shouldn't have: what was expected but did not happen",
+    "p": "<strong>should have</strong> + past participle is not a deduction. It says that something was the right thing to do, but it was not done. <strong>shouldn't have</strong> + past participle criticises something that was done. In an investigation report, use it for the gap between the procedure and what happened, and keep the tone factual, not personal.",
+    "wrong": "The vessel should autoclaved before use.",
+    "right": "The vessel should have been autoclaved before use.",
+    "examples": [
+     "We should have stopped the additions until the autoclave was repaired.",
+     "The vessel shouldn't have been released without a sterilisation record.",
+     "The pilot-plant equipment shouldn't have entered the fermentation hall."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The plaque assay is clearly positive. It ___ a phage.",
+    "o": [
+     "must have been",
+     "can't have been",
+     "must be have"
+    ],
+    "a": 0,
+    "e": "Strong evidence → must have + past participle."
+   },
+   {
+    "q": "F-2 was inoculated from the same vial and is normal. The phage ___ from the vial.",
+    "o": [
+     "can't have come",
+     "must have come",
+     "mustn't have came"
+    ],
+    "a": 0,
+    "e": "Impossible according to the evidence → can't have + past participle."
+   },
+   {
+    "q": "We have two possible places and no way to decide. The vessel ___ in the pilot plant.",
+    "o": [
+     "might have been contaminated",
+     "must have been contaminated",
+     "might has been contaminated"
+    ],
+    "a": 0,
+    "e": "Only a possibility → might have + past participle; after a modal, always 'have', never 'has'."
+   },
+   {
+    "q": "The procedure says every addition vessel is autoclaved. This one wasn't. It ___ autoclaved.",
+    "o": [
+     "should have been",
+     "must have been",
+     "can't have been"
+    ],
+    "a": 0,
+    "e": "Expected but not done → should have + been + past participle."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "The phage may have survived the hot-water rinse.",
+     "The phage may have survive the hot-water rinse.",
+     "The phage may survived the hot-water rinse."
+    ],
+    "a": 0,
+    "e": "may have + past participle (survived)."
+   },
+   {
+    "q": "The vessel was released without a sterilisation record. This was a mistake. It ___ released.",
+    "o": [
+     "shouldn't have been",
+     "mustn't have been",
+     "couldn't have"
+    ],
+    "a": 0,
+    "e": "Criticism of something that was done → shouldn't have + been + past participle."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "You are the microbiologist at a starter-culture plant. Yesterday fermenter F-5 lysed at hour seven: the base consumption stopped and the plaque assay is positive. The mother culture is negative, another fermenter inoculated from the same vial is normal, and the SIP records are fine. A swab from a sampling device that was borrowed from the pilot plant on Monday is positive, and there is no sterilisation record for it.",
+  "task": "Write 100–150 words: an investigation summary for the QA lead. Say what happened, which routes you excluded and why, what you think must have happened, what is still uncertain, what should have been done, and one or two corrective actions. Use at least four different past modals and four words from today's vocabulary.",
+  "checklist": [
+   "A clear first sentence: which fermenter, what happened, when",
+   "At least one route excluded with can't have / couldn't have + a reason",
+   "Your main conclusion with must have",
+   "What is still uncertain with might have / may have",
+   "What was expected but not done with should have / shouldn't have",
+   "One or two corrective actions",
+   "At least four words from the vocabulary and your name at the end"
+  ],
+  "placeholder": "Hi Ingrid, here is a short summary of the investigation into the lysis in F-5 yesterday. At hour seven…",
+  "model": [
+   "Hi Ingrid,",
+   "Here is a short summary of the investigation into F-5.",
+   "Yesterday at hour seven, the base consumption stopped and the optical density fell. This morning the plaque assay was clearly positive, so the cell lysis must have been caused by a bacteriophage.",
+   "The phage can't have come from the inoculum: the mother culture is negative, and F-4, which was inoculated from the same vial, is normal. The SIP records are also fine.",
+   "However, the swab from the sampling device borrowed from the pilot plant is positive. The phage must have entered with that device. It might have been contaminated during the whey trials, but we can't say for certain.",
+   "The device should have been autoclaved, and it shouldn't have been used without a sterilisation record.",
+   "I propose dedicated sampling devices for production and stricter segregation from the pilot plant.",
+   "Best regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "Your site director missed the investigation meeting and asks you in the corridor: 'So, what happened in F-3?' Explain the conclusion in about one minute.",
+  "tips": [
+   "Start with the result: a phage attack, batch rejected.",
+   "Give one route you excluded with <em>can't have</em> and the reason.",
+   "Give the main conclusion with <em>must have</em> and one open question with <em>might have</em>.",
+   "Finish with what <em>should have</em> happened and the main corrective action."
+  ],
+  "model": [
+   "We lost the F-3 batch to a phage attack: the base consumption stopped at hour six and the plaque assay was positive.",
+   "It can't have come from the mother culture, because F-2 was inoculated from the same vial and finished normally.",
+   "It must have entered with the antifoam addition vessel, which might have been contaminated in the pilot plant during the whey trials.",
+   "That vessel should have been autoclaved, so from now on production will have its own dedicated addition vessels."
+  ]
+ },
+ "key_lesson": "In an investigation, match the modal to the strength of your evidence: must have for what you are almost sure of, might / may / could have for what is only possible, can't have for what the evidence excludes, and should have for what was expected but not done. Always use have + past participle after the modal."
+}
