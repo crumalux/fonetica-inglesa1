@@ -1,0 +1,485 @@
+{
+ "num": 39,
+ "date": "26 December 2026",
+ "area": "Quality · Deviations",
+ "title": "When the CAPA Didn't Work: Reopening a Recurring pH Deviation",
+ "subtitle": "Follow a failed effectiveness check, reopen an investigation that stopped at 'human error', and report exactly what each colleague said with precise reporting verbs.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Explain why a CAPA based only on retraining can fail, and what an effectiveness check is for.",
+  "Use <strong>confirm, explain, admit, deny, suggest, recommend, insist</strong> with the correct pattern (that-clause, -ing, on + -ing).",
+  "Follow a re-investigation meeting and note who said what, and who will do what.",
+  "Write a short re-investigation summary that reports colleagues' statements accurately."
+ ],
+ "vocab": [
+  {
+   "term": "drift",
+   "ipa": "drɪft",
+   "meaning": "A slow change in a sensor's signal over time, so that it no longer shows the true value; also the verb.",
+   "example": "The online pH probe drifted during the run and read higher than the offline meter."
+  },
+  {
+   "term": "offline measurement",
+   "ipa": "ˌɒfˈlaɪn ˈmeʒəmənt",
+   "meaning": "A measurement made on a sample with a separate laboratory instrument, not with the probe in the vessel.",
+   "example": "The offline measurement is our independent check of the online probe."
+  },
+  {
+   "term": "reference junction",
+   "ipa": "ˈrefrəns ˈdʒʌŋkʃn",
+   "meaning": "The small porous part of a pH electrode where the reference electrolyte makes contact with the liquid being measured.",
+   "example": "A blocked reference junction is a common cause of pH drift."
+  },
+  {
+   "term": "SIP cycle",
+   "ipa": "ˌes aɪ ˈpiː ˈsaɪkl",
+   "meaning": "One complete steam-in-place sterilisation of a vessel, including the probes installed in it.",
+   "example": "Each SIP cycle exposes the probe to steam at high temperature."
+  },
+  {
+   "term": "service life",
+   "ipa": "ˈsɜːvɪs laɪf",
+   "meaning": "The period, or number of uses, during which a part can be expected to work correctly before it must be replaced.",
+   "example": "We will define the service life of the probes from our own drift data."
+  },
+  {
+   "term": "retraining",
+   "ipa": "ˌriːˈtreɪnɪŋ",
+   "meaning": "Training people again on a procedure they have already been trained on.",
+   "example": "Retraining was the only action in the first CAPA."
+  },
+  {
+   "term": "reopen",
+   "ipa": "riˈəʊpən",
+   "meaning": "To start working again on an investigation or a record that had been closed.",
+   "example": "QA reopened the investigation after the third event."
+  },
+  {
+   "term": "interim control",
+   "ipa": "ˈɪntərɪm kənˈtrəʊl",
+   "meaning": "A temporary measure that reduces the risk until the permanent corrective action is in place.",
+   "example": "As an interim control, an offline pH check is done after every SIP."
+  },
+  {
+   "term": "success criteria",
+   "ipa": "səkˈses kraɪˈtɪəriə",
+   "meaning": "The measurable results, agreed in advance, that show whether an action has worked. The singular is 'criterion'.",
+   "example": "We agreed the success criteria before the new CAPA started."
+  },
+  {
+   "term": "recurring deviation",
+   "ipa": "rɪˈkɜːrɪŋ ˌdiːviˈeɪʃn",
+   "meaning": "A deviation of the same type that happens again after it was investigated and corrected.",
+   "example": "A recurring deviation usually means the real root cause was not found."
+  },
+  {
+   "term": "CMMS",
+   "ipa": "ˌsiː em em ˈes",
+   "meaning": "Computerised maintenance management system: software that records equipment, maintenance tasks and their history.",
+   "example": "Every probe now has its own record in the CMMS."
+  },
+  {
+   "term": "sign off",
+   "ipa": "saɪn ˈɒf",
+   "meaning": "To give formal approval to a document or a result, usually with a signature.",
+   "example": "QA will sign off the effectiveness check after twenty batches."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "The probe slowly moved away from the true value during the run. This is called…",
+   "o": [
+    "drift",
+    "sign off",
+    "retraining"
+   ],
+   "a": 0,
+   "e": "drift = a slow change of a sensor signal away from the true value."
+  },
+  {
+   "q": "A temporary measure that reduces the risk until the permanent action is ready is an…",
+   "o": [
+    "interim control",
+    "offline measurement",
+    "reference junction"
+   ],
+   "a": 0,
+   "e": "interim control = a temporary risk-reducing measure."
+  },
+  {
+   "q": "'No pH deviation in the next twenty batches' is an example of…",
+   "o": [
+    "success criteria",
+    "service life",
+    "an SIP cycle"
+   ],
+   "a": 0,
+   "e": "success criteria = measurable results agreed in advance."
+  },
+  {
+   "q": "The same type of deviation happened in March, May and August. It is a…",
+   "o": [
+    "recurring deviation",
+    "near-miss calibration",
+    "reference junction"
+   ],
+   "a": 0,
+   "e": "recurring deviation = the same type of event happening again."
+  },
+  {
+   "q": "Software that records equipment and its maintenance history is a…",
+   "o": [
+    "CMMS",
+    "SIP cycle",
+    "success criterion"
+   ],
+   "a": 0,
+   "e": "CMMS = computerised maintenance management system."
+  },
+  {
+   "q": "The porous part of a pH electrode where the reference electrolyte meets the broth is the…",
+   "o": [
+    "reference junction",
+    "service life",
+    "interim control"
+   ],
+   "a": 0,
+   "e": "reference junction = contact point of the reference electrolyte."
+  }
+ ],
+ "reading": {
+  "title": "Three Times the Same Mistake?",
+  "words": 374,
+  "paras": [
+   "At a probiotics plant near Shannon, fermenter F-12 grows <em>Lactobacillus</em> at 2,300 litres under pH control. In March, the offline measurement at the end of a batch was clearly lower than the value shown by the online probe. A deviation was raised. The investigation concluded that the operator must have made a mistake during calibration, and the only CAPA was retraining.",
+   "In May the same thing happened with a different operator, and in August it happened again. The effectiveness check was due in September, and its success criterion was simple: no recurrence in the next ten batches. It failed, and QA lead Aoife Brennan reopened the investigation.",
+   "This time the team looked at the records before looking at the people. The calibration records <strong>confirmed that</strong> every probe had passed its two-point calibration. Both operators from May and August <strong>denied skipping</strong> any step, and their records were complete.",
+   "Declan, the instrument technician, <strong>explained to</strong> the team <strong>that</strong> the probes are calibrated on the bench before they are installed and sterilised. The calibration, therefore, cannot show any damage that happens later, during the SIP cycle. The probe supplier's specialist <strong>pointed out that</strong> every sterilisation ages the reference junction a little, and she <strong>recommended counting</strong> the cycles of each probe.",
+   "Nobody had counted them, because the probes were not in the CMMS. When Declan checked the batch records, he found that the three probes that had drifted had done far more SIP cycles than the others.",
+   "The real root cause was not human error. It was the lack of a defined service life for the probes. Aoife <strong>admitted that</strong> the first investigation had stopped too early, because 'human error' was the quickest answer.",
+   "The new CAPA registers every probe in the CMMS with a cycle counter, and the service life will be defined from the plant's own drift data and the supplier's advice. As an interim control, operators compare the online value with an offline measurement after every SIP and at mid-batch.",
+   "Aoife <strong>insisted on agreeing</strong> the success criteria before the new CAPA started, and she will sign off the effectiveness check only after twenty batches. <strong>Retraining is an action, not a root cause. When three different people make the same mistake, look at the system first.</strong>"
+  ],
+  "quote": "If three different people make the same mistake, the problem is probably not the people.",
+  "questions": [
+   {
+    "q": "Why did the first CAPA fail?",
+    "o": [
+     "It was based on human error, but the real cause was the probes' unknown number of SIP cycles.",
+     "The operators did not attend the retraining.",
+     "The calibration buffers were out of date."
+    ],
+    "a": 0,
+    "e": "The root cause was the lack of a defined service life, not human error."
+   },
+   {
+    "q": "Why couldn't the calibration records show the problem?",
+    "o": [
+     "The probes are calibrated before they are sterilised, so later damage is not visible.",
+     "The calibration records were incomplete.",
+     "The probes were never calibrated."
+    ],
+    "a": 0,
+    "e": "Declan explained that calibration happens on the bench before SIP."
+   },
+   {
+    "q": "What did the supplier's specialist recommend?",
+    "o": [
+     "Counting the SIP cycles of each probe.",
+     "Retraining the operators again.",
+     "Stopping the SIP of the probes."
+    ],
+    "a": 0,
+    "e": "She recommended counting the cycles of each probe."
+   },
+   {
+    "q": "What is the interim control?",
+    "o": [
+     "An offline pH comparison after every SIP and at mid-batch.",
+     "A new cycle counter in the CMMS.",
+     "Twenty batches without a deviation."
+    ],
+    "a": 0,
+    "e": "The CMMS counter is the permanent action; twenty batches is the success criterion."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Reopening the pH investigation",
+  "intro": "The effectiveness check for the March pH deviation on F-12 has failed. Aoife (QA lead), Sinéad (production supervisor) and Declan (instrument technician) meet to reopen the investigation. Listen for what each person reports, what they agree, and who does what.",
+  "lines": [
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Thanks for coming, both. As you know, the effectiveness check for the March pH deviation has failed, so I've reopened the investigation."
+   },
+   {
+    "spk": "Sinéad",
+    "voice": "bf_emma",
+    "text": "I've spoken to the operators from May and August. They both deny skipping any step, and their calibration records are complete."
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_lewis",
+    "text": "That matches what I found. Every calibration passed. The problem appears later, after the sterilisation."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Can you explain what you mean by later?"
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_lewis",
+    "text": "We calibrate the probe on the bench, and then it goes through the SIP with the vessel. Every cycle ages the reference junction a little, and the calibration can't show that."
+   },
+   {
+    "spk": "Sinéad",
+    "voice": "bf_emma",
+    "text": "So how many cycles had those three probes done?"
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_lewis",
+    "text": "That's the thing. Nobody counts them. I went through the batch records last night: the three probes that drifted had all done more than forty cycles. The others were under twenty."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Then retraining was never going to fix it. I have to admit we closed the first investigation too quickly."
+   },
+   {
+    "spk": "Sinéad",
+    "voice": "bf_emma",
+    "text": "I'd recommend an offline pH check after every SIP, at least until we have a proper service life for the probes."
+   },
+   {
+    "spk": "Declan",
+    "voice": "bm_lewis",
+    "text": "Agreed. And I suggest putting every probe into the CMMS with a cycle counter. I can have that done by Friday."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_isabella",
+    "text": "Good. But I insist on one thing: we agree the success criteria today, before the new CAPA starts. No pH deviations in the next twenty batches."
+   },
+   {
+    "spk": "Sinéad",
+    "voice": "bf_emma",
+    "text": "Fine. I'll update the batch record so that operators write the offline value next to the online one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What did the operators from May and August say?",
+    "o": [
+     "They denied skipping any step.",
+     "They admitted using the wrong buffer.",
+     "They said they had never been trained."
+    ],
+    "a": 0,
+    "e": "Sinéad: 'They both deny skipping any step.'"
+   },
+   {
+    "q": "How many SIP cycles had the three drifting probes done?",
+    "o": [
+     "More than forty",
+     "Under twenty",
+     "Exactly twenty"
+    ],
+    "a": 0,
+    "e": "Declan: 'more than forty cycles. The others were under twenty.'"
+   },
+   {
+    "q": "When can Declan have the probes in the CMMS?",
+    "o": [
+     "By Friday",
+     "By tonight",
+     "After twenty batches"
+    ],
+    "a": 0,
+    "e": "Declan: 'I can have that done by Friday.'"
+   },
+   {
+    "q": "What will Sinéad change?",
+    "o": [
+     "The batch record, so that operators write the offline value next to the online one.",
+     "The calibration procedure for the probes.",
+     "The success criteria of the CAPA."
+    ],
+    "a": 0,
+    "e": "Sinéad: 'I'll update the batch record so that operators write the offline value next to the online one.'"
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "The effectiveness check showed that…",
+   "example": "The effectiveness check showed that the first CAPA had not removed the cause."
+  },
+  {
+   "phrase": "According to the records, …",
+   "example": "According to the records, every probe passed its calibration."
+  },
+  {
+   "phrase": "We stopped too early at…",
+   "example": "We stopped too early at human error, because it was the quickest answer."
+  },
+  {
+   "phrase": "As an interim control, we will… until…",
+   "example": "As an interim control, we will check the pH offline until the service life is defined."
+  },
+  {
+   "phrase": "Let's agree the success criteria before…",
+   "example": "Let's agree the success criteria before the new CAPA starts."
+  }
+ ],
+ "grammar": {
+  "title": "reporting verbs: confirm, explain, recommend, deny, insist",
+  "blocks": [
+   {
+    "h": "A. confirm, explain, admit, point out + that-clause (and explain TO somebody)",
+    "p": "These verbs report a statement: <strong>verb + that + clause</strong>. In a report, the verb shows the intention: <em>confirm</em> = say that something is true; <em>admit</em> = accept something negative; <em>point out</em> = draw attention to a fact. Be careful with <strong>explain</strong>: we explain something <strong>to</strong> somebody. Never <em>explain me / explain us</em> (in Spanish <em>explicarnos</em> has no preposition, but English needs <em>to</em>).",
+    "wrong": "Declan explained us that the probes are calibrated before SIP.",
+    "right": "Declan explained to us that the probes are calibrated before SIP.",
+    "examples": [
+     "The calibration records confirmed that every probe had passed.",
+     "The specialist pointed out that every sterilisation ages the reference junction.",
+     "Aoife admitted that the first investigation had stopped too early."
+    ]
+   },
+   {
+    "h": "B. deny and admit + -ing",
+    "p": "<strong>deny</strong> and <strong>admit</strong> can also take <strong>-ing</strong> (or <em>admit to</em> + -ing). They are never followed by <em>to</em> + infinitive. Both can also take a that-clause.",
+    "wrong": "Both operators denied to skip a step.",
+    "right": "Both operators denied skipping a step.",
+    "examples": [
+     "The operator denied using an expired buffer.",
+     "Aoife admitted closing the investigation too quickly.",
+     "Nobody denied that the probes had drifted."
+    ]
+   },
+   {
+    "h": "C. suggest and recommend + -ing or that + (should) + verb",
+    "p": "Use <strong>suggest / recommend + -ing</strong>, or <strong>suggest / recommend + that + subject + (should) + base verb</strong>. Do not use <em>suggest somebody to do</em>: it is a very common mistake for Spanish speakers (<em>nos sugirió contar…</em>).",
+    "wrong": "The supplier suggested us to count the SIP cycles.",
+    "right": "The supplier suggested counting the SIP cycles.",
+    "examples": [
+     "Sinéad recommended adding an offline pH check after every SIP.",
+     "Declan suggested that we put every probe into the CMMS.",
+     "QA recommended that the service life should be defined from our own data."
+    ]
+   },
+   {
+    "h": "D. insist on + -ing, or insist that + clause",
+    "p": "<strong>insist</strong> shows a strong, firm position. Use <strong>insist on + -ing</strong> or <strong>insist that + clause</strong>. Never <em>insist to do</em>. In a report, <em>insist</em> tells the reader that the person did not accept a compromise.",
+    "wrong": "Aoife insisted to agree the success criteria first.",
+    "right": "Aoife insisted on agreeing the success criteria first.",
+    "examples": [
+     "QA insisted on keeping the interim control until the sign-off.",
+     "Aoife insisted that the effectiveness check should cover twenty batches."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Both operators ___ skipping any step in the calibration.",
+    "o": [
+     "denied",
+     "refused",
+     "insisted"
+    ],
+    "a": 0,
+    "e": "deny + -ing. 'Refuse' takes to + infinitive, and 'insist' needs 'on'."
+   },
+   {
+    "q": "Declan explained ___ that the calibration is done before the SIP.",
+    "o": [
+     "to the team",
+     "the team",
+     "at the team"
+    ],
+    "a": 0,
+    "e": "explain something TO somebody."
+   },
+   {
+    "q": "The supplier's specialist suggested ___ the cycles of each probe.",
+    "o": [
+     "counting",
+     "us to count",
+     "to counting"
+    ],
+    "a": 0,
+    "e": "suggest + -ing; never 'suggest somebody to do'."
+   },
+   {
+    "q": "Aoife insisted ___ the success criteria before the CAPA started.",
+    "o": [
+     "on agreeing",
+     "to agree",
+     "agreeing"
+    ],
+    "a": 0,
+    "e": "insist ON + -ing."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "Aoife admitted that the team had closed the investigation too early.",
+     "Aoife admitted us that the team had closed the investigation too early.",
+     "Aoife admitted to close the investigation too early."
+    ],
+    "a": 0,
+    "e": "admit + that-clause (no indirect object), or admit (to) + -ing; never admit to + infinitive."
+   },
+   {
+    "q": "Declan said: 'Yes, I checked, and all three probes had done more than forty cycles.' In the report: Declan ___ that the three probes had done more than forty cycles.",
+    "o": [
+     "confirmed",
+     "denied",
+     "recommended"
+    ],
+    "a": 0,
+    "e": "He says a fact is true after checking it → confirm."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "You own a recurring deviation: three times in four months, the bioburden result of a buffer held in tank T-40 before filtration was above the alert level. The first CAPA was retraining in sampling, and its effectiveness check has failed. In the re-investigation: the QC analyst confirmed that all samples were tested within the allowed time; the operator denied changing the sampling method; the maintenance engineer explained that the spray ball in T-40 was replaced in June with a different model; the validation lead pointed out that no spray-coverage test was done after the change; QA insisted on keeping T-40 on hold until the test is done.",
+  "task": "Write 100–150 words: the re-investigation summary for the deviation record. Report what each person said with at least five different reporting verbs, state the new probable root cause, one interim control, one corrective action and one success criterion. Use at least three words from today's vocabulary.",
+  "checklist": [
+   "A first sentence that says which deviation was reopened and why",
+   "At least five different reporting verbs with the correct pattern",
+   "explain TO somebody; deny / suggest / recommend + -ing; insist ON + -ing",
+   "The new probable root cause (not 'human error')",
+   "One interim control and one corrective action",
+   "One success criterion for the effectiveness check",
+   "At least three words from the vocabulary and your name at the end"
+  ],
+  "placeholder": "The deviation on tank T-40 was reopened because the effectiveness check of the first CAPA failed. During the re-investigation, the QC analyst confirmed that…",
+  "model": [
+   "Re-investigation summary: bioburden in buffer tank T-40",
+   "This recurring deviation was reopened because the effectiveness check of the first CAPA (retraining) failed.",
+   "The QC analyst confirmed that all samples had been tested within the allowed time, and the operator denied changing the sampling method. However, the maintenance engineer explained to the team that the spray ball had been replaced in June with a different model. The validation lead pointed out that no spray-coverage test had been done after the change.",
+   "The probable root cause is therefore incomplete cleaning of T-40 after an unassessed equipment change, not human error.",
+   "As an interim control, QA insisted on keeping T-40 on hold. I recommend repeating the coverage test and adding spray devices to the change-control checklist. Success criterion: no bioburden result above the alert level in the next fifteen buffer batches.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "Your site director asks you at the coffee machine: 'Why didn't the first CAPA on the F-12 pH problem work?' Answer in about one minute and report what people said.",
+  "tips": [
+   "Start with the answer: the root cause was wrong, so retraining could not work.",
+   "Report one fact with <em>confirmed that</em> and one with <em>explained that</em>.",
+   "Say what the team <em>admitted</em> and what someone <em>recommended</em> (+ -ing).",
+   "Finish with the new CAPA and the success criterion."
+  ],
+  "model": [
+   "The first CAPA didn't work because we treated it as human error, so retraining could never fix it.",
+   "The records confirmed that every calibration had passed, and Declan explained that the damage happens later, during the SIP cycles.",
+   "We admitted that we had stopped too early, and the supplier recommended counting the cycles of each probe.",
+   "Now every probe is in the CMMS with a cycle counter, and we will sign off the effectiveness check only after twenty batches without a pH deviation."
+  ]
+ },
+ "key_lesson": "A reporting verb tells the reader the intention, not only the words: confirm a fact, explain something TO somebody, admit a weakness, deny something, recommend or suggest + -ing, insist ON + -ing. And in CAPA work: if the same deviation comes back, the first root cause was wrong; look at the system, and agree the success criteria before you start."
+}
