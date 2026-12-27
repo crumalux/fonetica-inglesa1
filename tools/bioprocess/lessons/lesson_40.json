@@ -1,0 +1,486 @@
+{
+ "num": 40,
+ "date": "27 December 2026",
+ "area": "Quality · Data integrity",
+ "title": "Who Changed the Setpoint? Shared Logins and Audit Trails",
+ "subtitle": "Follow an audit observation about a shared account on a fermenter control screen, learn the language of electronic records, and use must, have to, mustn't, don't have to and should with precision.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Explain why a shared login breaks the <strong>attributable</strong> principle of ALCOA+ in an electronic system.",
+  "Use <strong>must, have to, mustn't, don't have to and should</strong> correctly, and never confuse <em>mustn't</em> with <em>don't have to</em>.",
+  "Understand a meeting where QA, automation and production agree the actions for an audit response.",
+  "Write a clear, professional reply to an auditor's observation about electronic records."
+ ],
+ "vocab": [
+  {
+   "term": "audit trail",
+   "ipa": "ˈɔːdɪt treɪl",
+   "meaning": "A secure, automatic record of who did what in a computer system, and when.",
+   "example": "The audit trail showed that the setpoint had been changed at 02:14."
+  },
+  {
+   "term": "shared account",
+   "ipa": "ʃeəd əˈkaʊnt",
+   "meaning": "One user name and password used by several people.",
+   "example": "A shared account makes it impossible to know who made a change."
+  },
+  {
+   "term": "user privileges",
+   "ipa": "ˈjuːzə ˈprɪvəlɪdʒɪz",
+   "meaning": "What each user is allowed to do in a system, according to their role.",
+   "example": "Operators have different user privileges from engineers."
+  },
+  {
+   "term": "attributable",
+   "ipa": "əˈtrɪbjətəbl",
+   "meaning": "Linked clearly to the person who did the action or recorded the data.",
+   "example": "Every entry in a GMP record must be attributable to one person."
+  },
+  {
+   "term": "contemporaneous",
+   "ipa": "kənˌtempəˈreɪniəs",
+   "meaning": "Recorded at the time the action happens, not later.",
+   "example": "Records must be contemporaneous, so we write results as soon as we get them."
+  },
+  {
+   "term": "metadata",
+   "ipa": "ˈmetədeɪtə",
+   "meaning": "Data about data, for example the user, the date, the time and the units of a result.",
+   "example": "Without its metadata, a number in a database means very little."
+  },
+  {
+   "term": "setpoint",
+   "ipa": "ˈsetpɔɪnt",
+   "meaning": "The target value that a control system tries to keep, such as a temperature or a DO level.",
+   "example": "The dissolved oxygen setpoint was lowered from thirty to twenty per cent."
+  },
+  {
+   "term": "reason for change",
+   "ipa": "ˈriːzn fə tʃeɪndʒ",
+   "meaning": "A short explanation that a user enters when they modify data or a parameter.",
+   "example": "The new software asks for a reason for change before it accepts a new setpoint."
+  },
+  {
+   "term": "time stamp",
+   "ipa": "ˈtaɪm stæmp",
+   "meaning": "The date and time that a system adds automatically to an action or a record.",
+   "example": "Each entry has a time stamp from the server clock."
+  },
+  {
+   "term": "electronic signature",
+   "ipa": "ˌɪlekˈtrɒnɪk ˈsɪɡnətʃə",
+   "meaning": "A secure, personal approval in a computer system that has the same value as a handwritten signature.",
+   "example": "The batch record is approved with an electronic signature."
+  },
+  {
+   "term": "log off",
+   "ipa": "lɒɡ ˈɒf",
+   "meaning": "Close your session in a computer system so that nobody else can work under your name.",
+   "example": "Please log off before you leave the control room."
+  },
+  {
+   "term": "observation",
+   "ipa": "ˌɒbzəˈveɪʃn",
+   "meaning": "A problem that an auditor writes in the audit report and that the company must answer.",
+   "example": "The auditor raised three observations about data integrity."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "The secure record that shows who changed a value, and when, is the…",
+   "o": [
+    "audit trail",
+    "setpoint",
+    "shared account"
+   ],
+   "a": 0,
+   "e": "audit trail = the automatic history of actions in a system."
+  },
+  {
+   "q": "If you can't say which person made an entry, the entry is not…",
+   "o": [
+    "attributable",
+    "contemporaneous",
+    "electronic"
+   ],
+   "a": 0,
+   "e": "Attributable = linked to the person who did it. It is the first A in ALCOA+."
+  },
+  {
+   "q": "A result written in the logbook two days after the test is not…",
+   "o": [
+    "contemporaneous",
+    "attributable",
+    "metadata"
+   ],
+   "a": 0,
+   "e": "Contemporaneous = recorded at the time of the action."
+  },
+  {
+   "q": "The user, the date, the time and the units of a result are its…",
+   "o": [
+    "metadata",
+    "user privileges",
+    "observations"
+   ],
+   "a": 0,
+   "e": "metadata = data about the data."
+  },
+  {
+   "q": "The target value that the control system tries to maintain is the…",
+   "o": [
+    "setpoint",
+    "time stamp",
+    "reason for change"
+   ],
+   "a": 0,
+   "e": "setpoint = target value (for example DO 30 %)."
+  },
+  {
+   "q": "Before you leave the HMI, you should ___ so that nobody can use your session.",
+   "o": [
+    "log off",
+    "attribute",
+    "time stamp"
+   ],
+   "a": 0,
+   "e": "log off = close your session."
+  }
+ ],
+ "reading": {
+  "title": "Who Changed the Setpoint?",
+  "words": 374,
+  "paras": [
+   "During a two-day customer audit at an enzyme fermentation plant near Carlow, the auditor stopped in the control room and asked a simple question: \"Who changed this setpoint?\" She was looking at the audit trail of fermenter F-05, a 2,000-litre production vessel. At 02:14 on a Sunday, the dissolved oxygen setpoint had been lowered from 30 % to 20 %.",
+   "The audit trail had recorded the time stamp, the old value and the new value. However, the user name was <em>OPERATOR1</em>, a shared account that everyone on the night shift used. No reason for change had been entered. The batch had met all its specifications, but nobody could say who had made the change, or why.",
+   "This is exactly the kind of gap that the ALCOA+ principles are designed to prevent. The first letter, A, means <strong>attributable</strong>: every action in a GMP record must be linked to one person. A shared account makes this impossible. In addition, the change did not appear in the paper batch record, so the record was neither complete nor contemporaneous.",
+   "Shared accounts rarely exist because someone wants to hide something. They usually exist because they are convenient. The control screen is inside the suite, operators wear gloves, and logging in for every small action feels slow. When the system was installed years ago, individual accounts were simply never set up.",
+   "The auditor wrote it as an observation. She also noted that QA reviewed the paper batch record before release, but did not review the electronic audit trail of the critical parameters.",
+   "The site's response plan has four parts. Every operator will receive a personal account with user privileges that match their role. The screen will log users off automatically after a short period of inactivity. The system will require a reason for change for every critical setpoint. Finally, QA will review the audit trail of those parameters before each batch is released.",
+   "\"A record that can't tell you who did something is only half a record,\" said the QA manager at the close-out meeting.",
+   "The lesson is clear: data integrity is not only about paper logbooks and pens. Electronic systems need the same discipline, and sometimes they need more, because one shared password can make hundreds of records anonymous."
+  ],
+  "quote": "A record that can't tell you who did something is only half a record.",
+  "questions": [
+   {
+    "q": "Why was the DO setpoint change a problem, even though the batch met its specifications?",
+    "o": [
+     "It could not be attributed to a person, and no reason had been recorded.",
+     "The new setpoint was outside the validated range.",
+     "The audit trail had not recorded the old and new values."
+    ],
+    "a": 0,
+    "e": "The user was a shared account and there was no reason for change."
+   },
+   {
+    "q": "According to the text, why do shared accounts usually exist?",
+    "o": [
+     "Because they are convenient and individual accounts were never set up.",
+     "Because operators want to hide their mistakes.",
+     "Because the regulations allow them on the night shift."
+    ],
+    "a": 0,
+    "e": "'They usually exist because they are convenient.'"
+   },
+   {
+    "q": "What did the auditor note about QA's review before release?",
+    "o": [
+     "QA reviewed the paper record but not the electronic audit trail.",
+     "QA did not review the paper batch record.",
+     "QA reviewed the audit trail only on Sundays."
+    ],
+    "a": 0,
+    "e": "QA 'did not review the electronic audit trail of the critical parameters'."
+   },
+   {
+    "q": "Which of these is NOT part of the site's response plan?",
+    "o": [
+     "Removing the audit trail from the control system.",
+     "Personal accounts for every operator.",
+     "Automatic log-off after a period of inactivity."
+    ],
+    "a": 0,
+    "e": "The plan adds controls; it never removes the audit trail."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Agreeing the audit response",
+  "intro": "Niamh (QA lead), Tomás (automation engineer) and Paul (night-shift supervisor) meet to agree the actions for the auditor's observation about the shared account on fermenter F-05.",
+  "lines": [
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Right, we have to send our response to the auditor by Friday, so let's agree the actions today. Tomás, can the screen on F-05 work with individual accounts?"
+   },
+   {
+    "spk": "Tomás",
+    "voice": "bm_lewis",
+    "text": "Yes, it can. The software already supports it; we just never configured it. I can set up personal accounts for all twenty-two operators by the end of next week."
+   },
+   {
+    "spk": "Paul",
+    "voice": "bm_george",
+    "text": "Will they have to log in every time they touch the screen? With gloves on, that's going to be slow."
+   },
+   {
+    "spk": "Tomás",
+    "voice": "bm_lewis",
+    "text": "No, they won't have to log in for every action. They'll log in once at the start, and the screen will log them off automatically after ten minutes without activity."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Ten minutes is fine for me. But people mustn't share their passwords, not even with a supervisor. That has to be very clear in the training."
+   },
+   {
+    "spk": "Paul",
+    "voice": "bm_george",
+    "text": "Understood. What about the setpoint change from that Sunday night? Do we have to find out who made it?"
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "We should try. Check the shift roster and the paper log for that night. If we can't attribute it, we must say so honestly in the response."
+   },
+   {
+    "spk": "Paul",
+    "voice": "bm_george",
+    "text": "I've already looked. Two operators were on shift, and neither of them remembers changing it."
+   },
+   {
+    "spk": "Tomás",
+    "voice": "bm_lewis",
+    "text": "From now on, the system will ask for a reason before it accepts a change to the DO, pH or temperature setpoints. Nobody will be able to skip it."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Good. And QA will review the audit trail for those critical parameters before every batch is released. We don't have to review every alarm acknowledgement, only the critical changes."
+   },
+   {
+    "spk": "Paul",
+    "voice": "bm_george",
+    "text": "Should I tell the night shift before the new accounts go live?"
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Yes, please. Tell them at Monday's huddle. This isn't about blaming anyone; it's about making every record attributable."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When will the screen log a user off automatically?",
+    "o": [
+     "After ten minutes without activity.",
+     "After every single action.",
+     "At the end of each shift."
+    ],
+    "a": 0,
+    "e": "Tomás: 'after ten minutes without activity'."
+   },
+   {
+    "q": "What did Paul find out about the Sunday night change?",
+    "o": [
+     "Two operators were on shift, and neither remembers changing it.",
+     "One operator admitted changing the setpoint.",
+     "Nobody was on shift that night."
+    ],
+    "a": 0,
+    "e": "Paul: 'neither of them remembers changing it'."
+   },
+   {
+    "q": "Which changes will need a reason before the system accepts them?",
+    "o": [
+     "Changes to the DO, pH and temperature setpoints.",
+     "Every alarm acknowledgement.",
+     "Only changes made during the night shift."
+    ],
+    "a": 0,
+    "e": "Tomás lists DO, pH and temperature setpoints."
+   },
+   {
+    "q": "What does Niamh say QA doesn't have to review?",
+    "o": [
+     "Every alarm acknowledgement.",
+     "The critical setpoint changes.",
+     "The audit trail before batch release."
+    ],
+    "a": 0,
+    "e": "'We don't have to review every alarm acknowledgement, only the critical changes.'"
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "We acknowledge the observation and…",
+   "example": "We acknowledge the observation and have started a full review of user access on the control system."
+  },
+  {
+   "phrase": "The root cause was identified as…",
+   "example": "The root cause was identified as the absence of individual accounts on the HMI."
+  },
+  {
+   "phrase": "As a corrective action, …",
+   "example": "As a corrective action, the shared account will be disabled by 15 January."
+  },
+  {
+   "phrase": "To prevent recurrence, …",
+   "example": "To prevent recurrence, the system will require a reason for every change to a critical setpoint."
+  },
+  {
+   "phrase": "Evidence of completion will be provided…",
+   "example": "Evidence of completion will be provided with our next quarterly update."
+  }
+ ],
+ "grammar": {
+  "title": "obligation and prohibition: must, have to, mustn't, don't have to, should",
+  "blocks": [
+   {
+    "h": "A. must and have to: both mean obligation",
+    "p": "Use <strong>must</strong> for rules in SOPs and for obligations that you or your company decide. Use <strong>have to</strong> for obligations that come from outside (a customer, a regulator, a deadline). In writing, <em>must</em> sounds more formal. <strong>Must has no past form</strong>: for the past, use <strong>had to</strong>. After <em>must</em>, never use <em>to</em>.",
+    "wrong": "Last month we must to repeat the training for the night shift.",
+    "right": "Last month we had to repeat the training for the night shift.",
+    "examples": [
+     "Every operator must log in with a personal account.",
+     "We have to send our response to the auditor by Friday.",
+     "In 2019 we had to replace the whole control system."
+    ]
+   },
+   {
+    "h": "B. mustn't vs don't have to: completely different meanings",
+    "p": "<strong>mustn't</strong> = it is forbidden (<em>está prohibido</em>). <strong>don't have to</strong> = it is not necessary, but you can if you want (<em>no hace falta</em>). Spanish speakers often translate <em>no tienen que</em> as <em>don't have to</em> when they want to say it is forbidden. In a GMP reply, this mistake changes the meaning of your rule.",
+    "wrong": "Operators don't have to share their passwords. (= it is optional!)",
+    "right": "Operators mustn't share their passwords. (= it is forbidden)",
+    "examples": [
+     "You mustn't write passwords on the side of the screen.",
+     "Operators don't have to log in for every action; one login per session is enough.",
+     "QA doesn't have to review every alarm acknowledgement, only the critical changes."
+    ]
+   },
+   {
+    "h": "C. should: a recommendation, not a rule",
+    "p": "<strong>should / shouldn't</strong> are weaker. Use them for good practice and recommendations. In a reply to an auditor, be careful: if something is a firm requirement, write <em>must</em>; if you write <em>should</em>, the reader understands that it is only advised. For past obligation, use <em>had to</em>, not <em>should</em>.",
+    "wrong": "Operators should log in with their own account. (for a firm rule in an SOP)",
+    "right": "Operators must log in with their own account.",
+    "examples": [
+     "In our view, the audit trail review should also be part of the annual training.",
+     "You should check the shift roster before you write the investigation.",
+     "Supervisors shouldn't sign for actions that they didn't see."
+    ]
+   },
+   {
+    "h": "D. Formal obligation in reports: the passive with must",
+    "p": "In SOPs and audit responses, the action is often more important than the person. Use <strong>must be / must not be / must never be + past participle</strong>. You can also use <strong>is required to</strong> and <strong>is not permitted</strong>.",
+    "wrong": "Every change to a critical setpoint must justified.",
+    "right": "Every change to a critical setpoint must be justified.",
+    "examples": [
+     "Shared accounts must not be used on GMP systems.",
+     "Passwords must never be shared, not even with a supervisor.",
+     "Each operator is required to complete data integrity training before receiving an account."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Operators ___ share their passwords. It is strictly forbidden.",
+    "o": [
+     "mustn't",
+     "don't have to",
+     "shouldn't have"
+    ],
+    "a": 0,
+    "e": "Forbidden = mustn't. 'Don't have to' means it is not necessary."
+   },
+   {
+    "q": "With the new system, operators ___ log in for every action. One login per session is enough.",
+    "o": [
+     "don't have to",
+     "mustn't",
+     "must"
+    ],
+    "a": 0,
+    "e": "Not necessary = don't have to."
+   },
+   {
+    "q": "Last year we ___ repeat the training because the SOP changed.",
+    "o": [
+     "had to",
+     "must",
+     "have to"
+    ],
+    "a": 0,
+    "e": "Must has no past form: use had to."
+   },
+   {
+    "q": "Every change to a critical setpoint ___ in the audit trail.",
+    "o": [
+     "must be recorded",
+     "must recorded",
+     "must to be recorded"
+    ],
+    "a": 0,
+    "e": "Passive with a modal: must + be + past participle, never 'must to'."
+   },
+   {
+    "q": "It isn't a requirement, but in our view the review frequency ___ be increased.",
+    "o": [
+     "should",
+     "must",
+     "has to"
+    ],
+    "a": 0,
+    "e": "A recommendation, not a rule = should."
+   },
+   {
+    "q": "Do operators ___ sign the paper log as well?",
+    "o": [
+     "have to",
+     "must",
+     "should to"
+    ],
+    "a": 0,
+    "e": "Questions with do need have to: 'Do they have to…?'. 'Do they must' and 'should to' are wrong."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "You are the production manager at a fermentation plant. A customer auditor wrote this observation: \"Observation 3: Operators use a shared account (OPERATOR1) on the control screen of fermenter F-05. A change to the dissolved oxygen setpoint during batch 26-114 cannot be attributed to an individual, and no reason for change was recorded. Audit trails are not reviewed before batch release.\" QA asks you to write the production part of the response.",
+  "task": "Write 100–150 words: the production reply to Observation 3. Acknowledge the observation, explain the cause, and describe the corrective and preventive actions with dates. Use must, mustn't, have to (or had to), don't have to and should at least once each, and four words from today's vocabulary.",
+  "checklist": [
+   "A title or first sentence that names the observation",
+   "A clear acknowledgement (We acknowledge…)",
+   "The cause, explained honestly and briefly",
+   "Corrective and preventive actions, each with a date or a responsible person",
+   "must, mustn't, have to / had to, don't have to and should, each used once",
+   "At least four words from the vocabulary",
+   "A professional closing"
+  ],
+  "placeholder": "Response to Observation 3: shared account on the F-05 control screen. We acknowledge the observation. …",
+  "model": [
+   "Response to Observation 3: shared account on the F-05 control screen",
+   "We acknowledge the observation. The shared account was created when the control system was installed, and individual accounts were never configured. We investigated the DO setpoint change on batch 26-114, but we could not attribute it to one person. The batch met all its specifications.",
+   "As a corrective action, every operator will have a personal account by 15 January, and the shared account will be disabled. Operators must log in with their own account, and they mustn't share passwords under any circumstances. The screen will log users off automatically after ten minutes of inactivity.",
+   "To prevent recurrence, the system will require a reason for change for every critical setpoint, so operators don't have to write these changes in the paper log. QA will have to review these audit trail entries before each batch is released. We believe this topic should be part of the annual data integrity training.",
+   "Kind regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "A new operator asks you: 'Why can't we just keep the shared login? It's much faster.' Answer in about one minute.",
+  "tips": [
+   "Start with the main idea: every GMP record must be attributable to one person.",
+   "Give a real example: a setpoint change that nobody can explain.",
+   "Use mustn't and don't have to correctly.",
+   "Finish with something positive: what makes the new system easier."
+  ],
+  "model": [
+   "I understand, but in GMP every action must be attributable to one person, and a shared login makes that impossible.",
+   "Last month an auditor found a setpoint change at two in the morning, and nobody could say who made it or why.",
+   "With personal accounts, you mustn't share your password, but you don't have to log in for every single action, because the session stays open while you are working.",
+   "So it's only a few seconds more for you, and it protects you as well, because the record shows exactly what you did."
+  ]
+ },
+ "key_lesson": "mustn't = it is forbidden; don't have to = it is not necessary. In a reply to an auditor, use must for your rules, have to for external obligations, had to for the past and should only for recommendations."
+}
