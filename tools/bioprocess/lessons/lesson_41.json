@@ -1,0 +1,486 @@
+{
+ "num": 41,
+ "date": "28 December 2026",
+ "area": "Equipment · CIP / SIP",
+ "title": "A New Branch in the Harvest Line: When a Passed CIP Is Not Enough",
+ "subtitle": "Learn to explain why a modified CIP circuit must be revalidated, follow a revalidation planning meeting, and describe a cleaning cycle in a validation report with the passive and modal verbs.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Explain why a CIP cycle that passes at the return sensor can still leave a branch dirty.",
+  "Use the <strong>passive with modal verbs</strong> (must be cleaned, can't be drained, should have been revalidated) in procedures and reports.",
+  "Understand a meeting where validation, engineering and QA plan the revalidation of a modified circuit.",
+  "Write a clear description of a CIP cycle for section 3 of a validation report."
+ ],
+ "vocab": [
+  {
+   "term": "CIP circuit",
+   "ipa": "ˌsiː aɪ ˈpiː ˈsɜːkɪt",
+   "meaning": "All the tanks, pipes and valves that are cleaned together in one CIP cycle.",
+   "example": "The new branch was added to the harvest CIP circuit in November."
+  },
+  {
+   "term": "supply and return",
+   "ipa": "səˈplaɪ ənd rɪˈtɜːn",
+   "meaning": "The line that sends cleaning solution out to the equipment, and the line that brings it back to the CIP skid.",
+   "example": "Temperature and conductivity are measured on the return line."
+  },
+  {
+   "term": "flow velocity",
+   "ipa": "fləʊ vəˈlɒsəti",
+   "meaning": "How fast the liquid moves inside the pipe, usually in metres per second.",
+   "example": "The flow velocity in the new branch was much lower than in the main line."
+  },
+  {
+   "term": "turbulent flow",
+   "ipa": "ˈtɜːbjələnt fləʊ",
+   "meaning": "Fast, irregular flow that scrubs the pipe wall; it gives the mechanical action of cleaning.",
+   "example": "Without turbulent flow, soil can stay on the pipe wall."
+  },
+  {
+   "term": "tee piece",
+   "ipa": "ˈtiː piːs",
+   "meaning": "A T-shaped pipe fitting where one line divides into two.",
+   "example": "The white residue was found inside the tee piece."
+  },
+  {
+   "term": "drainability",
+   "ipa": "ˌdreɪnəˈbɪləti",
+   "meaning": "The ability of a pipe or vessel to empty completely by gravity.",
+   "example": "Poor drainability leaves rinse water that bacteria can use to grow."
+  },
+  {
+   "term": "swab sample",
+   "ipa": "swɒb ˈsɑːmpl",
+   "meaning": "A sample taken by wiping a defined surface area with a swab, to test for residues or microorganisms.",
+   "example": "Swab samples were taken at six worst-case locations."
+  },
+  {
+   "term": "total organic carbon (TOC)",
+   "ipa": "ˈtəʊtl ɔːˈɡænɪk ˈkɑːbən",
+   "meaning": "A test that measures carbon from organic material; it shows product or detergent residues.",
+   "example": "The final rinse was tested for TOC and conductivity."
+  },
+  {
+   "term": "visually clean",
+   "ipa": "ˈvɪʒuəli kliːn",
+   "meaning": "With no residue that can be seen under good light; a basic acceptance criterion for cleaning.",
+   "example": "The tank looked visually clean, but the branch did not."
+  },
+  {
+   "term": "worst-case location",
+   "ipa": "ˌwɜːst keɪs ləʊˈkeɪʃn",
+   "meaning": "The place in the equipment that is the most difficult to clean or to sterilise.",
+   "example": "The tee piece is now treated as a worst-case location."
+  },
+  {
+   "term": "change control",
+   "ipa": "tʃeɪndʒ kənˈtrəʊl",
+   "meaning": "The formal system for assessing and approving a change before it is made.",
+   "example": "The pipework modification was approved through change control."
+  },
+  {
+   "term": "revalidate",
+   "ipa": "ˌriːˈvælɪdeɪt",
+   "meaning": "Prove again, with new data, that a process or cycle works after a change.",
+   "example": "The CIP cycle must be revalidated before the line goes back into use."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "Temperature and conductivity are measured on the ___ line, after the solution has passed through the equipment.",
+   "o": [
+    "return",
+    "supply",
+    "tee"
+   ],
+   "a": 0,
+   "e": "The return line brings the solution back to the CIP skid."
+  },
+  {
+   "q": "A T-shaped fitting where one pipe divides into two is a…",
+   "o": [
+    "tee piece",
+    "swab sample",
+    "CIP circuit"
+   ],
+   "a": 0,
+   "e": "Tee pieces can create branches that are hard to clean."
+  },
+  {
+   "q": "A pipe that slopes the wrong way and keeps some water has poor…",
+   "o": [
+    "drainability",
+    "flow velocity",
+    "change control"
+   ],
+   "a": 0,
+   "e": "Drainability = emptying completely by gravity."
+  },
+  {
+   "q": "Fast, irregular flow that scrubs the pipe wall is called…",
+   "o": [
+    "turbulent flow",
+    "visually clean",
+    "worst-case flow"
+   ],
+   "a": 0,
+   "e": "Turbulence gives the mechanical action of cleaning."
+  },
+  {
+   "q": "Before a pipe is modified, the change must be assessed and approved through…",
+   "o": [
+    "change control",
+    "a swab sample",
+    "the return line"
+   ],
+   "a": 0,
+   "e": "Change control is the formal approval system."
+  },
+  {
+   "q": "Which test detects organic residues in the final rinse water?",
+   "o": [
+    "Total organic carbon (TOC)",
+    "Drainability",
+    "Flow velocity"
+   ],
+   "a": 0,
+   "e": "TOC measures organic carbon from product or detergent."
+  }
+ ],
+ "reading": {
+  "title": "The Branch That Nobody Tested",
+  "words": 365,
+  "paras": [
+   "At a probiotic culture plant outside Limerick, the harvest line takes broth from a 2,300-litre fermenter to a disc-stack centrifuge. In November, engineering added a new branch so that a second centrifuge could be used during long campaigns. The change was approved through change control, and the installation was checked against the drawings.",
+   "However, one question was answered too quickly. The change assessment said that the existing CIP cycle 'can be applied to the new branch without further testing'. Nobody asked whether the cleaning solution would actually reach the end of that branch with enough force.",
+   "For three weeks, every CIP cycle passed. The return temperature was correct, the caustic conductivity was in range, and the final rinse met its conductivity limit. On paper, the circuit was clean.",
+   "Then a maintenance technician opened the new valve for a routine seal change and found a thin white film inside the tee piece. The swab result showed high TOC, and the pipe was not visually clean.",
+   "The investigation found two causes. First, most of the flow took the easy route through the main line, so the velocity in the branch was too low for turbulent flow. Second, the branch had been installed with a slight slope towards the valve, so rinse water could not be drained completely. The return sensors could not detect either problem, because they measure the whole circuit, not each branch.",
+   "\"A cycle can only be called validated for the circuit that was tested,\" explained Niamh Ryan, the validation lead. \"When the circuit is changed, the evidence must be generated again.\"",
+   "Now the valve sequence has been modified so that the branch is cleaned on its own for part of the cycle, and the pipe has been re-sloped. Before the branch can be used for product, the cycle must be revalidated: three consecutive successful runs, swabs at worst-case locations, TOC and conductivity on the final rinse, and a visual inspection. Temperature probes will also be placed at the new low point during SIP.",
+   "The deviation report ends with a simple lesson. A passed cycle tells you that the parameters were met at the sensors. It does not tell you that every surface was reached."
+  ],
+  "quote": "\"A cycle can only be called validated for the circuit that was tested.\"",
+  "questions": [
+   {
+    "q": "Why did the CIP cycles pass for three weeks although the branch was dirty?",
+    "o": [
+     "Because the return sensors measure the whole circuit, not each branch.",
+     "Because the caustic conductivity was out of range.",
+     "Because nobody performed a final rinse."
+    ],
+    "a": 0,
+    "e": "The sensors cannot see a single branch with low flow."
+   },
+   {
+    "q": "What was wrong with the change assessment?",
+    "o": [
+     "It assumed that the existing cycle would clean the new branch without testing.",
+     "It was never approved by change control.",
+     "It did not include the installation drawings."
+    ],
+    "a": 0,
+    "e": "It said the cycle 'can be applied… without further testing'."
+   },
+   {
+    "q": "What were the two causes of the residue?",
+    "o": [
+     "Low flow velocity in the branch and poor drainability.",
+     "A wrong detergent and a short SIP hold.",
+     "A damaged valve seal and a blocked spray ball."
+    ],
+    "a": 0,
+    "e": "Too little turbulence and a pipe that could not drain."
+   },
+   {
+    "q": "What is the main message of the text?",
+    "o": [
+     "Passing parameters at the sensors does not prove that every surface was cleaned.",
+     "CIP cycles should never be modified.",
+     "Swab samples are more important than change control."
+    ],
+    "a": 0,
+    "e": "'It does not tell you that every surface was reached.'"
+   }
+  ]
+ },
+ "listening": {
+  "title": "Planning the revalidation runs",
+  "intro": "Niamh (validation), Ronan (process engineering) and Grace (QA) plan the revalidation of the modified harvest line. Listen to their meeting.",
+  "lines": [
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Right, let's agree the plan. Ronan, has the branch been re-sloped?"
+   },
+   {
+    "spk": "Ronan",
+    "voice": "bm_lewis",
+    "text": "Yes, it was finished yesterday afternoon. And the new valve sequence has been loaded. The branch is now cleaned on its own for four minutes in each step."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Good. What velocity did you measure in the branch with the new sequence?"
+   },
+   {
+    "spk": "Ronan",
+    "voice": "bm_lewis",
+    "text": "About one point eight metres per second. Before the change it was only around half a metre per second."
+   },
+   {
+    "spk": "Grace",
+    "voice": "bf_isabella",
+    "text": "That's a big difference. But a flow reading isn't enough for QA. The branch must be swabbed after each run."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Agreed. We're proposing six swab locations. The tee piece and the new valve are the worst cases, so they'll be swabbed every time."
+   },
+   {
+    "spk": "Grace",
+    "voice": "bf_isabella",
+    "text": "Can the runs be done with real soil, or will you use a test soil?"
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Real broth from the next harvest. A clean pipe proves nothing if it was never dirty."
+   },
+   {
+    "spk": "Ronan",
+    "voice": "bm_lewis",
+    "text": "One problem: the next harvest is on Thursday, so the first run can't be completed before Friday morning."
+   },
+   {
+    "spk": "Grace",
+    "voice": "bf_isabella",
+    "text": "That's fine. But until three runs have passed, the branch mustn't be used for product. It should be locked out on the control system."
+   },
+   {
+    "spk": "Ronan",
+    "voice": "bm_lewis",
+    "text": "I'll do that today. And for SIP, a temperature probe will be placed at the new low point."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_emma",
+    "text": "Perfect. I'll update the protocol, and it'll be sent to QA for approval by Wednesday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What flow velocity was measured in the branch with the new sequence?",
+    "o": [
+     "About 1.8 metres per second.",
+     "About 0.5 metres per second.",
+     "About 4 metres per second."
+    ],
+    "a": 0,
+    "e": "Ronan: 'About one point eight metres per second.'"
+   },
+   {
+    "q": "Why does Niamh want to use real broth from the harvest?",
+    "o": [
+     "Because a clean pipe proves nothing if it was never dirty.",
+     "Because test soil is too expensive.",
+     "Because QA does not accept swab samples."
+    ],
+    "a": 0,
+    "e": "The cycle must be challenged with real soil."
+   },
+   {
+    "q": "Why can't the first run be completed before Friday?",
+    "o": [
+     "Because the next harvest is on Thursday.",
+     "Because the protocol is not approved until Friday.",
+     "Because the branch is still being re-sloped."
+    ],
+    "a": 0,
+    "e": "The run needs real soil from Thursday's harvest."
+   },
+   {
+    "q": "What will Ronan do today?",
+    "o": [
+     "Lock the branch out on the control system.",
+     "Swab the tee piece.",
+     "Send the protocol to QA."
+    ],
+    "a": 0,
+    "e": "Grace asks for a lock-out; Ronan says 'I'll do that today.'"
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "…was answered too quickly",
+   "example": "One question in the change assessment was answered too quickly."
+  },
+  {
+   "phrase": "On paper, … / In practice, …",
+   "example": "On paper, the circuit was clean. In practice, the branch was not."
+  },
+  {
+   "phrase": "…proves nothing if…",
+   "example": "A clean pipe proves nothing if it was never dirty."
+  },
+  {
+   "phrase": "Until …, … mustn't be used for…",
+   "example": "Until three runs have passed, the branch mustn't be used for product."
+  },
+  {
+   "phrase": "It's treated as a worst case because…",
+   "example": "The tee piece is treated as a worst case because the flow there is the lowest."
+  }
+ ],
+ "grammar": {
+  "title": "the passive with modal verbs",
+  "blocks": [
+   {
+    "h": "A. Modal + be + past participle",
+    "p": "In procedures and protocols we often need obligation, possibility or recommendation <strong>and</strong> a neutral style. Use <strong>modal + be + past participle</strong>: <em>must be cleaned, can be drained, should be checked, will be placed</em>. The modal never changes, and <strong>be</strong> is always there.",
+    "wrong": "The branch must cleaned on its own for four minutes.",
+    "right": "The branch must be cleaned on its own for four minutes.",
+    "examples": [
+     "The tee piece must be swabbed after each run.",
+     "Rinse water should be drained completely before SIP.",
+     "A temperature probe will be placed at the new low point."
+    ]
+   },
+   {
+    "h": "B. Negatives and prohibitions",
+    "p": "Put <strong>not</strong> after the modal: <em>must not be used, cannot be drained, should not be left</em>. <strong>Must not be</strong> = it is forbidden. <strong>Cannot be</strong> = it is not possible. <strong>Doesn't need to be / needn't be</strong> = it is not necessary.",
+    "wrong": "The branch must not used for product until QA approves.",
+    "right": "The branch must not be used for product until QA approves.",
+    "examples": [
+     "The line mustn't be used for product until three runs have passed.",
+     "Water in a badly sloped pipe cannot be drained by gravity.",
+     "The main line doesn't need to be revalidated, because it was not changed."
+    ]
+   },
+   {
+    "h": "C. Looking back: modal + have been + past participle",
+    "p": "For past events in investigations, use <strong>should have been</strong> (it was necessary, but it didn't happen), <strong>must have been</strong> (a logical deduction) and <strong>could have been</strong> (it was possible). This is very common in deviation reports.",
+    "wrong": "The cycle should be revalidated after the modification last month.",
+    "right": "The cycle should have been revalidated after the modification last month.",
+    "examples": [
+     "The branch should have been tested before it was used.",
+     "The residue must have been left there for several weeks.",
+     "The slope could have been checked during installation."
+    ]
+   },
+   {
+    "h": "D. Questions with passive modals",
+    "p": "In meetings and reviews, put the modal first: <strong>Can / Should / Will + subject + be + past participle?</strong> Do not use <em>do</em> or <em>does</em> with modals.",
+    "wrong": "Does the branch can be cleaned with the same cycle?",
+    "right": "Can the branch be cleaned with the same cycle?",
+    "examples": [
+     "Can the runs be done with real soil?",
+     "Should the new valve be treated as a worst-case location?",
+     "When will the protocol be sent to QA?"
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The tee piece ___ after each revalidation run.",
+    "o": [
+     "must be swabbed",
+     "must swabbed",
+     "must be swab"
+    ],
+    "a": 0,
+    "e": "modal + be + past participle."
+   },
+   {
+    "q": "The branch ___ for product until three runs have passed. It is forbidden.",
+    "o": [
+     "must not be used",
+     "doesn't need to be used",
+     "can be used"
+    ],
+    "a": 0,
+    "e": "Forbidden = must not be."
+   },
+   {
+    "q": "The main line was not changed, so it ___ revalidated.",
+    "o": [
+     "doesn't need to be",
+     "mustn't be",
+     "can't be"
+    ],
+    "a": 0,
+    "e": "Not necessary = doesn't need to be / needn't be."
+   },
+   {
+    "q": "The cycle ___ before the branch was used. Nobody did it, and that was a mistake.",
+    "o": [
+     "should have been revalidated",
+     "should be revalidated",
+     "must be revalidated"
+    ],
+    "a": 0,
+    "e": "Past criticism: should have been + participle."
+   },
+   {
+    "q": "Which question is correct?",
+    "o": [
+     "Can the branch be cleaned with the same cycle?",
+     "Does the branch can be cleaned with the same cycle?",
+     "Can be the branch cleaned with the same cycle?"
+    ],
+    "a": 0,
+    "e": "Modal + subject + be + participle. No 'does'."
+   },
+   {
+    "q": "The film was thick and dry. It ___ there for several weeks. (logical deduction)",
+    "o": [
+     "must have been left",
+     "must be left",
+     "should have left"
+    ],
+    "a": 0,
+    "e": "Deduction about the past: must have been + participle."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "The modified harvest line (main line and new branch to centrifuge C-02) is being revalidated. The validation lead asks you to write section 3 of the revalidation report: a short description of the CIP cycle that an inspector can read and understand.",
+  "task": "Write 100–150 words: describe the CIP cycle of the modified harvest line step by step (pre-rinse, caustic wash, rinses, final rinse), say how the new branch is cleaned, and say what must be verified after each run. Use at least four passive forms with modal verbs (must be, should be, can't be, will be…) and four words from today's vocabulary.",
+  "checklist": [
+   "A first sentence that says what the section describes",
+   "The steps of the cycle in a logical order",
+   "How the new branch is cleaned (valve sequence, flow velocity)",
+   "What must be verified after each run (swabs, TOC, conductivity, visual inspection)",
+   "At least four passive forms with modal verbs",
+   "At least four words from the vocabulary",
+   "A neutral, impersonal style (no 'I' or 'you')"
+  ],
+  "placeholder": "3. Description of the CIP cycle. This section describes the CIP cycle of the modified harvest line. First, …",
+  "model": [
+   "3. Description of the CIP cycle",
+   "This section describes the CIP cycle of the harvest line, including the new branch to centrifuge C-02.",
+   "First, the circuit is pre-rinsed with water to remove loose soil. Then a hot caustic solution is circulated, and its temperature and conductivity must be kept within the validated range on the return line. After an intermediate rinse, the circuit is given a final rinse with purified water.",
+   "During each step, the valve sequence isolates the branch for four minutes, so that turbulent flow can be achieved at the tee piece. The branch has been re-sloped, so rinse water can be drained completely.",
+   "After each run, the final rinse must be tested for conductivity and TOC, and swab samples must be taken at six worst-case locations. The line must not be released for product until three consecutive runs have passed.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "Your manager asks: \"The CIP cycle passed every time. Why do we need to revalidate it?\" Explain in about one minute.",
+  "tips": [
+   "Start with the main idea: the circuit was changed, so the old evidence no longer covers it.",
+   "Explain what the return sensors can and cannot see.",
+   "Use at least three passive forms with modals (must be, can't be, should have been).",
+   "Finish with what will happen next and when the line can be used."
+  ],
+  "model": [
+   "The cycle passed, but it was validated for the old circuit, and the circuit has been changed.",
+   "The sensors on the return line measure the whole circuit, so a branch with low flow can't be detected by them.",
+   "In fact, the new branch should have been tested before it was used, and that's why residue was found in the tee piece.",
+   "Now three runs will be carried out with real soil, and the branch must not be used for product until they have all passed."
+  ]
+ },
+ "key_lesson": "With modal verbs, the passive is modal + be + past participle (must be cleaned, can't be drained), and for the past it is modal + have been + past participle (should have been revalidated). Never drop 'be'."
+}
