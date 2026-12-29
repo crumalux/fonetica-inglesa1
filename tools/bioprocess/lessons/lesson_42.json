@@ -1,0 +1,142 @@
+{
+ "num": 42,
+ "date": "29 December 2026",
+ "area": "Downstream · Harvest",
+ "title": "More Product, More Cells: When the Centrifuge Can't Keep Up",
+ "subtitle": "Learn to explain why a high-density yeast broth overloads a disc-stack centrifuge, follow a harvest trial review, and describe a harvest step with clauses of purpose and contrast.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Explain how feed flow rate, partial discharges and residence time affect the clarity of the centrate.",
+  "Use <strong>clauses of purpose</strong> (to, in order to, so that) to explain why each harvest setting is chosen.",
+  "Use <strong>clauses of contrast</strong> (although, even though, despite, in spite of) to report results that are good and bad at the same time.",
+  "Write a short process description of a centrifuge harvest for a batch record or a tech-transfer document."
+ ],
+ "vocab": [
+  {"term": "disc-stack centrifuge", "ipa": "ˈdɪsk stæk ˈsentrɪfjuːdʒ", "meaning": "A continuous centrifuge with a stack of conical discs inside a rotating bowl; the discs give a large separation area in a small machine.", "example": "The broth is pumped into the disc-stack centrifuge at a controlled rate."},
+  {"term": "centrate", "ipa": "ˈsentreɪt", "meaning": "The clarified liquid that leaves the centrifuge after the cells and solids have been removed.", "example": "For this enzyme, the centrate is the product stream and the cells are waste."},
+  {"term": "wet cell weight (WCW)", "ipa": "ˌwet ˈsel weɪt", "meaning": "The percentage of the broth that is made of wet cell mass, usually measured by spinning a sample and weighing the pellet.", "example": "The wet cell weight rose from about 35% to over 40% after the longer induction."},
+  {"term": "solids carry-over", "ipa": "ˈsɒlɪdz ˈkæri ˌəʊvə", "meaning": "Cells or particles that escape the centrifuge and remain in the centrate.", "example": "Solids carry-over blocked the depth filters after half the batch."},
+  {"term": "partial discharge", "ipa": "ˈpɑːʃl ˈdɪstʃɑːdʒ", "meaning": "A short opening of the centrifuge bowl that ejects part of the collected solids without stopping the feed.", "example": "Partial discharges were set every four minutes instead of every eight."},
+  {"term": "feed flow rate", "ipa": "ˈfiːd fləʊ reɪt", "meaning": "The volume of broth pumped into the centrifuge per hour.", "example": "The feed flow rate was reduced to 700 litres per hour."},
+  {"term": "residence time", "ipa": "ˈrezɪdəns taɪm", "meaning": "The time that the liquid spends inside the separating zone of the centrifuge; longer residence time lets smaller particles settle.", "example": "A lower feed rate gives a longer residence time in the disc stack."},
+  {"term": "turbidity", "ipa": "tɜːˈbɪdəti", "meaning": "How cloudy a liquid is, caused by suspended particles; often measured in NTU.", "example": "The centrate turbidity is checked every thirty minutes during the harvest."},
+  {"term": "cell lysis", "ipa": "ˈsel ˈlaɪsɪs", "meaning": "The breaking of cells, which releases cell contents and very small debris into the liquid.", "example": "Some cell lysis is expected at the end of a long induction phase."},
+  {"term": "shear", "ipa": "ʃɪə", "meaning": "Mechanical stress caused by fast-moving liquid or equipment; high shear can break cells.", "example": "A hermetic feed inlet reduces shear when the broth enters the bowl."},
+  {"term": "depth filter", "ipa": "ˈdepθ ˌfɪltə", "meaning": "A thick filter that holds particles inside its structure; used after the centrifuge to remove fine solids.", "example": "The depth filters protect the sterile filter that comes after them."},
+  {"term": "clarification", "ipa": "ˌklærəfɪˈkeɪʃn", "meaning": "The steps that remove cells and particles from a liquid so that it becomes clear.", "example": "Clarification includes the centrifuge and two stages of depth filtration."}
+ ],
+ "vocab_quiz": [
+  {"q": "The clear liquid that leaves the centrifuge is called the…", "o": ["centrate", "pellet", "partial discharge"], "a": 0, "e": "Centrate = the clarified liquid; the solids are discharged separately."},
+  {"q": "Cells that escape the centrifuge and stay in the clear liquid are called…", "o": ["solids carry-over", "residence time", "wet cell weight"], "a": 0, "e": "Carry-over means solids that 'go over' with the liquid."},
+  {"q": "If you reduce the feed flow rate, the residence time in the disc stack…", "o": ["increases", "decreases", "does not change"], "a": 0, "e": "Less liquid per hour means each litre stays longer in the separating zone."},
+  {"q": "A short opening of the bowl that ejects some solids without stopping the feed is a…", "o": ["partial discharge", "depth filter", "cell lysis"], "a": 0, "e": "A full discharge empties the bowl completely; a partial discharge ejects only part."},
+  {"q": "How cloudy a liquid is can be measured as…", "o": ["turbidity", "shear", "clarification"], "a": 0, "e": "Turbidity is often given in NTU."},
+  {"q": "Mechanical stress from fast-moving liquid that can break cells is called…", "o": ["shear", "turbidity", "centrate"], "a": 0, "e": "High shear can cause cell lysis and create fine debris."}
+ ],
+ "reading": {
+  "title": "The Harvest That Took Twice as Long",
+  "words": 360,
+  "paras": [
+   "At a contract manufacturer in Co. Cork, a recombinant enzyme is produced by the yeast <em>Pichia pastoris</em> (now called <em>Komagataella phaffii</em>) in a 2,300-litre fermenter. The enzyme is secreted into the broth, so the cells are waste. The harvest step has one job: to separate the cells from the liquid as cleanly as possible.",
+   "In October, the fermentation team extended the methanol induction phase by 24 hours in order to increase the titre. It worked: the enzyme concentration rose by almost 20%. However, nobody asked what the extra day would do to the harvest.",
+   "The first batch with the new process reached a wet cell weight of over 40%, compared with about 35% before. Although the disc-stack centrifuge ran at its usual settings, the centrate was much cloudier than normal. Solids carry-over blocked the first set of depth filters after only half of the batch, and two more sets had to be fitted. The harvest took almost twice as long as planned.",
+   "The downstream team found two causes. First, the bowl was filling with solids faster than it was being emptied, because the partial discharges were still set every eight minutes. When the solids space is full, cells are pushed into the disc stack and leave with the liquid. Second, the longer induction had caused some cell lysis, and the very small debris was too fine to settle at the normal feed flow rate.",
+   "\"The fermentation team gave us more product,\" said Aoife Daly, the downstream lead, \"but they also gave us more cells. Harvest is part of the process, not just emptying a tank.\"",
+   "For the next batch, the feed flow rate was reduced from 1,000 to 700 litres per hour so that each litre had a longer residence time in the disc stack. The partial discharges were set every four minutes to keep the solids space from filling up.",
+   "Despite the slower feed, the harvest finished earlier than the previous one, because the filters did not block. The centrate turbidity stayed within the plant's internal target, and one set of depth filters was enough for the whole batch.",
+   "The process change has now been added to the tech-transfer package, so that future changes to the fermentation are always assessed for their effect on the harvest."
+  ],
+  "questions": [
+   {"q": "Why was the induction phase extended?", "o": ["To increase the enzyme titre.", "To reduce the wet cell weight.", "To make the harvest faster."], "a": 0, "e": "'…extended the methanol induction phase by 24 hours in order to increase the titre.'"},
+   {"q": "What happened when the bowl's solids space became full?", "o": ["Cells were pushed into the disc stack and left with the liquid.", "The centrifuge stopped automatically.", "The partial discharges became more frequent."], "a": 0, "e": "A full solids space causes solids carry-over into the centrate."},
+   {"q": "Why was the feed flow rate reduced?", "o": ["So that the liquid stayed longer in the disc stack and fine particles could settle.", "So that the centrifuge used less energy.", "So that fewer partial discharges were needed."], "a": 0, "e": "Lower flow = longer residence time = better removal of fine debris."},
+   {"q": "Why did the slower harvest finish earlier than the previous one?", "o": ["Because the depth filters did not block.", "Because the wet cell weight was lower.", "Because the fermenter volume was smaller."], "a": 0, "e": "No time was lost changing blocked filter sets."}
+  ]
+ },
+ "listening": {
+  "title": "Reviewing the Harvest Trial",
+  "intro": "Aoife (downstream lead), Darragh (process engineer) and Isabel (fermentation scientist) review the results of the trial harvest with the new centrifuge settings. Listen to their meeting.",
+  "lines": [
+   {"spk": "Aoife", "voice": "bf_emma", "text": "Okay, let's go through the trial. Darragh, how did the centrifuge behave at seven hundred litres an hour?"},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Much better. The centrate turbidity stayed low for the whole batch, and we only needed one set of depth filters."},
+   {"spk": "Isabel", "voice": "bf_isabella", "text": "That's great. But the feed was slower, so the harvest must have taken longer, right?"},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Actually, no. Despite the lower flow, we finished about three hours earlier than last time, because we didn't stop to change filters."},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "And the partial discharges? We set them every four minutes in order to keep the bowl from filling up."},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "They worked well. The only problem is that we lose a little more liquid with each discharge, so the yield was slightly lower. About one per cent."},
+   {"spk": "Isabel", "voice": "bf_isabella", "text": "Although one per cent sounds small, we should record it. My team gained almost twenty per cent in titre, and I don't want to lose it downstream."},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "Agreed. Darragh, could we try a five-minute interval so that we lose less liquid?"},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "We could, but I'd want to watch the turbidity closely. Even though the trial looked good, it was only one batch."},
+   {"spk": "Isabel", "voice": "bf_isabella", "text": "One more thing. The broth waited almost two hours before the harvest started. Could that have caused more lysis?"},
+   {"spk": "Aoife", "voice": "bf_emma", "text": "Possibly. Let's start the harvest as soon as the fermenter is cooled, so that the hold time is as short as possible."},
+   {"spk": "Darragh", "voice": "bm_lewis", "text": "Fine. I'll run the next two batches at five minutes and send you the turbidity trends."}
+  ],
+  "questions": [
+   {"q": "How many sets of depth filters were needed in the trial?", "o": ["One.", "Two.", "Three."], "a": 0, "e": "Darragh: 'we only needed one set of depth filters.'"},
+   {"q": "How much earlier did the trial harvest finish than the previous one?", "o": ["About three hours earlier.", "About one hour earlier.", "It finished at the same time."], "a": 0, "e": "Darragh: 'we finished about three hours earlier than last time.'"},
+   {"q": "What was the disadvantage of the four-minute discharge interval?", "o": ["A slightly lower yield, because more liquid is lost with each discharge.", "Higher centrate turbidity.", "More cell lysis in the bowl."], "a": 0, "e": "'we lose a little more liquid with each discharge, so the yield was slightly lower.'"},
+   {"q": "What does Aoife decide about the hold time before the harvest?", "o": ["To start the harvest as soon as the fermenter is cooled.", "To hold the broth for two hours to let it settle.", "To add a third filter set during the hold."], "a": 0, "e": "Aoife: 'Let's start the harvest as soon as the fermenter is cooled, so that the hold time is as short as possible.'"}
+  ]
+ },
+ "expressions": [
+  {"phrase": "It worked: … However, …", "example": "It worked: the titre rose by almost 20%. However, nobody asked what it would do to the harvest."},
+  {"phrase": "… has one job: to …", "example": "The harvest step has one job: to separate the cells from the liquid."},
+  {"phrase": "… faster than it is being …", "example": "The bowl was filling with solids faster than it was being emptied."},
+  {"phrase": "Actually, no.", "example": "Actually, no. We finished three hours earlier than last time."},
+  {"phrase": "I'd want to watch … closely.", "example": "We could try it, but I'd want to watch the turbidity closely."}
+ ],
+ "grammar": {
+  "title": "clauses of purpose and contrast: so that, in order to, although, despite",
+  "blocks": [
+   {"h": "A. Purpose with to / in order to + infinitive", "p": "To explain <strong>why</strong> we do something, use <strong>to + infinitive</strong>. <strong>In order to</strong> is more formal and very common in reports and SOPs. Do not use <em>for + infinitive</em> (in Spanish <em>para</em> + infinitive, but in English <strong>to</strong>). Use <strong>for</strong> only with a noun or with <em>-ing</em> to describe what a thing is used for. For a negative purpose, use <strong>in order not to</strong> or <strong>so as not to</strong>.", "wrong": "The feed flow was reduced for improve the clarity of the centrate.", "right": "The feed flow was reduced to improve the clarity of the centrate.", "examples": ["The induction phase was extended in order to increase the titre.", "Samples are taken every thirty minutes to check the turbidity.", "The bowl is used for separating cells. / The bowl is used for cell separation.", "The broth is cooled quickly so as not to increase cell lysis."]},
+   {"h": "B. Purpose with so that + clause", "p": "Use <strong>so that + subject + verb</strong> when the purpose has its own subject, or when you need a modal: <em>so that the liquid can…, so that we don't…, so that it would…</em>. Use <strong>can / will</strong> for the present and future, and <strong>could / would</strong> after a past verb. Never put <em>to</em> after <em>so that</em>.", "wrong": "The discharges were set every four minutes so that to keep the bowl from filling up.", "right": "The discharges were set every four minutes so that the bowl didn't fill up.", "examples": ["We reduce the feed rate so that fine particles can settle in the disc stack.", "The feed rate was reduced so that each litre had a longer residence time.", "Let's start the harvest immediately so that the hold time is as short as possible."]},
+   {"h": "C. Contrast with although / even though + clause", "p": "Use <strong>although</strong> or the stronger <strong>even though</strong> + subject + verb to show that two facts are surprising together. The clause can come first (with a comma) or second. Be careful: in Spanish we say <em>aunque… pero…</em>, but in English you use <strong>although</strong> OR <strong>but</strong>, never both in the same sentence.", "wrong": "Although the centrifuge ran at its usual settings, but the centrate was cloudy.", "right": "Although the centrifuge ran at its usual settings, the centrate was cloudy.", "examples": ["The centrifuge ran at its usual settings, but the centrate was cloudy.", "Even though the trial looked good, it was only one batch.", "The yield was slightly lower, although the turbidity was much better."]},
+   {"h": "D. Contrast with despite / in spite of + noun or -ing", "p": "<strong>Despite</strong> and <strong>in spite of</strong> are followed by a <strong>noun</strong> or an <strong>-ing</strong> form, not by a full clause. Say <em>despite</em> (no <em>of</em>) or <em>in spite of</em> (with <em>of</em>). If you need a full clause, use <strong>despite the fact that</strong> + subject + verb, or change to <em>although</em>.", "wrong": "Despite of the flow was lower, the harvest finished earlier.", "right": "Despite the lower flow, the harvest finished earlier.", "examples": ["In spite of reducing the feed rate, we finished three hours earlier.", "Despite the higher wet cell weight, one filter set was enough.", "Despite the fact that the titre was higher, the yield after harvest was similar."]}
+  ],
+  "quiz": [
+   {"q": "Samples are taken every thirty minutes ___ the centrate turbidity.", "o": ["to check", "for check", "for to check"], "a": 0, "e": "Purpose = to + infinitive, never 'for' + infinitive."},
+   {"q": "The feed rate was reduced ___ fine particles could settle.", "o": ["so that", "in order to", "despite"], "a": 0, "e": "'Fine particles could settle' is a full clause with its own subject and a modal: so that."},
+   {"q": "___ the centrate looked clear, the filters blocked after an hour.", "o": ["Although", "Despite", "In order to"], "a": 0, "e": "A full clause (subject + verb) follows although, not despite."},
+   {"q": "___ the higher wet cell weight, the centrifuge separated the cells well.", "o": ["Despite", "Although", "So that"], "a": 0, "e": "'The higher wet cell weight' is a noun phrase: despite + noun."},
+   {"q": "Which sentence is correct?", "o": ["Although the trial was successful, we need two more batches.", "Although the trial was successful, but we need two more batches.", "Despite the trial was successful, we need two more batches."], "a": 0, "e": "Don't use although and but together; despite needs a noun or -ing."},
+   {"q": "The broth is cooled quickly ___ increase cell lysis during the hold.", "o": ["so as not to", "so that not to", "despite not"], "a": 0, "e": "Negative purpose + infinitive: so as not to / in order not to."}
+  ]
+ },
+ "writing": {
+  "situation": "The harvest settings have been changed after the trial. A new site in the group will receive this process, and the tech-transfer lead asks you to write the short process description of the harvest step for the tech-transfer package.",
+  "task": "Write 100–150 words: describe the harvest step from the cooled fermenter to the depth filters, give the key settings (feed flow rate, partial discharge interval, turbidity checks) and explain why each one is chosen. Use at least three clauses of purpose (to, in order to, so that) and two clauses of contrast (although, even though, despite), plus four words from today's vocabulary.",
+  "checklist": [
+   "A first sentence that says what the description covers",
+   "The steps in a logical order (cooling, centrifugation, depth filtration)",
+   "The key settings and the reason for each one",
+   "At least three clauses of purpose (to, in order to, so that)",
+   "At least two clauses of contrast (although, even though, despite)",
+   "At least four words from the vocabulary",
+   "A neutral, impersonal style, with the passive where it fits"
+  ],
+  "placeholder": "Harvest step: process description. This section describes how the cells are separated from the broth at the end of the fermentation. First, …",
+  "model": [
+   "Harvest step: process description",
+   "This section describes how the cells are separated from the broth at the end of the fermentation.",
+   "First, the broth is cooled in the fermenter, and the harvest starts immediately so that the hold time is as short as possible. The broth is then fed to the disc-stack centrifuge at 700 litres per hour. Although a higher rate is possible, this rate gives a longer residence time, so fine debris from cell lysis can settle in the disc stack.",
+   "Partial discharges are carried out every four to five minutes in order to keep the solids space from filling up. Despite a small loss of liquid with each discharge, this interval prevents solids carry-over. The centrate turbidity is checked every thirty minutes to confirm that clarification is effective.",
+   "Finally, the centrate passes through two stages of depth filters to remove the remaining fine particles.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "The fermentation manager says: \"We increased the titre by 20%. Why is the harvest a problem now?\" Explain in about one minute.",
+  "tips": [
+   "Start with the main idea: more product also means more cells and more debris.",
+   "Explain what happens in the centrifuge when the solids space is full.",
+   "Use at least one clause of purpose (so that, in order to) and one of contrast (although, despite).",
+   "Finish with the new settings and what you still need to confirm."
+  ],
+  "model": [
+   "The higher titre is great, but the longer induction also gave us more cells and some cell lysis.",
+   "Although the centrifuge ran at its normal settings, the bowl filled up too quickly, and cells went over into the centrate and blocked the filters.",
+   "We've reduced the feed rate so that fine particles can settle, and we discharge more often in order to keep the bowl from filling up.",
+   "Despite the slower feed, the trial finished earlier, but we need two more batches to confirm the settings."
+  ]
+ },
+ "key_lesson": "For purpose, use to / in order to + infinitive (never 'for + infinitive') or so that + clause. For contrast, use although / even though + clause, and despite / in spite of + noun or -ing. Never use 'although' and 'but' in the same sentence."
+}
