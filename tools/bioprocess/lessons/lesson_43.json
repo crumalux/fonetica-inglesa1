@@ -1,0 +1,142 @@
+{
+ "num": 43,
+ "date": "30 December 2026",
+ "area": "Downstream · Filtration",
+ "title": "The Enzyme That Went Through the Membrane: Choosing an Ultrafiltration Cassette",
+ "subtitle": "Learn to explain a yield loss in a TFF concentration step, discuss a membrane change with colleagues, and justify the choice of a filter using relative clauses.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use the key words of ultrafiltration: cut-off, sieving coefficient, crossflow, normalised water permeability and hold-up volume.",
+  "Join technical information with <strong>relative clauses</strong>: <em>which, that, who, where, whose</em>.",
+  "Understand a meeting where a team decides to change an ultrafiltration membrane.",
+  "Write a clear justification of why a filter was chosen for a change control."
+ ],
+ "vocab": [
+  {"term": "ultrafiltration (UF)", "ipa": "ˌʌltrəfɪlˈtreɪʃn", "meaning": "A membrane process that keeps proteins and lets water, salts and small molecules pass; used to concentrate a product.", "example": "Ultrafiltration concentrates the enzyme about ten times before diafiltration."},
+  {"term": "cassette", "ipa": "kəˈset", "meaning": "A flat module of stacked membrane sheets that is clamped into a holder in a TFF system.", "example": "Each cassette has an area of 2.5 square metres."},
+  {"term": "nominal cut-off", "ipa": "ˈnɒmɪnl ˈkʌt ɒf", "meaning": "The approximate molecular size that a membrane retains, given by the supplier; it is not an exact limit.", "example": "A nominal cut-off of 30 kDa does not mean that a 28 kDa protein will pass completely."},
+  {"term": "sieving coefficient", "ipa": "ˈsɪvɪŋ ˌkəʊɪˈfɪʃnt", "meaning": "The concentration of a molecule in the permeate divided by its concentration in the retentate; zero means fully retained.", "example": "The sieving coefficient of the enzyme was about 0.2, so some product was passing."},
+  {"term": "mass balance", "ipa": "mæs ˈbæləns", "meaning": "A calculation that checks where all the product went: what goes in must equal what comes out.", "example": "The mass balance showed that the missing activity was in the permeate."},
+  {"term": "concentration factor", "ipa": "ˌkɒnsnˈtreɪʃn ˈfæktə", "meaning": "The starting volume divided by the final retentate volume.", "example": "We use a concentration factor of ten, from 1,800 to 180 litres."},
+  {"term": "crossflow rate", "ipa": "ˈkrɒsfləʊ reɪt", "meaning": "The flow of liquid along the membrane surface, which sweeps away the layer of retained molecules.", "example": "A higher crossflow rate reduces the build-up of protein on the membrane."},
+  {"term": "regenerated cellulose", "ipa": "rɪˈdʒenəreɪtɪd ˈseljuləʊs", "meaning": "A hydrophilic membrane material that usually binds little protein.", "example": "The new cassettes are made of regenerated cellulose instead of PES."},
+  {"term": "protein binding", "ipa": "ˈprəʊtiːn ˈbaɪndɪŋ", "meaning": "The sticking of protein to a surface, which causes product loss and fouling.", "example": "Low protein binding was one reason for choosing the new membrane."},
+  {"term": "normalised water permeability (NWP)", "ipa": "ˈnɔːməlaɪzd ˈwɔːtə ˌpɜːmiəˈbɪləti", "meaning": "The water flux of a membrane corrected for pressure and temperature; it shows whether cleaning has restored the membrane.", "example": "The NWP is measured before first use and after every cleaning."},
+  {"term": "hold-up volume", "ipa": "ˈhəʊld ʌp ˈvɒljuːm", "meaning": "The liquid that stays inside the pipes, pump and cassettes and cannot be drained easily.", "example": "A larger membrane area also means a larger hold-up volume."},
+  {"term": "rule of thumb", "ipa": "ˌruːl əv ˈθʌm", "meaning": "A practical guideline based on experience, not an exact calculation.", "example": "As a rule of thumb, the cut-off should be three to five times smaller than the protein."}
+ ],
+ "vocab_quiz": [
+  {"q": "The concentration in the permeate divided by the concentration in the retentate is the…", "o": ["sieving coefficient", "concentration factor", "crossflow rate"], "a": 0, "e": "A sieving coefficient of 0 means the molecule is fully retained."},
+  {"q": "To find out where the missing product went, the team did a…", "o": ["mass balance", "rule of thumb", "hold-up volume"], "a": 0, "e": "A mass balance compares the product that went in with the product that came out."},
+  {"q": "We start with 1,800 litres and finish with 180 litres. The ___ is ten.", "o": ["concentration factor", "sieving coefficient", "nominal cut-off"], "a": 0, "e": "Concentration factor = starting volume ÷ final volume."},
+  {"q": "The supplier's value of 30 kDa is only approximate: it is a…", "o": ["nominal cut-off", "mass balance", "crossflow rate"], "a": 0, "e": "Nominal = approximate, not an exact limit."},
+  {"q": "To check that cleaning has restored the membrane, we measure the…", "o": ["normalised water permeability", "protein binding", "concentration factor"], "a": 0, "e": "NWP is compared with the value of the new membrane."},
+  {"q": "The liquid that stays inside the pump, pipes and cassettes is the…", "o": ["hold-up volume", "permeate", "crossflow rate"], "a": 0, "e": "It matters for yield and for the final volume."}
+ ],
+ "reading": {
+  "title": "The Enzyme That Went Through the Membrane",
+  "words": 361,
+  "paras": [
+   "At an enzyme plant near Shannon, the new product looked easy. It was a recombinant protease of about 28 kDa, which <em>Bacillus subtilis</em> secretes into the broth. After centrifugation and depth filtration, the clear liquid is concentrated about ten times by ultrafiltration and then diafiltered into the formulation buffer.",
+   "In the pilot plant, the ultrafiltration step had a yield of 92%. In the first three production batches, however, it gave only 70 to 75%. The operators, who had run the same skid for years with the previous product, were sure that nothing had changed in the procedure.",
+   "The downstream team started with a mass balance. They measured enzyme activity in the feed, the retentate, the flush and the permeate. The numbers were clear: almost a quarter of the activity was in the permeate tank, where only water, salts and small molecules should end up.",
+   "The cause was traced back to the membrane. The plant had kept the 30 kDa polyethersulfone cassettes that it used for its previous product, an enzyme of about 60 kDa. On paper, 30 kDa seemed small enough. But a cut-off is nominal: it describes a membrane that retains most of a standard protein of that size, not every protein. A 28 kDa protease, whose shape is quite compact, can pass partly. The measured sieving coefficient was about 0.2.",
+   "The team compared two options. A 10 kDa polyethersulfone cassette was the cheaper one, but a 10 kDa regenerated cellulose cassette, which usually binds less protein, gave the best result in small-scale trials. This choice also followed a common rule of thumb: the cut-off should be three to five times smaller than the product.",
+   "There was a price. The tighter membrane has a lower flux, so the area was increased from 20 to 30 square metres to keep the process time similar. The hold-up volume increased too, and the flush step was adjusted.",
+   "The first batch with the new cassettes reached a yield of 93%, and the activity in the permeate was close to the detection limit. <strong>The real lesson was not about one membrane: a filter that is perfect for one molecule can be wrong for the next.</strong>"
+  ],
+  "quote": "Nominal means approximate. Measure the permeate.",
+  "questions": [
+   {"q": "How did the team find out where the product was lost?", "o": ["They measured enzyme activity in every stream in a mass balance.", "They opened the cassettes and inspected them.", "They asked the operators to repeat the pilot batch."], "a": 0, "e": "The mass balance showed that almost a quarter of the activity was in the permeate."},
+   {"q": "Why was the 30 kDa membrane in use?", "o": ["It had been used for the plant's previous, larger product.", "It was recommended for the new protease in the pilot plant.", "It had the lowest protein binding."], "a": 0, "e": "The plant kept the cassettes from the previous 60 kDa enzyme."},
+   {"q": "Why was the membrane area increased?", "o": ["Because the tighter membrane has a lower flux.", "Because the concentration factor was doubled.", "Because the old cassettes were damaged."], "a": 0, "e": "Lower flux needs more area to keep a similar process time."},
+   {"q": "What is the main message of the text?", "o": ["A filter must be chosen for the specific molecule, not copied from another process.", "Regenerated cellulose is always better than polyethersulfone.", "Ultrafiltration always loses about a quarter of the product."], "a": 0, "e": "A filter that is perfect for one molecule can be wrong for the next."}
+  ]
+ },
+ "listening": {
+  "title": "Choosing the New Cassette",
+  "intro": "Marek (downstream engineer), Gráinne (QA validation specialist) and Tom (production supervisor) meet to agree on the new ultrafiltration membrane before the change control is approved. Listen to their meeting.",
+  "lines": [
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "Marek, before I approve the change control, I need to understand why you chose the regenerated cellulose cassette and not the cheaper one."},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "Sure. We tested both 10 kDa membranes in the lab. The polyethersulfone one retained the enzyme well, but we lost about four per cent to protein binding."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "And the regenerated cellulose?"},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "Less than one per cent. And its flux dropped less during concentration, which means less fouling."},
+   {"spk": "Tom", "voice": "bm_george", "text": "That's a fair point, but my concern is time. The old step took about three hours. What happens now?"},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "That's why we're going from eight cassettes to twelve. With thirty square metres, the trial batch took three hours and twenty minutes."},
+   {"spk": "Tom", "voice": "bm_george", "text": "Twenty minutes more I can live with. Do the new cassettes fit the same holder?"},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "Yes, it's the same supplier, whose holder takes up to sixteen cassettes. We only need longer tie rods."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "What about cleaning? The cleaning cycle was validated for the old membrane."},
+   {"spk": "Marek", "voice": "bm_lewis", "text": "The supplier confirms that the new material is compatible with our caustic solution. But we'll measure the water permeability after every cleaning for the first five batches."},
+   {"spk": "Gráinne", "voice": "bf_isabella", "text": "Good. Put the trial data and the supplier's compatibility statement in the change control, and I'll ask for a cleaning verification, not a full revalidation, for now."},
+   {"spk": "Tom", "voice": "bm_george", "text": "And the old thirty kDa cassettes? Let's label them clearly, so that nobody installs them by mistake."}
+  ],
+  "questions": [
+   {"q": "How much product did the polyethersulfone membrane lose to protein binding in the lab?", "o": ["About four per cent.", "Less than one per cent.", "About a quarter."], "a": 0, "e": "Marek: 'we lost about four per cent to protein binding.'"},
+   {"q": "How long did the trial batch take with the new cassettes?", "o": ["Three hours and twenty minutes.", "About three hours.", "Four hours."], "a": 0, "e": "Marek: 'the trial batch took three hours and twenty minutes.'"},
+   {"q": "What extra part do they need for the holder?", "o": ["Longer tie rods.", "A new holder from another supplier.", "A larger pump."], "a": 0, "e": "Marek: 'We only need longer tie rods.'"},
+   {"q": "What will Gráinne ask for on cleaning?", "o": ["A cleaning verification for now.", "A full revalidation before the next batch.", "No checks, because the supplier confirmed compatibility."], "a": 0, "e": "Gráinne: 'a cleaning verification, not a full revalidation, for now.'"}
+  ]
+ },
+ "expressions": [
+  {"phrase": "… was traced back to …", "example": "The yield loss was traced back to the membrane cut-off."},
+  {"phrase": "On paper, …", "example": "On paper, a 30 kDa membrane seemed small enough."},
+  {"phrase": "That's a fair point, but …", "example": "That's a fair point, but my concern is the process time."},
+  {"phrase": "… I can live with.", "example": "Twenty minutes more I can live with."},
+  {"phrase": "Let's not jump to conclusions.", "example": "Let's not jump to conclusions until we have the mass balance."}
+ ],
+ "grammar": {
+  "title": "relative clauses: which, that, where, whose",
+  "blocks": [
+   {"h": "A. Defining relative clauses: which / that / who", "p": "A defining clause tells us <strong>which one</strong> we mean, so the sentence needs it. Use <strong>which</strong> or <strong>that</strong> for things and <strong>who</strong> or <strong>that</strong> for people. There are <strong>no commas</strong>. Do not repeat the object with <em>it</em> or <em>them</em> (in Spanish we say <em>el filtro que lo elegimos</em> only by mistake, but it is a very common error in English).", "wrong": "The cassette that we chose it has a lower flux.", "right": "The cassette that we chose has a lower flux.", "examples": ["The membrane that we used for the old product retained the enzyme poorly.", "The operator who ran the trial recorded the flux every ten minutes.", "We need a filter which binds very little protein."]},
+   {"h": "B. Non-defining relative clauses: , which / , who", "p": "A non-defining clause adds <strong>extra information</strong> about something that is already clear. It goes between <strong>commas</strong> and you <strong>cannot use <em>that</em></strong>. You can also use <strong>, which</strong> to comment on the whole previous sentence: <em>…, which means that…</em>.", "wrong": "The new cassettes, that are made of regenerated cellulose, arrived on Monday.", "right": "The new cassettes, which are made of regenerated cellulose, arrived on Monday.", "examples": ["The protease, which is about 28 kDa, passed partly through the membrane.", "Gráinne, who works in validation, reviewed the change control.", "The flux dropped less with the new membrane, which means less fouling."]},
+   {"h": "C. where and whose", "p": "Use <strong>where</strong> after a place (a tank, a room, a site): it means <em>in which</em>. Use <strong>whose</strong> for possession, for people and also for things and companies (Spanish <em>cuyo / cuya</em>). Never say <em>that his</em> or <em>that its</em>.", "wrong": "We chose a supplier that its holder takes sixteen cassettes.", "right": "We chose a supplier whose holder takes sixteen cassettes.", "examples": ["The activity was found in the permeate tank, where only water and salts should end up.", "This is the lab where the small-scale trials were done.", "A protease whose shape is compact can pass through a 30 kDa membrane."]},
+   {"h": "D. Leaving out the pronoun, and prepositions", "p": "In a defining clause, you can leave out <em>which / that / who</em> when it is the <strong>object</strong> of the verb: <em>the cassette (that) we chose</em>. You cannot leave it out when it is the <strong>subject</strong>. In speech, the preposition usually goes at the end; in formal reports, you can put it before <strong>which</strong> (never before <em>that</em>).", "wrong": "The membrane gave the best yield was regenerated cellulose.", "right": "The membrane that gave the best yield was regenerated cellulose.", "examples": ["The data we collected supports the change.", "This is the skid we were working on yesterday.", "The holder in which the cassettes are installed is unchanged."]}
+  ],
+  "quiz": [
+   {"q": "The cassettes, ___ are made of regenerated cellulose, have a lower flux.", "o": ["which", "that", "what"], "a": 0, "e": "Non-defining clause with commas: use which, never that."},
+   {"q": "This is the tank ___ the permeate is collected.", "o": ["where", "which", "whose"], "a": 0, "e": "After a place, where = in which."},
+   {"q": "We chose a supplier ___ cassettes fit our existing holder.", "o": ["whose", "that their", "which"], "a": 0, "e": "Possession: whose (cuyo)."},
+   {"q": "Which sentence is correct?", "o": ["The filter that we tested binds little protein.", "The filter that we tested it binds little protein.", "The filter, that we tested, binds little protein."], "a": 0, "e": "Do not repeat the object (it), and do not use that with commas."},
+   {"q": "In which sentence can you leave out the relative pronoun?", "o": ["The membrane that we installed last week is new.", "The membrane that retains the enzyme is new.", "The engineer who ran the trial is new."], "a": 0, "e": "You can omit it only when it is the object (we installed it)."},
+   {"q": "The flux dropped less with the new membrane, ___ means less fouling.", "o": ["which", "that", "what"], "a": 0, "e": ", which can refer to the whole previous clause."}
+  ]
+ },
+ "writing": {
+  "situation": "The ultrafiltration step now uses 10 kDa regenerated cellulose cassettes instead of 30 kDa polyethersulfone ones. Gráinne from QA validation is reviewing the change control and asks you to write the short section that justifies the choice of the new membrane.",
+  "task": "Write 100–150 words: explain the problem with the old membrane, the options you compared, why the new cassette was chosen, and what will be checked in the first batches. Use at least four relative clauses, including which, that, where and whose, and four words from today's vocabulary.",
+  "checklist": [
+   "A first sentence that says what the section justifies",
+   "The problem and how it was found (yield, mass balance, permeate)",
+   "The options compared and the data behind the choice",
+   "The consequences of the change (area, process time, cleaning)",
+   "At least four relative clauses, including which, that, where and whose",
+   "Commas only with non-defining clauses, and never ', that'",
+   "At least four words from the vocabulary"
+  ],
+  "placeholder": "Justification of the membrane change. This section explains why the 10 kDa regenerated cellulose cassette was chosen for the ultrafiltration step. …",
+  "model": [
+   "Justification of the membrane change",
+   "This section explains why the 10 kDa regenerated cellulose cassette was chosen for the ultrafiltration step.",
+   "In the first three batches, the step yield was only 70–75%. A mass balance showed that almost a quarter of the activity was in the permeate tank, where only water and salts should be found. The 30 kDa cassettes, which were used for our previous 60 kDa product, do not fully retain the new 28 kDa protease.",
+   "Two 10 kDa membranes were tested at small scale. The membrane that gave the best result was regenerated cellulose, whose protein binding was below 1%. Its lower flux is compensated by a larger area of 30 m², which keeps the process time similar.",
+   "During the first five batches, the yield, the activity in the permeate and the normalised water permeability after cleaning will be checked.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "The plant manager says: \"We already have a stock of 30 kDa cassettes. Why can't we just keep using them?\" Explain in about one minute.",
+  "tips": [
+   "Start with the main idea: the old membrane lets part of the new product pass.",
+   "Give the evidence: the yield and what the mass balance showed.",
+   "Use at least two relative clauses (which, that, whose, where).",
+   "Finish with the cost of the change and the benefit."
+  ],
+  "model": [
+   "The 30 kDa cassettes were perfect for our old enzyme, which was about 60 kDa, but the new protease is only 28 kDa.",
+   "The mass balance showed that almost a quarter of the product was going into the permeate, where we simply throw it away.",
+   "The regenerated cellulose cassette that we tested keeps the enzyme and binds very little protein, so the yield went back up to 93%.",
+   "We need four more cassettes, but the product we save in one batch is worth much more than that."
+  ]
+ },
+ "key_lesson": "Defining clauses (no commas) say which one: which / that / who; you can drop the pronoun when it is the object. Non-defining clauses (with commas) add extra information: use which or who, never that. Use where for places and whose for possession (cuyo), and never repeat the object: 'the filter that we chose', not 'the filter that we chose it'."
+}
