@@ -1,0 +1,481 @@
+{
+ "num": 44,
+ "date": "31 December 2026",
+ "area": "Downstream · Purification",
+ "title": "Under Pressure: Repacking a Protein A Column and Writing It Up",
+ "subtitle": "Learn the language of affinity capture and column packing, follow an investigation into rising back pressure, and write a method summary with the passive in the past simple and present perfect.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Talk about a Protein A capture step, column packing and packing tests with precise technical words.",
+  "Use the <strong>past simple passive</strong> and the <strong>present perfect passive</strong> correctly in method summaries and status updates.",
+  "Understand a team conversation about a repacked column and what still has to be done.",
+  "Write a short method summary of a column repacking for a change control record."
+ ],
+ "vocab": [
+  {
+   "term": "affinity chromatography",
+   "ipa": "əˈfɪnəti ˌkrəʊməˈtɒɡrəfi",
+   "meaning": "A purification method in which the product binds very selectively to a ligand fixed on the resin.",
+   "example": "Affinity chromatography removes most impurities in a single step."
+  },
+  {
+   "term": "Protein A resin",
+   "ipa": "ˈprəʊtiːn eɪ ˈrezɪn",
+   "meaning": "A chromatography resin with a ligand that binds antibodies; it is the usual capture step for monoclonal antibodies.",
+   "example": "The Protein A resin is the most expensive consumable in the plant."
+  },
+  {
+   "term": "back pressure",
+   "ipa": "ˈbæk ˌpreʃə",
+   "meaning": "The pressure that builds up when liquid is pumped through a column; a rising trend can show fouling or a damaged bed.",
+   "example": "The back pressure has increased slowly over the last fifteen cycles."
+  },
+  {
+   "term": "bed height",
+   "ipa": "ˈbed haɪt",
+   "meaning": "The height of the packed resin inside the column.",
+   "example": "The bed height was measured before and after the column was repacked."
+  },
+  {
+   "term": "pack a column",
+   "ipa": "pæk ə ˈkɒləm",
+   "meaning": "Fill a column with resin and compress it so that it forms a stable, even bed.",
+   "example": "The column was packed by two trained operators following the SOP."
+  },
+  {
+   "term": "HETP",
+   "ipa": "ˌeɪtʃ iː tiː ˈpiː",
+   "meaning": "Height equivalent to a theoretical plate: a number that shows how efficient a packed bed is; lower is better.",
+   "example": "The HETP was calculated from the peak of the pulse injection."
+  },
+  {
+   "term": "asymmetry factor",
+   "ipa": "eɪˈsɪmətri ˈfæktə",
+   "meaning": "A number that describes the shape of a test peak; it shows if the bed is packed too loosely or too tightly.",
+   "example": "The asymmetry factor was within the acceptance range of the SOP."
+  },
+  {
+   "term": "pulse injection",
+   "ipa": "pʌls ɪnˈdʒekʃn",
+   "meaning": "A small volume of a test solution, such as acetone or concentrated salt, sent through the column to test the packing.",
+   "example": "A pulse injection is carried out after every repacking."
+  },
+  {
+   "term": "low-pH hold",
+   "ipa": "ləʊ piː ˈeɪtʃ həʊld",
+   "meaning": "A step in which the acidic eluate is kept at low pH for a set time to inactivate enveloped viruses.",
+   "example": "After the low-pH hold, the eluate is neutralised."
+  },
+  {
+   "term": "sanitise",
+   "ipa": "ˈsænɪtaɪz",
+   "meaning": "Clean a column or system to reduce microorganisms, often with sodium hydroxide.",
+   "example": "The column is sanitised with sodium hydroxide at the end of every cycle."
+  },
+  {
+   "term": "resin lifetime",
+   "ipa": "ˈrezɪn ˈlaɪftaɪm",
+   "meaning": "The number of cycles a resin can be used before its performance is no longer acceptable.",
+   "example": "Our resin lifetime study supports a defined maximum number of cycles."
+  },
+  {
+   "term": "ligand leaching",
+   "ipa": "ˈlɪɡənd ˈliːtʃɪŋ",
+   "meaning": "The release of small amounts of the ligand from the resin into the product.",
+   "example": "Ligand leaching is monitored as a process-related impurity."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "The pressure that builds up when buffer is pumped through a packed bed is the…",
+   "o": [
+    "back pressure",
+    "bed height",
+    "asymmetry factor"
+   ],
+   "a": 0,
+   "e": "A rising back pressure trend can show fouling or a compressed bed."
+  },
+  {
+   "q": "To test the quality of the packing, a small volume of acetone is sent through the column. This is a…",
+   "o": [
+    "pulse injection",
+    "low-pH hold",
+    "ligand leaching"
+   ],
+   "a": 0,
+   "e": "The peak from the pulse injection gives the HETP and the asymmetry factor."
+  },
+  {
+   "q": "The acidic eluate is kept for a set time to inactivate enveloped viruses. This step is the…",
+   "o": [
+    "low-pH hold",
+    "sanitisation",
+    "repacking"
+   ],
+   "a": 0,
+   "e": "Low pH inactivates enveloped viruses; then the eluate is neutralised."
+  },
+  {
+   "q": "A number that shows the efficiency of the packed bed, where lower is better, is the…",
+   "o": [
+    "HETP",
+    "bed height",
+    "back pressure"
+   ],
+   "a": 0,
+   "e": "HETP = height equivalent to a theoretical plate."
+  },
+  {
+   "q": "Small amounts of the ligand can come off the resin and enter the product. This is called…",
+   "o": [
+    "ligand leaching",
+    "breakthrough",
+    "bed compression"
+   ],
+   "a": 0,
+   "e": "Leached Protein A is a process-related impurity."
+  },
+  {
+   "q": "The maximum number of cycles a resin can be used for is supported by a ___ study.",
+   "o": [
+    "resin lifetime",
+    "pulse injection",
+    "bed height"
+   ],
+   "a": 0,
+   "e": "Resin lifetime studies show how performance changes over many cycles."
+  }
+ ],
+ "reading": {
+  "title": "When the Pressure Keeps Rising",
+  "words": 364,
+  "paras": [
+   "At a monoclonal antibody plant in County Cork, the first purification step is a Protein A affinity column. The clarified harvest is loaded, the antibody binds to the resin, most impurities are washed away, and the product is eluted at low pH. Because the resin is so expensive, the same column is used for many cycles and sanitised with sodium hydroxide after each one.",
+   "In early December, the process engineers noticed a worrying trend. The back pressure on column C-301 had risen from about 1.1 bar to 1.8 bar over fifteen cycles, although the flow rate and the buffers were unchanged. Yield and purity were still normal, but the team knew that a slow trend is easier to fix than a sudden failure.",
+   "An investigation was opened. The SCADA trends were reviewed, the inline filters were checked, and the bed height was measured. Two causes were found. The inlet frit was partly blocked by fine precipitate, and the top of the bed had compressed by a few millimetres.",
+   "The decision was made to unpack the column. The resin was removed, cleaned and inspected, the frit was replaced, and the column was repacked to the bed height defined in the SOP. A pulse injection was then carried out, and both the HETP and the asymmetry factor were within the acceptance range.",
+   "Since then, three production cycles have been run. The back pressure has been stable at around 1.1 bar, and the yield, host cell proteins and leached Protein A have been comparable with the batches before the problem.",
+   "A preventive action has also been agreed: a 0.2-micron filter has been installed before the column, and the pressure trend is now reviewed every week instead of every month. The change has been documented in a change control record, which QA has not yet closed.",
+   "<strong>For Gráinne, the downstream lead, the most important lesson is not technical.</strong> \"Nobody stopped the line, and nobody lost a batch,\" she says. \"We found it because someone looked at a trend that was still inside the limits.\"",
+   "The final step is the method summary. It must say clearly what was done, when it was done and what has been confirmed since."
+  ],
+  "quote": "We found it because someone looked at a trend that was still inside the limits.",
+  "questions": [
+   {
+    "q": "Why did the team investigate column C-301?",
+    "o": [
+     "The back pressure had risen slowly over fifteen cycles.",
+     "The yield had dropped suddenly.",
+     "The flow rate had been changed."
+    ],
+    "a": 0,
+    "e": "Yield and purity were normal; the trigger was the pressure trend."
+   },
+   {
+    "q": "What were the two causes that the investigation found?",
+    "o": [
+     "A partly blocked inlet frit and a compressed top of the bed.",
+     "A wrong buffer and a damaged pump.",
+     "Leached Protein A and high host cell proteins."
+    ],
+    "a": 0,
+    "e": "Fine precipitate on the frit and a few millimetres of bed compression."
+   },
+   {
+    "q": "Which preventive action has been agreed?",
+    "o": [
+     "A filter before the column and a weekly review of the pressure trend.",
+     "Replacing the resin after every batch.",
+     "Running the column at a lower flow rate."
+    ],
+    "a": 0,
+    "e": "A 0.2-micron filter and a weekly instead of monthly trend review."
+   },
+   {
+    "q": "What does Gráinne think is the most important lesson?",
+    "o": [
+     "Looking at trends inside the limits can prevent bigger problems.",
+     "Columns should be repacked every month.",
+     "QA should close change controls faster."
+    ],
+    "a": 0,
+    "e": "The problem was found before it caused a failure."
+   }
+  ]
+ },
+ "listening": {
+  "title": "Is C-301 ready for the next batch?",
+  "intro": "Gráinne, the downstream lead, meets Ciarán, the operator who repacked the column, and Tomasz from QA. Listen to their conversation about what has been done and what is still open.",
+  "lines": [
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "Right, let's be quick. Ciarán, where are we with C-301?"
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_lewis",
+    "text": "The column was repacked on Monday, and the packing test was done the same afternoon. HETP and asymmetry both passed."
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_george",
+    "text": "Have the test results been entered in the logbook?"
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_lewis",
+    "text": "They've been entered, yes, and the chromatogram has been attached to the record."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "Good. And the new filter before the column?"
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_lewis",
+    "text": "It was installed on Tuesday morning. It hasn't been integrity tested yet, though. Maintenance are coming at two."
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_george",
+    "text": "Then the column can't be released for production until that test has been done. It's in the change control."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "Understood. What about the three verification cycles?"
+   },
+   {
+    "spk": "Ciarán",
+    "voice": "bm_lewis",
+    "text": "Two have been completed. Pressure stayed at about 1.1 bar both times. The third is planned for tonight."
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_george",
+    "text": "And leached Protein A? I'd like to see those results before I close anything."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_isabella",
+    "text": "The samples were sent to QC yesterday. Results should be ready by Friday."
+   },
+   {
+    "spk": "Tomasz",
+    "voice": "bm_george",
+    "text": "Fine. Send me the method summary when the third cycle is finished, and I'll review it on Monday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "When was the new filter installed?",
+    "o": [
+     "On Tuesday morning.",
+     "On Monday afternoon.",
+     "Tonight."
+    ],
+    "a": 0,
+    "e": "Ciarán: \"It was installed on Tuesday morning.\""
+   },
+   {
+    "q": "What must happen before the column can be released for production?",
+    "o": [
+     "The new filter must be integrity tested.",
+     "The resin must be replaced.",
+     "QA must repeat the packing test."
+    ],
+    "a": 0,
+    "e": "Tomasz says the column can't be released until the filter test has been done."
+   },
+   {
+    "q": "How many verification cycles have been completed?",
+    "o": [
+     "Two.",
+     "Three.",
+     "One."
+    ],
+    "a": 0,
+    "e": "Two have been completed; the third is planned for tonight."
+   },
+   {
+    "q": "When will Tomasz review the method summary?",
+    "o": [
+     "On Monday.",
+     "On Friday.",
+     "This afternoon at two."
+    ],
+    "a": 0,
+    "e": "Friday is for the QC results; Monday is for the review."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "Where are we with…?",
+   "example": "Where are we with the repacking of C-301?"
+  },
+  {
+   "phrase": "…was carried out on… and … passed.",
+   "example": "The packing test was carried out on Monday and both criteria passed."
+  },
+  {
+   "phrase": "…hasn't been … yet, though.",
+   "example": "The filter hasn't been integrity tested yet, though."
+  },
+  {
+   "phrase": "…can't be released until…",
+   "example": "The column can't be released until the change control has been approved."
+  },
+  {
+   "phrase": "…has been comparable with…",
+   "example": "The yield has been comparable with the batches before the problem."
+  }
+ ],
+ "grammar": {
+  "title": "passive in the past and present perfect for method summaries",
+  "blocks": [
+   {
+    "h": "A. Finished event or result up to now?",
+    "p": "Use the <strong>past simple passive</strong> (<em>was/were + past participle</em>) for actions at a finished time: <em>on Monday, yesterday, during cycle 42</em>. Use the <strong>present perfect passive</strong> (<em>has/have been + past participle</em>) for the situation now, with no finished time, or with <em>since, so far, yet, already</em>.",
+    "wrong": "The column has been repacked on Monday.",
+    "right": "The column was repacked on Monday, and three cycles have been run since then.",
+    "examples": [
+     "The frit was replaced during the repacking.",
+     "So far, three cycles have been completed without any pressure increase."
+    ]
+   },
+   {
+    "h": "B. One subject, several actions",
+    "p": "In a method summary, you can join several passive actions with commas and <strong>and</strong>. Don't repeat <em>was</em> every time if the subject is the same.",
+    "wrong": "The resin was removed, was cleaned and it was inspected.",
+    "right": "The resin was removed, cleaned and inspected.",
+    "examples": [
+     "The column was unpacked, repacked and tested on the same day.",
+     "The SCADA trends were reviewed and the inline filters were checked."
+    ]
+   },
+   {
+    "h": "C. Negatives and questions",
+    "p": "In the negative, put <strong>not</strong> after the first auxiliary: <em>has not been tested, was not changed</em>. <strong>Yet</strong> usually goes at the end. In questions, the first auxiliary goes before the subject: <em>Has the filter been tested?</em>",
+    "wrong": "The filter has been not tested yet.",
+    "right": "The filter has not been tested yet.",
+    "examples": [
+     "The change control has not been closed yet.",
+     "Have the leached Protein A results been received?"
+    ]
+   },
+   {
+    "h": "D. Passive after time words: until, after, once",
+    "p": "After <strong>until, after, once</strong> and <strong>when</strong>, use the present perfect passive to talk about a future condition. Spanish uses the subjunctive here (<em>hasta que se haya hecho</em>), but English does not use <em>will</em>.",
+    "wrong": "The column can't be used until the filter will be tested.",
+    "right": "The column can't be used until the filter has been tested.",
+    "examples": [
+     "The record will be closed once the results have been reviewed.",
+     "Send me the summary after the third cycle has been completed."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The column ___ on 14 December.",
+    "o": [
+     "was repacked",
+     "has been repacked",
+     "has repacked"
+    ],
+    "a": 0,
+    "e": "Finished time (on 14 December) → past simple passive."
+   },
+   {
+    "q": "Since the repacking, the back pressure ___ stable.",
+    "o": [
+     "has been",
+     "was",
+     "is being"
+    ],
+    "a": 0,
+    "e": "since + situation up to now → present perfect."
+   },
+   {
+    "q": "Three verification cycles ___ so far.",
+    "o": [
+     "have been completed",
+     "were completed so far",
+     "have completed"
+    ],
+    "a": 0,
+    "e": "so far → present perfect passive: have been + past participle."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "The change control has not been closed yet.",
+     "The change control has been not closed yet.",
+     "The change control not has been closed yet."
+    ],
+    "a": 0,
+    "e": "not goes after the first auxiliary: has not been."
+   },
+   {
+    "q": "QA can't release the column until the filter ___.",
+    "o": [
+     "has been tested",
+     "will be tested",
+     "will have tested"
+    ],
+    "a": 0,
+    "e": "After until, no will: use the present perfect passive."
+   },
+   {
+    "q": "Which is the best sentence for a method summary?",
+    "o": [
+     "The resin was removed, cleaned and inspected.",
+     "We removed the resin, it was cleaned and somebody inspected it.",
+     "The resin removed, cleaned and inspected."
+    ],
+    "a": 0,
+    "e": "One subject, one passive structure, actions joined with commas and and."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "You are the downstream specialist responsible for column C-301. The column was repacked last week after a rising back pressure trend. QA needs a short method summary for the change control record before they can close it.",
+  "task": "Write 100–150 words: a method summary of the repacking of C-301. Say what was found, what was done and when, what has been confirmed since, and what is still open. Use at least three past simple passives and three present perfect passives, and four words from today's vocabulary.",
+  "checklist": [
+   "A clear first sentence: what the summary is about",
+   "The cause that was found (past simple passive)",
+   "The actions with dates or finished times (was repacked, was replaced…)",
+   "What has been confirmed since then (has been stable, have been completed…)",
+   "What is still open (has not been … yet)",
+   "At least four words from the vocabulary",
+   "A short closing line and your name"
+  ],
+  "placeholder": "Method summary – repacking of column C-301. On 14 December, an increase in back pressure was investigated…",
+  "model": [
+   "Method summary – repacking of Protein A column C-301",
+   "Between cycles 28 and 43, the back pressure of C-301 increased from about 1.1 to 1.8 bar. An investigation was opened on 9 December. The inlet frit was found to be partly blocked, and the top of the bed was compressed by approximately 4 mm.",
+   "On 14 December, the column was unpacked, and the resin was cleaned and inspected. The frit was replaced and the column was repacked to the bed height defined in the SOP. A pulse injection was carried out, and the HETP and the asymmetry factor were within the acceptance range.",
+   "Since then, three cycles have been completed. The back pressure has remained stable at about 1.1 bar, and yield and purity have been comparable with previous batches. A 0.2-micron filter has been installed before the column. The leached Protein A results have not been received yet.",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "Your manager asks you in the corridor: \"What happened with C-301, and is it OK now?\" Answer in about one minute.",
+  "tips": [
+   "Start with the short answer: is it OK or not?",
+   "Give the cause in one sentence with a past simple passive.",
+   "Say what has been confirmed since, with the present perfect passive.",
+   "Finish with what is still open and when it will be ready."
+  ],
+  "model": [
+   "Short answer: it's working well again, but it hasn't been formally released yet.",
+   "The back pressure was rising because the inlet frit was partly blocked and the top of the bed had compressed, so the column was repacked on Monday.",
+   "Since then, two cycles have been run, and the pressure has stayed at about 1.1 bar.",
+   "The new filter will be tested this afternoon, and the column can go back into production once QA has reviewed the results."
+  ]
+ },
+ "key_lesson": "In a method summary, use the past simple passive for what was done at a finished time (was repacked on Monday) and the present perfect passive for what is true now (has been stable since then, has not been closed yet)."
+}
