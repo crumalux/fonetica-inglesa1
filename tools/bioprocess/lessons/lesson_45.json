@@ -1,0 +1,483 @@
+{
+ "num": 45,
+ "date": "1 January 2027",
+ "area": "Product · Formulation",
+ "title": "A Tank in the Sun: Formulating and Protecting a Freeze-Dried Silage Inoculant",
+ "subtitle": "Talk about carriers, water activity, packaging and shelf life of a live product, answer a customer complaint, and use quantifiers (few, a few, little, a little, enough, too much) with precision.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Describe how a freeze-dried bacterial product is formulated and protected from moisture, oxygen and heat.",
+  "Use <strong>quantifiers</strong> (few / a few, little / a little, enough, too much / too many) accurately in technical reports.",
+  "Follow a meeting about a customer complaint and the actions agreed.",
+  "Write a short product specification note for a customer."
+ ],
+ "vocab": [
+  {
+   "term": "silage inoculant",
+   "ipa": "ˈsaɪlɪdʒ ɪˈnɒkjələnt",
+   "meaning": "A product with selected bacteria that is added to grass or maize to help it ferment well in the silo.",
+   "example": "The silage inoculant is sprayed onto the grass at the forage harvester."
+  },
+  {
+   "term": "lactic acid bacteria (LAB)",
+   "ipa": "ˈlæktɪk ˈæsɪd bækˈtɪəriə",
+   "meaning": "Bacteria that produce lactic acid from sugars, for example Lactobacillus.",
+   "example": "Lactic acid bacteria lower the pH of the silage quickly."
+  },
+  {
+   "term": "freeze-dried",
+   "ipa": "ˈfriːz draɪd",
+   "meaning": "Dried by freezing and then removing the ice under vacuum (lyophilised).",
+   "example": "The freeze-dried concentrate is milled and blended with the carrier."
+  },
+  {
+   "term": "cryoprotectant",
+   "ipa": "ˌkraɪəʊprəˈtektənt",
+   "meaning": "A substance, such as trehalose or skimmed milk, that protects cells during freezing and drying.",
+   "example": "Without a cryoprotectant, too many cells die during freeze-drying."
+  },
+  {
+   "term": "bulking agent",
+   "ipa": "ˈbʌlkɪŋ ˈeɪdʒənt",
+   "meaning": "An inert powder that dilutes the active ingredient to the right concentration.",
+   "example": "Maltodextrin is used as a bulking agent in the final blend."
+  },
+  {
+   "term": "water activity (aw)",
+   "ipa": "ˈwɔːtər ækˈtɪvəti",
+   "meaning": "A measure of the free water in a product that is available to microorganisms and chemical reactions.",
+   "example": "The water activity of the powder is tested on every lot."
+  },
+  {
+   "term": "oxygen barrier",
+   "ipa": "ˈɒksɪdʒən ˈbæriə",
+   "meaning": "A packaging layer, such as aluminium foil, that stops oxygen from entering.",
+   "example": "The sachet has an aluminium layer that acts as an oxygen barrier."
+  },
+  {
+   "term": "nitrogen flush",
+   "ipa": "ˈnaɪtrədʒən flʌʃ",
+   "meaning": "Replacing the air in a pack with nitrogen before sealing.",
+   "example": "Each sachet is sealed after a nitrogen flush."
+  },
+  {
+   "term": "rehydrate",
+   "ipa": "ˌriːhaɪˈdreɪt",
+   "meaning": "Add water to a dried product so that the cells become active again.",
+   "example": "The contractor rehydrates the powder in the applicator tank."
+  },
+  {
+   "term": "guaranteed minimum count",
+   "ipa": "ˌɡærənˈtiːd ˈmɪnɪməm kaʊnt",
+   "meaning": "The lowest number of live cells per gram that the company promises until the expiry date.",
+   "example": "The guaranteed minimum count is printed on every sachet."
+  },
+  {
+   "term": "stability study",
+   "ipa": "stəˈbɪləti ˈstʌdi",
+   "meaning": "A planned test of how a product changes over time under defined storage conditions.",
+   "example": "The stability study tests samples at four and twenty-five degrees."
+  },
+  {
+   "term": "aerobic stability",
+   "ipa": "eəˈrəʊbɪk stəˈbɪləti",
+   "meaning": "How long silage stays cool and does not spoil after it is opened to air.",
+   "example": "Lactobacillus buchneri is added to improve aerobic stability."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "A substance that protects cells during freezing and drying is a…",
+   "o": [
+    "cryoprotectant",
+    "bulking agent",
+    "oxygen barrier"
+   ],
+   "a": 0,
+   "e": "Trehalose and skimmed milk are common cryoprotectants."
+  },
+  {
+   "q": "Before sealing, the air in each sachet is replaced with nitrogen. This is called a…",
+   "o": [
+    "nitrogen flush",
+    "stability study",
+    "water activity"
+   ],
+   "a": 0,
+   "e": "A nitrogen flush removes most of the oxygen from the pack."
+  },
+  {
+   "q": "The lowest number of live cells per gram that the company promises until expiry is the…",
+   "o": [
+    "guaranteed minimum count",
+    "aerobic stability",
+    "bulking agent"
+   ],
+   "a": 0,
+   "e": "It is also called the label claim."
+  },
+  {
+   "q": "Maltodextrin dilutes the concentrate to the right strength. It is used as a…",
+   "o": [
+    "bulking agent",
+    "cryoprotectant",
+    "silage inoculant"
+   ],
+   "a": 0,
+   "e": "A bulking agent is an inert diluent."
+  },
+  {
+   "q": "Silage that stays cool for a long time after the clamp is opened has good…",
+   "o": [
+    "aerobic stability",
+    "water activity",
+    "oxygen barrier"
+   ],
+   "a": 0,
+   "e": "Poor aerobic stability means the silage heats up and spoils in air."
+  },
+  {
+   "q": "On the farm, the contractor ___ the powder in clean water before spraying.",
+   "o": [
+    "rehydrates",
+    "freeze-dries",
+    "flushes with nitrogen"
+   ],
+   "a": 0,
+   "e": "rehydrate = add water so the cells become active again."
+  }
+ ],
+ "reading": {
+  "title": "Alive in a Sachet",
+  "paras": [
+   "A small biologicals company near Mallow, in County Cork, makes a freeze-dried silage inoculant for grass. It contains two strains of lactic acid bacteria: a homofermentative Lactobacillus that lowers the pH quickly, and Lactobacillus buchneri, which produces acetic acid and improves aerobic stability when the silo is opened.",
+   "After fermentation, the cells are concentrated, mixed with a cryoprotectant and freeze-dried. The dry concentrate is then milled and blended with maltodextrin, a bulking agent, to reach the guaranteed minimum count printed on the label. Finally, the powder is filled into foil sachets, which are sealed after a nitrogen flush.",
+   "Every step is designed to fight three enemies: moisture, oxygen and heat. Even a little moisture can be harmful, because the cells start to use their reserves, so the water activity of every lot is tested before release. The foil acts as an oxygen barrier, and the sachets are shipped and stored cold.",
+   "Last June, a contractor in Tipperary complained that the product did not work. Several farmers had found warm, mouldy silage at the face of the clamp only a few days after opening it. The company's QA team tested retained samples of the lot. The counts were above the guaranteed minimum, and the water activity was well within specification.",
+   "The problem was not in the sachet. During a hot week, the contractor had rehydrated a whole sachet in the applicator tank on Monday evening and used the last of the solution on Wednesday. The tank stood in the sun for most of that time. The label said that the solution should be used within 24 hours, but very few operators had read it.",
+   "The formulation team drew three conclusions. First, a rehydrated culture is far more fragile than a dry one. Second, one large sachet was too much for small jobs, so a smaller pack size was needed. Third, the instructions had to be clearer, with a pictogram on the front of the sachet.",
+   "\"We had worked hard on the shelf life of the powder,\" said the head of formulation, \"but we had spent too little time on what happens in the tank.\" A new stability study of the rehydrated solution at twenty and thirty degrees has now started."
+  ],
+  "quote": "A live product is only as good as the last place it was stored.",
+  "questions": [
+   {
+    "q": "Why is the water activity of every lot tested before release?",
+    "o": [
+     "Because even a little moisture makes the cells use their reserves.",
+     "Because the contractor needs to know how much water to add.",
+     "Because maltodextrin is only sold with a water activity certificate."
+    ],
+    "a": 0,
+    "e": "Moisture is one of the three enemies of a dry live product."
+   },
+   {
+    "q": "What did QA find when they tested the retained samples?",
+    "o": [
+     "The counts and the water activity were within specification.",
+     "The counts were below the guaranteed minimum.",
+     "The sachets had not been flushed with nitrogen."
+    ],
+    "a": 0,
+    "e": "The problem was not in the sachet."
+   },
+   {
+    "q": "What was the real cause of the complaint?",
+    "o": [
+     "The rehydrated solution was kept in a warm tank for far longer than the label allowed.",
+     "The silage was harvested in the rain.",
+     "The contractor used the wrong strain of Lactobacillus."
+    ],
+    "a": 0,
+    "e": "The solution was used over about two days, in the sun."
+   },
+   {
+    "q": "Which action did the formulation team NOT decide on?",
+    "o": [
+     "Changing the bacterial strains in the product.",
+     "Introducing a smaller pack size.",
+     "Adding a pictogram and clearer instructions."
+    ],
+    "a": 0,
+    "e": "The strains were not the problem; handling in use was."
+   }
+  ],
+  "words": 369
+ },
+ "listening": {
+  "title": "What do we tell the contractor?",
+  "intro": "Niamh (QA), Tom (formulation) and Gráinne (customer technical support) meet to agree a response to the Tipperary complaint. Listen and answer the questions.",
+  "lines": [
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Right, let's be quick. The retained samples of lot 2614 are fine. The count is well above the guaranteed minimum."
+   },
+   {
+    "spk": "Tom",
+    "voice": "bm_lewis",
+    "text": "And the water activity was 0.09, so there's no moisture problem. The sachets were sealed properly as well."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_emma",
+    "text": "That's good news for us, but the contractor is still unhappy. He says he has used our product for six years without any problems."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "I understand. But from his own records, the tank was mixed on Monday evening and emptied on Wednesday afternoon."
+   },
+   {
+    "spk": "Tom",
+    "voice": "bm_lewis",
+    "text": "That's nearly two days, in twenty-eight-degree heat. We don't have enough data on the solution at that temperature, to be honest."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_emma",
+    "text": "So what can we offer him? I don't want to just send him a copy of the label."
+   },
+   {
+    "spk": "Tom",
+    "voice": "bm_lewis",
+    "text": "Two things. We're starting a stability study on the rehydrated solution next week, and we can share a few results with him in March."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "And the new twenty-five-gram sachet should be ready before the first cut in May. Small jobs won't need a full tank any more."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_emma",
+    "text": "That would really help. Very few contractors have a cool place to keep the tank."
+   },
+   {
+    "spk": "Tom",
+    "voice": "bm_lewis",
+    "text": "We could also suggest an insulated tank cover. It costs very little, and it keeps the solution a few degrees cooler."
+   },
+   {
+    "spk": "Niamh",
+    "voice": "bf_isabella",
+    "text": "Fine. Gráinne, could you visit him and explain all this in person? An email isn't enough for a customer of six years."
+   },
+   {
+    "spk": "Gráinne",
+    "voice": "bf_emma",
+    "text": "No problem. I'll go down on Thursday and take a few sample sachets of the new size."
+   }
+  ],
+  "questions": [
+   {
+    "q": "What was the water activity of the retained samples?",
+    "o": [
+     "0.09",
+     "0.9",
+     "0.19"
+    ],
+    "a": 0,
+    "e": "Tom says the water activity was 0.09."
+   },
+   {
+    "q": "When can the company share the first results of the new study?",
+    "o": [
+     "In March",
+     "Next week",
+     "In May"
+    ],
+    "a": 0,
+    "e": "The study starts next week; results can be shared in March."
+   },
+   {
+    "q": "What is the size of the new sachet?",
+    "o": [
+     "25 grams",
+     "50 grams",
+     "250 grams"
+    ],
+    "a": 0,
+    "e": "Niamh mentions the new twenty-five-gram sachet."
+   },
+   {
+    "q": "How will Gráinne contact the contractor?",
+    "o": [
+     "She will visit him on Thursday.",
+     "She will send him a copy of the label.",
+     "She will phone him in May."
+    ],
+    "a": 0,
+    "e": "Niamh says an email isn't enough, so Gráinne will visit him."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "…is well within specification",
+   "example": "The water activity of the retained samples is well within specification."
+  },
+  {
+   "phrase": "The problem was not in… but in…",
+   "example": "The problem was not in the sachet but in the way the solution was stored."
+  },
+  {
+   "phrase": "We don't have enough data on…",
+   "example": "We don't have enough data on the solution at thirty degrees."
+  },
+  {
+   "phrase": "What we can offer is…",
+   "example": "What we can offer is a smaller sachet and the first results of our study."
+  },
+  {
+   "phrase": "…should be used within…",
+   "example": "The rehydrated solution should be used within twenty-four hours."
+  }
+ ],
+ "grammar": {
+  "title": "quantifiers: few, a few, little, a little, enough, too much",
+  "blocks": [
+   {
+    "h": "A. Countable or uncountable?",
+    "p": "Use <strong>many / few / a few</strong> with countable nouns (<em>sachets, cells, lots, complaints</em>). Use <strong>much / little / a little</strong> with uncountable nouns (<em>moisture, oxygen, powder, data, information, equipment</em>). In technical English, <em>data</em>, <em>information</em> and <em>equipment</em> are uncountable: no <em>-s</em> and no <em>a</em>.",
+    "wrong": "We don't have many information about the solution.",
+    "right": "We don't have much information about the solution.",
+    "examples": [
+     "A few sachets had damaged seals.",
+     "There is very little oxygen left in the pack after the nitrogen flush."
+    ]
+   },
+   {
+    "h": "B. a few / a little (positive) vs few / little (negative)",
+    "p": "<strong>a few / a little</strong> = a small quantity, but some (the message is positive). <strong>few / little</strong> = almost none, not enough (the message is negative). In formal reports, <em>very few</em> and <em>very little</em> are more common than <em>few</em> and <em>little</em> alone. Say <strong>only a few</strong>, never <em>only few</em>.",
+    "wrong": "Only few operators read the label.",
+    "right": "Only a few operators read the label. / Very few operators read the label.",
+    "examples": [
+     "We can share a few results with the customer in March.",
+     "The team had spent too little time on the rehydrated solution."
+    ]
+   },
+   {
+    "h": "C. enough: before nouns, after adjectives",
+    "p": "Put <strong>enough before a noun</strong> (<em>enough data, enough cold storage</em>) but <strong>after an adjective or adverb</strong> (<em>cool enough, quickly enough</em>). Spanish uses <em>suficiente</em> before both, so be careful with adjectives.",
+    "wrong": "The tank was not enough cool during the heatwave.",
+    "right": "The tank was not cool enough during the heatwave.",
+    "examples": [
+     "We don't have enough data at thirty degrees.",
+     "Is twenty-four hours long enough for a large contractor?"
+    ]
+   },
+   {
+    "h": "D. too much / too many / too + adjective vs very",
+    "p": "<strong>too</strong> means more than is acceptable (a problem). <strong>too much + uncountable</strong>, <strong>too many + countable</strong>, <strong>too + adjective</strong>. <em>very</em> only makes an adjective stronger; it does not mean there is a problem.",
+    "wrong": "By Wednesday, the solution in the tank was too much warm.",
+    "right": "By Wednesday, the solution in the tank was too warm.",
+    "examples": [
+     "Too many cells die if the tank stands in the sun.",
+     "The powder is very dry, which is exactly what we want."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "We found ___ damaged seals, so we opened a small investigation.",
+    "o": [
+     "a few",
+     "a little",
+     "much"
+    ],
+    "a": 0,
+    "e": "Seals are countable; 'a few' = a small number, but some."
+   },
+   {
+    "q": "There is very ___ moisture in the powder; the water activity is 0.09.",
+    "o": [
+     "little",
+     "few",
+     "many"
+    ],
+    "a": 0,
+    "e": "Moisture is uncountable; 'very little' = almost none."
+   },
+   {
+    "q": "We don't have ___ on the solution at thirty degrees.",
+    "o": [
+     "enough data",
+     "data enough",
+     "enough datas"
+    ],
+    "a": 0,
+    "e": "enough comes before a noun, and 'data' has no -s here."
+   },
+   {
+    "q": "The applicator tank wasn't ___ during the heatwave.",
+    "o": [
+     "cool enough",
+     "enough cool",
+     "too cool"
+    ],
+    "a": 0,
+    "e": "enough comes after an adjective."
+   },
+   {
+    "q": "The contractor mixed ___ powder for a two-hour job, so most of the solution was wasted.",
+    "o": [
+     "too much",
+     "too many",
+     "very"
+    ],
+    "a": 0,
+    "e": "Powder is uncountable, and the quantity was more than necessary: too much."
+   },
+   {
+    "q": "Which sentence is correct?",
+    "o": [
+     "Very few operators had read the label.",
+     "Only few operators had read the label.",
+     "Very little operators had read the label."
+    ],
+    "a": 0,
+    "e": "Operators are countable (few), and we say 'only a few', not 'only few'."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "A farm-supplies distributor in Friesland (the Netherlands) wants to sell your freeze-dried silage inoculant next season. Their buyer, Mr de Vries, has asked for a short product specification note that he can send to his contractors.",
+  "task": "Write 100–150 words: a product specification note for Mr de Vries. Include what the product contains, the guaranteed minimum count, the pack sizes, storage and shelf life, and how the rehydrated solution must be handled. Use at least four quantifiers (a few, little, enough, too much…) and four words from today's vocabulary.",
+  "checklist": [
+   "A clear subject or title and a short greeting",
+   "What the product contains and what it does",
+   "Key data: count, pack sizes, storage, shelf life",
+   "Clear instructions for the rehydrated solution",
+   "At least four quantifiers, used correctly",
+   "At least four words from the vocabulary",
+   "A polite closing and an offer of further information"
+  ],
+  "placeholder": "Dear Mr de Vries, Please find below the main specifications of our silage inoculant. The product contains…",
+  "model": [
+   "Subject: Product specification – freeze-dried silage inoculant",
+   "Dear Mr de Vries,",
+   "Please find below the main specifications of our silage inoculant for grass.",
+   "The product contains two strains of lactic acid bacteria, freeze-dried with a cryoprotectant and blended with maltodextrin as a bulking agent. One strain lowers the pH quickly, and Lactobacillus buchneri improves aerobic stability. The guaranteed minimum count is printed on every sachet and is valid until the expiry date.",
+   "The product is supplied in 25 g and 50 g foil sachets, sealed after a nitrogen flush. Unopened sachets must be stored in a refrigerator, as too much heat or moisture reduces the count.",
+   "Please rehydrate only enough powder for one day's work. The solution should be used within 24 hours and kept out of the sun. We have a few more recommendations in the attached user guide.",
+   "Kind regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "A new sales colleague asks you why a freeze-dried bacterial product can fail on the farm even when it passes every QC test. Explain in about one minute.",
+  "tips": [
+   "Start with the main idea: the product is alive, and it is most fragile after rehydration.",
+   "Name the three enemies: moisture, oxygen and heat.",
+   "Use at least three quantifiers (very few, a little, too much, enough).",
+   "Finish with what the customer should do: <em>So the key message is…</em>"
+  ],
+  "model": [
+   "Our inoculant is a live product, so passing QC only tells us that the cells were alive when they left the plant.",
+   "In the sachet they are well protected, because there is very little moisture and almost no oxygen.",
+   "Once they are rehydrated, though, they become fragile, and too much heat in the tank can kill a large part of them in a day or two.",
+   "So the key message for customers is simple: mix only enough for one day, keep the tank out of the sun, and use it within twenty-four hours."
+  ]
+ },
+ "key_lesson": "Match the quantifier to the noun: a few / few / many + countable (sachets, cells), a little / little / much + uncountable (moisture, data). And put enough before a noun but after an adjective: enough data, cool enough."
+}
