@@ -1,0 +1,483 @@
+{
+ "num": 46,
+ "date": "2 January 2027",
+ "area": "QC · Microbiology",
+ "title": "Is the Product Dying or Is It the Method? A Falling Spore Count",
+ "subtitle": "Describe a slow trend in plate counts, find the cause in the method, and report numbers precisely with verbs of change, prepositions and degree words.",
+ "time": "40–50 minutes",
+ "goals": [
+  "Use precise vocabulary for spore counts, homogenisation and method bias.",
+  "Describe <strong>numbers and trends</strong>: fell slightly, a decrease of about 24 %, well above the claim.",
+  "Understand a QC–QA meeting about a trend investigation and its next steps.",
+  "Write a short, clear QC results report with a conclusion and a next step."
+ ],
+ "vocab": [
+  {
+   "term": "spore count",
+   "ipa": "spɔː kaʊnt",
+   "meaning": "The number of living spores in a sample, usually after heat has killed the other cells.",
+   "example": "The spore count is tested every month on every batch."
+  },
+  {
+   "term": "vegetative cell",
+   "ipa": "ˈvedʒɪtətɪv sel",
+   "meaning": "An active, growing cell, as opposed to a dormant spore.",
+   "example": "The heat step kills vegetative cells but not spores."
+  },
+  {
+   "term": "heat shock",
+   "ipa": "hiːt ʃɒk",
+   "meaning": "A short heating step used to kill vegetative cells before counting spores.",
+   "example": "The first suspension is given a heat shock at 80 °C for ten minutes."
+  },
+  {
+   "term": "homogenise",
+   "ipa": "həˈmɒdʒənaɪz",
+   "meaning": "Mix a sample until it is completely uniform.",
+   "example": "The powder is homogenised in diluent for two minutes."
+  },
+  {
+   "term": "clump",
+   "ipa": "klʌmp",
+   "meaning": "A small group of cells or spores stuck together.",
+   "example": "A clump of fifty spores grows into a single colony."
+  },
+  {
+   "term": "diluent",
+   "ipa": "ˈdɪljuənt",
+   "meaning": "The sterile liquid used to dilute a sample.",
+   "example": "Each dilution tube contains nine millilitres of diluent."
+  },
+  {
+   "term": "duplicate plates",
+   "ipa": "ˈdjuːplɪkət pleɪts",
+   "meaning": "Two plates prepared from the same dilution to check repeatability.",
+   "example": "The duplicate plates gave 152 and 161 colonies."
+  },
+  {
+   "term": "label claim",
+   "ipa": "ˈleɪbl kleɪm",
+   "meaning": "The minimum value that the product label promises to the customer.",
+   "example": "The label claim is ten billion CFU per gram."
+  },
+  {
+   "term": "trend chart",
+   "ipa": "trend tʃɑːt",
+   "meaning": "A graph that shows results over time, so that slow changes become visible.",
+   "example": "The trend chart showed a slow fall from July onwards."
+  },
+  {
+   "term": "method bias",
+   "ipa": "ˈmeθəd ˈbaɪəs",
+   "meaning": "A systematic error in a test method that moves all results in one direction.",
+   "example": "The lower counts were caused by method bias, not by the product."
+  },
+  {
+   "term": "retained sample",
+   "ipa": "rɪˈteɪnd ˈsɑːmpl",
+   "meaning": "A sample of a batch kept in storage so that it can be tested again later.",
+   "example": "Retained samples from three batches were retested."
+  },
+  {
+   "term": "underestimate",
+   "ipa": "ˌʌndərˈestɪmeɪt",
+   "meaning": "Give a value that is lower than the real one.",
+   "example": "Short homogenisation underestimates the real spore count."
+  }
+ ],
+ "vocab_quiz": [
+  {
+   "q": "A group of spores stuck together, which grows into only one colony, is a…",
+   "o": [
+    "clump",
+    "diluent",
+    "label claim"
+   ],
+   "a": 0,
+   "e": "Clumps make plate counts lower than the real number of spores."
+  },
+  {
+   "q": "The heat step kills ___ but leaves the spores alive.",
+   "o": [
+    "vegetative cells",
+    "retained samples",
+    "duplicate plates"
+   ],
+   "a": 0,
+   "e": "Vegetative cells are active cells; spores are dormant and heat-resistant."
+  },
+  {
+   "q": "The minimum count that the product promises to the customer is the…",
+   "o": [
+    "label claim",
+    "trend chart",
+    "heat shock"
+   ],
+   "a": 0,
+   "e": "Results below the label claim would be out of specification."
+  },
+  {
+   "q": "A systematic error that makes every result too low is…",
+   "o": [
+    "method bias",
+    "a duplicate plate",
+    "homogenisation"
+   ],
+   "a": 0,
+   "e": "Bias moves all results in the same direction."
+  },
+  {
+   "q": "A sample kept in storage so that the batch can be tested again is a…",
+   "o": [
+    "retained sample",
+    "vegetative cell",
+    "diluent"
+   ],
+   "a": 0,
+   "e": "Retained samples are essential for investigations."
+  },
+  {
+   "q": "If you mix the sample for too short a time, you may ___ the count.",
+   "o": [
+    "underestimate",
+    "homogenise",
+    "trend"
+   ],
+   "a": 0,
+   "e": "underestimate = give a value lower than the real one."
+  }
+ ],
+ "reading": {
+  "title": "The Count That Fell for Six Months",
+  "words": 365,
+  "paras": [
+   "Every month, the QC microbiology laboratory at a feed-additive plant in County Kildare tests the same product: a spore concentrate of <em>Bacillus subtilis</em> sold to pig and poultry farms across Europe. The label claim is a minimum of ten billion CFU per gram, and for two years the results stayed comfortably above it, at approximately twenty-one billion.",
+   "The method looks simple. A ten-gram sample is homogenised in diluent, and the first suspension is heated at 80 °C for ten minutes to kill any vegetative cells. It is then diluted in tenfold steps, duplicate plates are prepared from each dilution, and the plates are incubated for two days. Only plates with between 30 and 300 colonies are counted.",
+   "Last autumn, however, the trend chart began to change. From July to December, the monthly count fell month after month, from about twenty-one billion to sixteen billion CFU per gram. Every result was still well above the label claim, so nothing was out of specification. But a decrease of almost a quarter in six months was hard to ignore.",
+   "The first explanation was that the spores were slowly dying in storage. This seemed unlikely: bacterial spores are extremely resistant, and the stability samples kept in the warehouse showed no real change. The second possibility was the method itself.",
+   "Orla Brennan, the QC microbiology lead, went back through the change history. In June, the homogenisation step in the SOP had been shortened from two minutes to thirty seconds to save time on busy days. Spores tend to stick together, and a clump of fifty spores grows into one colony, not fifty. \"A count is only as good as the suspension you plate,\" she told the team.",
+   "To test the idea, retained samples from three batches were analysed with both versions of the method. With two minutes of homogenisation, the counts were roughly 25 % higher and very close to the old values. The difference was consistent across all three batches.",
+   "The conclusion was clear: the product had not changed; the method had been underestimating it. The SOP was corrected, QA opened a change-control review, and the affected results were assessed. The trend chart, Orla pointed out, had done its job. It had caught a small, slow shift long before anyone saw an out-of-specification result."
+  ],
+  "quote": "A count is only as good as the suspension you plate.",
+  "questions": [
+   {
+    "q": "Why was there no out-of-specification investigation?",
+    "o": [
+     "All the results were still well above the label claim.",
+     "The laboratory did not look at the trend chart.",
+     "The stability samples were missing."
+    ],
+    "a": 0,
+    "e": "The count fell, but never below ten billion CFU per gram."
+   },
+   {
+    "q": "Why did the team doubt that the spores were dying?",
+    "o": [
+     "Spores are very resistant, and the warehouse stability samples showed no real change.",
+     "The counts increased again in December.",
+     "The customer had not complained."
+    ],
+    "a": 0,
+    "e": "Paragraph 4 gives both reasons."
+   },
+   {
+    "q": "What change in June caused the problem?",
+    "o": [
+     "The homogenisation time was shortened from two minutes to thirty seconds.",
+     "The heat shock temperature was raised.",
+     "The plates were incubated for one day instead of two."
+    ],
+    "a": 0,
+    "e": "The SOP was changed to save time on busy days."
+   },
+   {
+    "q": "Why does a clump make the count lower?",
+    "o": [
+     "Many spores together grow into only one colony.",
+     "Clumps are killed by the heat shock.",
+     "Clumps cannot pass through the diluent."
+    ],
+    "a": 0,
+    "e": "One clump = one colony, whatever the number of spores inside."
+   }
+  ]
+ },
+ "listening": {
+  "title": "The numbers before the cause",
+  "intro": "Aoife (QA manager), Kevin (QC analyst) and Orla (QC microbiology lead) meet to review the spore-count trend. Listen and answer the questions.",
+  "lines": [
+   {
+    "spk": "Aoife",
+    "voice": "bf_emma",
+    "text": "Thanks for coming. I've seen the trend chart. Before we talk about the cause, can someone give me the latest numbers?"
+   },
+   {
+    "spk": "Kevin",
+    "voice": "bm_lewis",
+    "text": "Sure. The December batch came in at approximately sixteen billion CFU per gram. That's down from twenty-one billion in July."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_emma",
+    "text": "So it's still well above the claim, but it's fallen every month. Has it levelled off at all?"
+   },
+   {
+    "spk": "Orla",
+    "voice": "bf_isabella",
+    "text": "Not really. It dropped sharply between July and August, and since then it's declined more slowly. That pattern fits the SOP change in June."
+   },
+   {
+    "spk": "Kevin",
+    "voice": "bm_lewis",
+    "text": "I retested three retained samples yesterday with the two-minute homogenisation. The counts rose by about twenty-five per cent, back to around twenty billion."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_emma",
+    "text": "All three? Even the batch made with yeast extract from the new supplier?"
+   },
+   {
+    "spk": "Kevin",
+    "voice": "bm_lewis",
+    "text": "Yes, all three. The smallest difference was about twenty per cent, so it isn't the supplier."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_emma",
+    "text": "Good. And the purity plates? The customer always asks about those."
+   },
+   {
+    "spk": "Orla",
+    "voice": "bf_isabella",
+    "text": "Purity was fine. We saw one slightly unusual spreading colony, but a Gram stain and the microscope confirmed it was our Bacillus."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_emma",
+    "text": "OK. My main worry is the stability report we sent to the customer in November. Those results may have been underestimated too."
+   },
+   {
+    "spk": "Orla",
+    "voice": "bf_isabella",
+    "text": "They were, slightly. But a low result is the safe direction for the customer. I suggest we retest the stability retains and send a corrected summary."
+   },
+   {
+    "spk": "Aoife",
+    "voice": "bf_emma",
+    "text": "Agreed. Kevin, can you have the new figures ready by Thursday? I'll write up the change control and brief the customer on Friday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "How did the count change after July?",
+    "o": [
+     "It dropped sharply at first and then declined more slowly.",
+     "It fell at the same speed every month.",
+     "It fell and then levelled off in October."
+    ],
+    "a": 0,
+    "e": "Orla: it dropped sharply between July and August, and since then it's declined more slowly."
+   },
+   {
+    "q": "What was the smallest difference Kevin found between the two methods?",
+    "o": [
+     "About twenty per cent.",
+     "About twenty-five per cent.",
+     "About five per cent."
+    ],
+    "a": 0,
+    "e": "Twenty-five per cent was the typical increase; the smallest was about twenty."
+   },
+   {
+    "q": "What did the Gram stain and the microscope show?",
+    "o": [
+     "The unusual colony was the product's own Bacillus.",
+     "The purity plates were contaminated.",
+     "The new supplier's yeast extract was the cause."
+    ],
+    "a": 0,
+    "e": "Purity conformed: the spreading colony was the product organism."
+   },
+   {
+    "q": "What will Aoife do on Friday?",
+    "o": [
+     "Brief the customer.",
+     "Retest the stability retains.",
+     "Change the SOP back to thirty seconds."
+    ],
+    "a": 0,
+    "e": "Kevin prepares the figures by Thursday; Aoife briefs the customer on Friday."
+   }
+  ]
+ },
+ "expressions": [
+  {
+   "phrase": "…fell / rose from X to Y",
+   "example": "The count fell from twenty-one to sixteen billion CFU per gram."
+  },
+  {
+   "phrase": "…is still well above / just above the limit",
+   "example": "Every result is still well above the label claim."
+  },
+  {
+   "phrase": "a decrease / an increase of about X per cent",
+   "example": "We saw a decrease of about twenty-four per cent in six months."
+  },
+  {
+   "phrase": "It has levelled off / remained stable since…",
+   "example": "The count has remained stable since we corrected the SOP."
+  },
+  {
+   "phrase": "The difference was consistent across…",
+   "example": "The difference was consistent across all three batches."
+  }
+ ],
+ "grammar": {
+  "title": "describing numbers and trends: increase, decrease, approximately, slightly",
+  "blocks": [
+   {
+    "h": "A. Verbs of change (and no passive!)",
+    "p": "Up: <strong>rise, increase, go up</strong>. Down: <strong>fall, drop, decrease, decline</strong>. No change: <strong>remain stable, stay the same, level off</strong>. Up and down: <strong>fluctuate</strong>. These verbs describe what a number does by itself, so they are <strong>not</strong> passive. Each verb also has a noun: <em>a rise in, a fall in, a decrease in</em>.",
+    "wrong": "The spore count was decreased from 21 to 16 billion CFU/g.",
+    "right": "The spore count decreased from 21 to 16 billion CFU/g.",
+    "examples": [
+     "The count fell every month from July to December.",
+     "There was a small rise in the count after the SOP was corrected."
+    ]
+   },
+   {
+    "h": "B. Prepositions: from, to, by, of, in, at",
+    "p": "<strong>from</strong> the start value <strong>to</strong> the end value; <strong>by</strong> the size of the change (with a verb); <strong>of</strong> the size of the change (with a noun); <strong>in</strong> the thing that changes; <strong>at</strong> a level.",
+    "wrong": "The counts increased in 25 % with the longer homogenisation.",
+    "right": "The counts increased by 25 % with the longer homogenisation.",
+    "examples": [
+     "There was a decrease of 24 % in the spore count.",
+     "In December, the count stood at sixteen billion CFU per gram."
+    ]
+   },
+   {
+    "h": "C. Size and speed: adverb with a verb, adjective with a noun",
+    "p": "Verb + adverb: <em>fell slightly, rose sharply, declined steadily, increased gradually</em>. Adjective + noun: <em>a slight fall, a sharp rise, a steady decline, a gradual increase</em>. In QC reports, use <strong>significantly</strong> only when a statistical test shows it; otherwise say <em>clearly</em> or <em>markedly</em>.",
+    "wrong": "The count fell slight between September and October.",
+    "right": "The count fell slightly between September and October.",
+    "examples": [
+     "The count dropped sharply between July and August.",
+     "After that, there was a gradual decline."
+    ]
+   },
+   {
+    "h": "D. Tenses and approximate numbers",
+    "p": "Use the <strong>past simple</strong> for a finished period (<em>from July to December</em>) and the <strong>present perfect</strong> with <em>since</em> (up to now). For approximate numbers: <strong>approximately, about, roughly, around, just over, just under</strong>. To compare with a limit: <strong>well above, just above, within, below</strong>.",
+    "wrong": "Since July, the count fell every month.",
+    "right": "Since July, the count has fallen every month.",
+    "examples": [
+     "The December result was approximately sixteen billion CFU per gram.",
+     "All values remained well above the label claim."
+    ]
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The spore count ___ from 21 to 16 billion CFU/g.",
+    "o": [
+     "decreased",
+     "was decreased",
+     "decreased of"
+    ],
+    "a": 0,
+    "e": "Verbs of change describe what the number does: no passive."
+   },
+   {
+    "q": "With two minutes of homogenisation, the count rose ___ about 25 %.",
+    "o": [
+     "by",
+     "in",
+     "of"
+    ],
+    "a": 0,
+    "e": "verb + by + the size of the change."
+   },
+   {
+    "q": "There was a ___ fall in the count between July and August.",
+    "o": [
+     "sharp",
+     "sharply",
+     "sharpen"
+    ],
+    "a": 0,
+    "e": "Adjective before a noun: a sharp fall."
+   },
+   {
+    "q": "Since the SOP was corrected, the count ___ stable.",
+    "o": [
+     "has remained",
+     "remains since",
+     "is remained"
+    ],
+    "a": 0,
+    "e": "since + present perfect, and remain is never passive."
+   },
+   {
+    "q": "Which sentence says the result is much higher than the limit?",
+    "o": [
+     "The result is well above the label claim.",
+     "The result is just above the label claim.",
+     "The result is approximately the label claim."
+    ],
+    "a": 0,
+    "e": "well above = a long way above; just above = only a little above."
+   },
+   {
+    "q": "In a QC report, when should you avoid the word 'significantly'?",
+    "o": [
+     "When no statistical test has been done.",
+     "When the numbers are very large.",
+     "When the change is a decrease."
+    ],
+    "a": 0,
+    "e": "In technical writing, 'significant' suggests a statistical test."
+   }
+  ]
+ },
+ "writing": {
+  "situation": "You are the QC microbiology lead. Aoife Walsh, the QA manager, needs a short results report on the spore-count investigation. Data: July 21 billion CFU/g, December 16 billion CFU/g, label claim 10 billion CFU/g. Retained samples (3 batches) retested with 2 minutes of homogenisation instead of 30 seconds: counts 20–25 % higher. Purity: conforms. Cause: SOP change in June.",
+  "task": "Write 100–150 words: a QC results report by email to Aoife. Describe the trend, the result of the comparison, the purity result, your conclusion and the next step. Use at least four trend expressions (fell from… to…, a decrease of, rose by, well above, approximately…) and four words from today's vocabulary.",
+  "checklist": [
+   "A greeting and one sentence saying what the report is about",
+   "The trend with exact numbers and the right prepositions (from, to, by, of)",
+   "The comparison on retained samples and the purity result",
+   "A clear conclusion: product or method?",
+   "A next step with a date",
+   "At least four trend expressions and four words from the vocabulary",
+   "No passive with verbs of change (the count decreased, not was decreased)"
+  ],
+  "placeholder": "Hi Aoife, here is a short summary of the spore-count investigation. From July to December, the monthly count …",
+  "model": [
+   "Hi Aoife,",
+   "Here is a short summary of the spore-count investigation for the Bacillus subtilis concentrate.",
+   "From July to December, the monthly count fell from approximately 21 to 16 billion CFU/g, a decrease of about 24 %. All results remained well above the label claim of 10 billion CFU/g.",
+   "Retained samples from three batches were retested with two minutes of homogenisation instead of thirty seconds. The counts rose by 20–25 % and were close to the July values. Purity conformed: the duplicate plates showed only typical Bacillus colonies.",
+   "Conclusion: the product is stable. The lower results were caused by method bias: with the shorter homogenisation, spore clumps were not broken up, so the count was underestimated.",
+   "Next step: the SOP will be corrected, and the stability retains will be retested by Thursday.",
+   "Best regards,",
+   "Cristian"
+  ]
+ },
+ "speaking": {
+  "prompt": "Explain to a new production manager why a falling trend still matters, even when every result is within specification. Speak for about one minute.",
+  "tips": [
+   "Start with the main idea: a trend shows a problem before it becomes an OOS.",
+   "Give the numbers of today's case with from… to… and a decrease of…",
+   "Use at least two degree words (slightly, sharply, steadily, well above).",
+   "Finish with a conclusion: <em>That's why we…</em>"
+  ],
+  "model": [
+   "A single result only tells you if a batch passes; a trend tells you where the process is going.",
+   "In our case, the spore count fell steadily from about twenty-one to sixteen billion CFU per gram, although it stayed well above the label claim.",
+   "Because we looked at the trend, we found a method bias caused by a shorter homogenisation step.",
+   "That's why we review trend charts every month, and not only the results that fail."
+  ]
+ },
+ "key_lesson": "Describe a trend with a verb of change (not passive) + a precise preposition + a degree word: the count fell steadily from 21 to 16 billion CFU/g, a decrease of about 24 %, still well above the claim."
+}
